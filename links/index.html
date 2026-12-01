@@ -36,13 +36,13 @@
     .panel .num { font-size: 12px; letter-spacing: .16em; color: rgba(255,255,255,.6); }
     .panel h2 { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: clamp(22px, 10.5cqi, 56px); line-height: .98; overflow-wrap: break-word; hyphens: manual; letter-spacing: -.03em; margin: 12px 0 10px; }
     .panel p { color: rgba(255,255,255,.72); font-size: clamp(13px, 1.1vw, 15px); max-width: 32ch; }
-    .panel .go { display: inline-block; margin-top: 18px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,.4); padding-bottom: 3px; transition: letter-spacing .5s, border-color .5s; }
+    .panel .go { display: inline-block; margin-top: 14px; font-size: clamp(22px, 2vw, 30px); line-height: 1; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
 
     @media (hover: hover) {
       .panels:hover .panel { flex-grow: .8; }
       .panels .panel:hover, .panels .panel:focus-visible { flex-grow: 1.6; }
       .panel:hover .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
-      .panel:hover .go { letter-spacing: .16em; border-color: #fff; }
+      .panel:hover .go { transform: translateX(10px); }
     }
     .panel:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
 
@@ -103,7 +103,7 @@
         ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
           <h2>${esc(p.title)}</h2>
-          <span class="go">Open →</span>
+          <span class="go" aria-hidden="true">→</span>
         </div>
       </a>`).join("");
   </script>
