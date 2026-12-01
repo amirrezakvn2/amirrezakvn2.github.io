@@ -53,6 +53,7 @@
     @media (max-width: 760px), (orientation: portrait) and (max-width: 1024px) {
       .panels { flex-direction: column; }
       .panel h2 { font-size: clamp(24px, 8vw, 40px); margin: 8px 0 6px; }
+      .panel.long h2 { font-size: min(calc(7.85cqi - 3.5px), 40px); white-space: nowrap; }
       .panel .text { padding: 20px 22px; }
       .panel .art { transform: scale(.65); }
       .panel:hover .art { transform: scale(.65); }
@@ -68,7 +69,7 @@
     const PAGES = [
       { title: "Photography", text: "Street and documentary series.", href: "/", image: "photography.jpg", bg: "#1a1a1a" },
       { title: "Engineering", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", image: "engineering.jpg", pos: "96% 62%", bg: "#1b2430" },
-      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", art: "translation", image: "", bg: "#2a2420" },
+      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", long: true, art: "translation", image: "", bg: "#2a2420" },
     ];
 
 
@@ -99,7 +100,7 @@
     const wrap = document.getElementById("panels");
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     wrap.innerHTML = PAGES.map((p, i) => `
-      <a class="panel" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
+      <a class="panel${p.long ? " long" : ""}" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
         ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}'); background-position:${esc(p.pos || "center")}"></div>` : ""}
         ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
