@@ -34,8 +34,9 @@
     .panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,0) 55%); }
     .panel .text { position: relative; z-index: 1; padding: clamp(22px, 3.4vw, 48px); width: 100%; }
     .panel .num { font-size: 12px; letter-spacing: .16em; color: rgba(255,255,255,.6); }
-    .panel h2 { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: clamp(22px, 10.5cqi, 56px); line-height: .98; overflow-wrap: break-word; hyphens: manual; letter-spacing: -.03em; margin: 0; }
+    .panel h2 { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: clamp(26px, 3vw, 52px); line-height: .98; overflow-wrap: break-word; hyphens: manual; letter-spacing: -.03em; margin: 0; }
     .panel p { color: rgba(255,255,255,.72); font-size: clamp(13px, 1.1vw, 15px); max-width: 32ch; }
+    .panel .last { white-space: nowrap; }
     .panel .chev { display: inline-block; width: .177em; height: .58em; margin-left: .22em; vertical-align: .02em; white-space: nowrap; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
     .panel .chev svg { width: 100%; height: 100%; display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
 
@@ -52,8 +53,7 @@
     /* Phones and narrow screens: stack the rectangles vertically. */
     @media (max-width: 760px), (orientation: portrait) and (max-width: 1024px) {
       .panels { flex-direction: column; }
-      .panel h2 { font-size: clamp(24px, 8vw, 40px); margin: 8px 0 6px; }
-      .panel.long h2 { font-size: min(calc(7.85cqi - 3.5px), 40px); white-space: nowrap; }
+      .panel h2 { font-size: min(calc(7.85vw - 3.5px), 40px); white-space: nowrap; margin: 8px 0 6px; }
       .panel .text { padding: 20px 22px; }
       .panel .art { transform: scale(.65); }
       .panel:hover .art { transform: scale(.65); }
@@ -104,7 +104,7 @@
         ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}'); background-position:${esc(p.pos || "center")}"></div>` : ""}
         ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
-          <h2>${esc(p.title)}<span class="chev" aria-hidden="true"><svg viewBox="0 0 5.5 18"><path d="M1 1.5L4.5 9L1 16.5"/></svg></span></h2>
+          <h2>${esc(p.title.split(" ").slice(0, -1).join(" "))} <span class="last">${esc(p.title.split(" ").pop())}<span class="chev" aria-hidden="true"><svg viewBox="0 0 5.5 18"><path d="M1 1.5L4.5 9L1 16.5"/></svg></span></span></h2>
         </div>
       </a>`).join("");
   </script>
