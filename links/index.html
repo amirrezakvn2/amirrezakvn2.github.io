@@ -54,12 +54,12 @@
       .panel h2 { font-size: clamp(24px, 8vw, 40px); margin: 8px 0 6px; }
       .panel .go { margin-top: 10px; }
       .panel .text { padding: 20px 22px; }
+      .panel .art { bottom: 48%; }
     }
     @media (prefers-reduced-motion: reduce) { .panel, .panel .bg, .art .spin, .art .wave rect { animation: none; opacity: 1; transition: none; } }
   </style>
 </head>
 <body>
-  <div class="name">Amir Reza Kayvan</div>
   <nav class="panels" id="panels" aria-label="Pages"></nav>
 
   <script>
@@ -89,7 +89,7 @@
         <g class="wave" opacity=".7">
           ${Array.from({ length: 15 }, (_, k) => {
             const h = 8 + Math.round(60 * Math.abs(Math.sin(k * 0.7) * Math.cos(k * 0.25)));
-            return `<rect x="${126 + k * 10}" y="${250 - h / 2}" width="1.5" height="${h}" fill="#d9c7ad" stroke="none" style="animation-delay:${(k % 7) * 0.15}s"/>`;
+            return `<rect x="${200 - 0.75 + (k - 7) * 10}" y="${350 - h / 2}" width="1.5" height="${h}" fill="#d9c7ad" stroke="none" style="animation-delay:${(k % 7) * 0.15}s"/>`;
           }).join("")}
         </g>
       </svg>`
