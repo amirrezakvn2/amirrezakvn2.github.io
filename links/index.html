@@ -54,7 +54,8 @@
       .panel h2 { font-size: clamp(24px, 8vw, 40px); margin: 8px 0 6px; }
       .panel .go { margin-top: 10px; }
       .panel .text { padding: 20px 22px; }
-      .panel .art { bottom: 48%; }
+      .panel .art { transform: scale(.48); }
+      .panel:hover .art { transform: scale(.48); }
     }
     @media (prefers-reduced-motion: reduce) { .panel, .panel .bg, .art .spin, .art .wave rect { animation: none; opacity: 1; transition: none; } }
   </style>
