@@ -24,6 +24,13 @@
     }
     @keyframes in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
     .panel .bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(.15) brightness(.62); transform: scale(1.04); transition: transform 1.4s cubic-bezier(.2,.7,.2,1), filter .7s; }
+    .panel .art { position: absolute; inset: 0; pointer-events: none; opacity: .55; transition: opacity .7s, transform 1.6s cubic-bezier(.2,.7,.2,1); }
+    .panel .art svg { width: 100%; height: 100%; display: block; }
+    .art .spin { transform-origin: 50% 50%; transform-box: fill-box; animation: spin 60s linear infinite; }
+    .art .wave rect { transform-origin: 50% 50%; transform-box: fill-box; animation: wave 1.6s ease-in-out infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes wave { 0%,100% { transform: scaleY(.45); } 50% { transform: scaleY(1); } }
+    @media (hover: hover) { .panel:hover .art { opacity: .85; transform: scale(1.03); } }
     .panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,0) 55%); }
     .panel .text { position: relative; z-index: 1; padding: clamp(22px, 3.4vw, 48px); width: 100%; }
     .panel .num { font-size: 12px; letter-spacing: .16em; color: rgba(255,255,255,.6); }
@@ -48,7 +55,7 @@
       .panel .go { margin-top: 10px; }
       .panel .text { padding: 20px 22px; }
     }
-    @media (prefers-reduced-motion: reduce) { .panel, .panel .bg { animation: none; opacity: 1; transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .panel, .panel .bg, .art .spin, .art .wave rect { animation: none; opacity: 1; transition: none; } }
   </style>
 </head>
 <body>
@@ -59,17 +66,62 @@
     // To add, remove or reorder pages, edit this list. The screen divides itself automatically.
     const PAGES = [
       { title: "Photography", text: "Street and documentary series.", href: "/", image: "photography.jpg", bg: "#1a1a1a" },
-      { title: "Engineering CV", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", image: "", bg: "#1b2430" },
-      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", image: "", bg: "#2a2420" },
+      { title: "Engineering", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", art: "engineering", image: "", bg: "#1b2430" },
+      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", art: "translation", image: "", bg: "#2a2420" },
     ];
+
+
+    // Decorative drawings for the tiles without a photo.
+    const ART = {
+      // Blueprint: grid, a turbine-like rotor, dimension lines and an energy curve.
+      engineering: `<svg viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#9fb6d4">
+        <defs>
+          <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke-width=".4" opacity=".45"/></pattern>
+          <pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" stroke-width=".8" opacity=".6"/></pattern>
+        </defs>
+        <rect width="400" height="700" fill="url(#g1)" stroke="none"/><rect width="400" height="700" fill="url(#g2)" stroke="none"/>
+        <g transform="translate(200 230)">
+          <circle r="120" stroke-width="1.2"/><circle r="92" stroke-width=".6" stroke-dasharray="4 6"/><circle r="22" stroke-width="1.2"/><circle r="6" fill="#9fb6d4"/>
+          <path d="M-150 0H150M0 -150V150" stroke-width=".6" stroke-dasharray="10 4 2 4"/>
+          <g class="spin" stroke-width="1.4">
+            <path d="M0-22C30-50 40-90 18-118C8-90-6-60 0-22Z"/>
+            <path d="M0-22C30-50 40-90 18-118C8-90-6-60 0-22Z" transform="rotate(120)"/>
+            <path d="M0-22C30-50 40-90 18-118C8-90-6-60 0-22Z" transform="rotate(240)"/>
+          </g>
+        </g>
+        <g stroke-width=".8"><path d="M80 380V400M320 380V400M80 390H320"/><path d="M80 390l8-4v8zM320 390l-8-4v8z" fill="#9fb6d4"/></g>
+        <text x="200" y="378" fill="#9fb6d4" stroke="none" font-family="Inter, sans-serif" font-size="11" text-anchor="middle" letter-spacing="1">Ø 240</text>
+        <path d="M20 520 C 70 460, 110 460, 150 520 S 230 580, 270 520 S 350 460, 390 520" stroke-width="1.2"/>
+        <path d="M20 520H390" stroke-width=".5" stroke-dasharray="3 5"/>
+        <text x="200" y="556" fill="#9fb6d4" stroke="none" font-family="Inter, sans-serif" font-size="10" letter-spacing="1.5" opacity=".8" text-anchor="middle">η = W / Q  ·  K = Y σ √(πa)</text>
+      </svg>`,
+      // Two scripts meeting, plus a sound waveform for transcription.
+      translation: `<svg viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" fill="#d9c7ad" stroke="none">
+        <text x="62" y="210" font-family="Georgia, serif" font-size="170" opacity=".16">Aa</text>
+        <text x="338" y="360" font-family="Tahoma, 'Noto Naskh Arabic', serif" font-size="110" text-anchor="end" direction="rtl" opacity=".16">ترجمه</text>
+        <g font-family="Inter, sans-serif" font-size="12" letter-spacing="2" opacity=".55">
+          <text x="70" y="250">TRANSLATION</text>
+          <text x="330" y="395" text-anchor="end" direction="rtl" font-family="Tahoma, sans-serif" letter-spacing="0">ترجمه · رونویسی</text>
+        </g>
+        <path d="M75 300 C 140 280, 250 330, 320 300" stroke="#d9c7ad" stroke-width="1" fill="none" opacity=".6"/>
+        <path d="M312 295l10 5-10 6" stroke="#d9c7ad" stroke-width="1" fill="none" opacity=".6"/>
+        <g class="wave" opacity=".55">
+          ${Array.from({ length: 26 }, (_, k) => {
+            const h = 14 + Math.round(70 * Math.abs(Math.sin(k * 0.55) * Math.cos(k * 0.21)));
+            return `<rect x="${70 + k * 10.3}" y="${470 - h / 2}" width="4" height="${h}" rx="2" style="animation-delay:${(k % 9) * 0.12}s"/>`;
+          }).join("")}
+        </g>
+        <text x="70" y="540" font-family="ui-monospace, Menlo, monospace" font-size="11" opacity=".55">[00:01:12] Speaker 1: …</text>
+      </svg>`
+    };
 
     const wrap = document.getElementById("panels");
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     wrap.innerHTML = PAGES.map((p, i) => `
       <a class="panel" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
         ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}')"></div>` : ""}
+        ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
-          <div class="num">${String(i + 1).padStart(2, "0")}</div>
           <h2>${esc(p.title)}</h2>
           <p>${esc(p.text)}</p>
           <span class="go">Open →</span>
