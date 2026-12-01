@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0c0c">
+  <title>Amir Reza Kayvan</title>
+  <meta name="description" content="Amir Reza Kayvan — photography, engineering CV, and translation & transcription CV.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body { background: #0c0c0c; color: #f1efeb; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; overflow: hidden; }
+
+    /* One rectangle per page; they share the screen equally and grow on hover. */
+    .panels { display: flex; height: 100vh; height: 100dvh; gap: 2px; background: #000; }
+    .panel {
+      position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; display: flex; align-items: flex-end;
+      color: inherit; text-decoration: none; background: var(--bg, #161616); container-type: inline-size;
+      transition: flex-grow .7s cubic-bezier(.2,.7,.2,1);
+      opacity: 0; animation: in .9s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 110ms);
+    }
+    @keyframes in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    .panel .bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(.15) brightness(.62); transform: scale(1.04); transition: transform 1.4s cubic-bezier(.2,.7,.2,1), filter .7s; }
+    .panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,0) 55%); }
+    .panel .text { position: relative; z-index: 1; padding: clamp(22px, 3.4vw, 48px); width: 100%; }
+    .panel .num { font-size: 12px; letter-spacing: .16em; color: rgba(255,255,255,.6); }
+    .panel h2 { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: clamp(22px, 10.5cqi, 56px); line-height: .98; overflow-wrap: break-word; hyphens: manual; letter-spacing: -.03em; margin: 12px 0 10px; }
+    .panel p { color: rgba(255,255,255,.72); font-size: clamp(13px, 1.1vw, 15px); max-width: 32ch; }
+    .panel .go { display: inline-block; margin-top: 18px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,.4); padding-bottom: 3px; transition: letter-spacing .5s, border-color .5s; }
+
+    @media (hover: hover) {
+      .panels:hover .panel { flex-grow: .8; }
+      .panels .panel:hover, .panels .panel:focus-visible { flex-grow: 1.6; }
+      .panel:hover .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
+      .panel:hover .go { letter-spacing: .16em; border-color: #fff; }
+    }
+    .panel:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
+
+    .name { position: fixed; top: 0; left: 0; right: 0; z-index: 5; padding: 20px clamp(22px, 3.4vw, 48px); font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; mix-blend-mode: difference; }
+
+    /* Phones and narrow screens: stack the rectangles vertically. */
+    @media (max-width: 760px), (orientation: portrait) and (max-width: 1024px) {
+      .panels { flex-direction: column; }
+      .panel h2 { font-size: clamp(24px, 8vw, 40px); margin: 8px 0 6px; }
+      .panel .go { margin-top: 10px; }
+      .panel .text { padding: 20px 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .panel, .panel .bg { animation: none; opacity: 1; transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="name">Amir Reza Kayvan</div>
+  <nav class="panels" id="panels" aria-label="Pages"></nav>
+
+  <script>
+    // To add, remove or reorder pages, edit this list. The screen divides itself automatically.
+    const PAGES = [
+      { title: "Photography", text: "Street and documentary series.", href: "/", image: "photography.jpg", bg: "#1a1a1a" },
+      { title: "Engineering CV", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", image: "", bg: "#1b2430" },
+      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", image: "", bg: "#2a2420" },
+    ];
+
+    const wrap = document.getElementById("panels");
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    wrap.innerHTML = PAGES.map((p, i) => `
+      <a class="panel" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
+        ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}')"></div>` : ""}
+        <div class="text">
+          <div class="num">${String(i + 1).padStart(2, "0")}</div>
+          <h2>${esc(p.title)}</h2>
+          <p>${esc(p.text)}</p>
+          <span class="go">Open →</span>
+        </div>
+      </a>`).join("");
+  </script>
+</body>
+</html>
