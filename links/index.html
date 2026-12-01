@@ -66,7 +66,7 @@
     // To add, remove or reorder pages, edit this list. The screen divides itself automatically.
     const PAGES = [
       { title: "Photography", text: "Street and documentary series.", href: "/", image: "photography.jpg", bg: "#1a1a1a" },
-      { title: "Engineering", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", art: "engineering", image: "", bg: "#1b2430" },
+      { title: "Engineering", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", image: "engineering.jpg", pos: "62% 30%", bg: "#1b2430" },
       { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", art: "translation", image: "", bg: "#2a2420" },
     ];
 
@@ -99,7 +99,7 @@
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     wrap.innerHTML = PAGES.map((p, i) => `
       <a class="panel" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
-        ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}')"></div>` : ""}
+        ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}'); background-position:${esc(p.pos || "center")}"></div>` : ""}
         ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
           <h2>${esc(p.title)}</h2>
