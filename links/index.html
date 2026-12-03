@@ -23,7 +23,7 @@
       opacity: 0; animation: in .9s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 110ms);
     }
     @keyframes in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
-    .panel .bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(.15) brightness(.62); transform: scale(1.04); transition: transform 1.4s cubic-bezier(.2,.7,.2,1), filter .7s; }
+    .panel .bg { position: absolute; inset: 0; background-size: cover; background-position: var(--pos, center); filter: grayscale(.15) brightness(.62); transform: scale(1.04); transition: transform 1.4s cubic-bezier(.2,.7,.2,1), filter .7s; }
     .panel .art { position: absolute; inset: 0; pointer-events: none; opacity: .55; transition: opacity .7s, transform 1.6s cubic-bezier(.2,.7,.2,1); }
     .panel .art svg { width: 100%; height: 100%; display: block; }
     .art .spin { transform-origin: 50% 50%; transform-box: fill-box; animation: spin 60s linear infinite; }
@@ -55,6 +55,7 @@
       .panels { flex-direction: column; }
       .panel h2 { font-size: min(calc(7.85vw - 3.5px), 40px); white-space: nowrap; margin: 8px 0 6px; }
       .panel .text { padding: 20px 22px; }
+      .panel .bg { background-position: var(--pos-m, var(--pos, center)); }
       .panel .art { transform: scale(.65); }
       .panel:hover .art { transform: scale(.65); }
     }
@@ -69,7 +70,7 @@
     const PAGES = [
       { title: "Photography", text: "Street and documentary series.", href: "/", image: "photography.jpg", bg: "#1a1a1a" },
       { title: "Engineering", text: "MSc Energy Engineering, Politecnico di Milano. Education, experience and projects.", href: "/cv/", image: "engineering.jpg", pos: "45% 40%", bg: "#1b2430" },
-      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", long: true, art: "translation", image: "", bg: "#2a2420" },
+      { title: "Translation & Transcription", text: "English–Persian translation, Persian transcription and AI data annotation.", href: "/cv/translation.html", long: true, image: "translation.jpg", pos: "50% 58%", posMobile: "50% 88%", bg: "#2a2420" },
     ];
 
 
@@ -101,7 +102,7 @@
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     wrap.innerHTML = PAGES.map((p, i) => `
       <a class="panel${p.long ? " long" : ""}" href="${esc(p.href)}" style="--i:${i}; --bg:${esc(p.bg)}">
-        ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}'); background-position:${esc(p.pos || "center")}"></div>` : ""}
+        ${p.image ? `<div class="bg" style="background-image:url('${esc(p.image)}'); --pos:${esc(p.pos || "center")}; --pos-m:${esc(p.posMobile || p.pos || "center")}"></div>` : ""}
         ${p.art ? `<div class="art" aria-hidden="true">${ART[p.art]}</div>` : ""}
         <div class="text">
           <h2>${esc(p.title.split(" ").slice(0, -1).join(" "))} <span class="last">${esc(p.title.split(" ").pop())}<span class="chev" aria-hidden="true"><svg viewBox="0 0 5.5 18"><path d="M1 1.5L4.5 9L1 16.5"/></svg></span></span></h2>
