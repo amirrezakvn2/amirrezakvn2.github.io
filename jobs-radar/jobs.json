@@ -1,6 +1,122 @@
 {
- "updated": "2026-12-04T15:42:17+00:00",
+ "updated": "2026-12-04T23:38:15+00:00",
  "jobs": [
+  {
+   "id": "aalto-offshore-wind-climate-risk-phd",
+   "title": "Doctoral Researcher: Cascading Energy-System Risks from Climate Impacts on Offshore Wind",
+   "org": "Aalto University — Energy Conversion and Systems group",
+   "location": "Espoo, Finland",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Model how climate impacts on offshore wind cascade through the energy system",
+   "requirements": "MSc mechanical or energy engineering, very good grades; MATLAB/Python",
+   "paid": "Funded (~€3,100/month gross, rising)",
+   "duration": "2 + 1–2 yrs, start spring 2027",
+   "details": "Department of Energy and Mechanical Engineering; energy-system modelling, optimisation, system dynamics and GIS. Final-year master's students can apply if the degree is finished before the start. Asks specifically for energy engineers.",
+   "deadline": "2026-12-15",
+   "source": "Aalto University job portal",
+   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-cascading-energy-system-risk-pathways-related-to-climate-change-impacts-on",
+   "tags": [
+    "offshore wind",
+    "energy systems",
+    "risk"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "aalto-offshore-wind-ice-loads-phd",
+   "title": "Doctoral Researcher: Future Sea-Ice Risks for Offshore Wind",
+   "org": "Aalto University — Marine and Arctic Technology",
+   "location": "Espoo, Finland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Numerical models of ice loads on offshore wind farms and their cables",
+   "requirements": "MSc mechanical/civil/computational eng.; FEM/DEM; Python/MATLAB/C++",
+   "paid": "Funded (~€3,100/month gross, rising)",
+   "duration": "PhD (~4 yrs)",
+   "details": "ICROSS project funded by the DNV Foundation, using discrete-element and finite-element models of sea ice: ridging, ice loads on structures and seabed cables, and winter navigation near wind farms. Results may feed into design standards. Finite-element experience is valued.",
+   "deadline": "2026-12-15",
+   "source": "Aalto University job portal",
+   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-future-ice-conditions-related-risks-on-offshore-wind-and-related-energy",
+   "tags": [
+    "offshore wind",
+    "FEM",
+    "ice loads"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "aalto-offshore-wind-winter-nav-phd",
+   "title": "Doctoral Researcher: Risk Assessment for Offshore Wind Installations and Winter Navigation",
+   "org": "Aalto University — Marine and Arctic Technology",
+   "location": "Espoo, Finland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Risk assessment of ship traffic and sea ice around offshore wind farms",
+   "requirements": "MSc maritime, mechanical or safety eng.; modelling or data analysis",
+   "paid": "Funded (~€3,100/month gross, rising)",
+   "duration": "PhD (~4 yrs)",
+   "details": "Interdisciplinary project on the safety and resilience of winter navigation near offshore wind installations, using simulation, geospatial and data analysis (Python, MATLAB, GIS). Mechanical engineers are eligible.",
+   "deadline": "2026-12-15",
+   "source": "Aalto University job portal",
+   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-risk-assessment-for-offshore-wind-energy-installations-and-winter-navigation",
+   "tags": [
+    "offshore wind",
+    "risk",
+    "maritime"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "aau-windconnect-wtg-msca-phd",
+   "title": "MSCA PhD: Transient Stability of Wind Turbine Generators under Grid Faults (WindConnect)",
+   "org": "Aalborg University — AAU Energy",
+   "location": "Aalborg, Denmark",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Large-signal modelling and stability analysis of wind turbine generators during faults",
+   "requirements": "MSc electrical/energy engineering; power electronics or grid modelling",
+   "paid": "Funded (MSCA salary + allowances)",
+   "duration": "3 yrs, start Mar 2027",
+   "details": "Marie Skłodowska-Curie doctoral network (WindConnect) with international secondments. MSCA mobility rule applies (normally not resident in Denmark for more than 12 of the last 36 months). Grid-side wind topic, stronger on electrical than mechanical skills.",
+   "deadline": "2026-12-11",
+   "source": "Aalborg University job portal",
+   "url": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/990638",
+   "tags": [
+    "wind turbines",
+    "MSCA",
+    "grid faults"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 11 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
   {
    "id": "aegis-msca-dn-2027",
    "title": "AEGIS MSCA Doctoral Network: 15 PhDs in Sustainable Computing & Energy Systems",
@@ -298,6 +414,37 @@
    "statusNote": "Likely closed: posted Mar 2026 for a 1 Jul 2026 start."
   },
   {
+   "id": "epfl-imos-trustworthy-ai-plant-phd",
+   "title": "PhD: Trustworthy AI for Autonomous Plant Operations",
+   "org": "EPFL — Intelligent Maintenance and Operations Systems (IMOS) Lab",
+   "location": "Lausanne, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "AI agents that monitor, diagnose and operate process plants safely",
+   "requirements": "MSc engineering/CS; ML, process or reliability modelling; fluent English",
+   "paid": "Funded (EPFL doctoral salary)",
+   "duration": "PhD (~4 yrs, 1-year renewable contracts)",
+   "details": "IMOS lab (intelligent maintenance and operations) project combining learning-based and agentic AI with physics-informed process models and digital twins to detect, diagnose and handle abnormal plant situations, with a focus on uncertainty and verified decisions. Start as soon as possible or by agreement. You must also apply in parallel to an EPFL doctoral school (EDOC), which has its own deadlines. Strong fit for predictive maintenance and digital twins.",
+   "deadline": "not stated",
+   "source": "EPFL job portal",
+   "url": "https://careers.epfl.ch/job/Lausanne-PhD-Student-in-Trustworthy-AI-for-Autonomous-Plant-Operations/1165540855/",
+   "tags": [
+    "digital twin",
+    "anomaly detection",
+    "predictive maintenance",
+    "AI agents"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. No fixed deadline; parallel EDOC application required (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
    "id": "eth-esa-sydef-phd",
    "title": "Doctoral Researcher: Energy Systems Modelling, AI & Digitalization (SyDEF)",
    "org": "ETH Zurich – Chair of Energy Systems Analysis",
@@ -326,6 +473,35 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "check",
    "statusNote": "May be closed: one job board lists deadline 18 Nov 2026, but ETH often keeps posts open until filled. Check jobs.ethz.ch (official: https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k)."
+  },
+  {
+   "id": "eth-ideal-ml-engineering-design-phd",
+   "title": "Doctoral Position: Machine Learning for Engineering Design",
+   "org": "ETH Zurich — IDEAL Lab (Prof. Mark Fuge), D-MAVT",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "ML/AI methods for engineering design (power generation, robotics, aerospace)",
+   "requirements": "MSc engineering, maths, CS or physics; strong English; ML interest",
+   "paid": "Funded (ETH doctoral salary)",
+   "duration": "PhD (~4 yrs)",
+   "details": "One to two open doctoral positions in the Mechanical and Process Engineering department; topics include transfer learning, design for robotic manufacturing and engineering benchmarks. Zoom interviews in the weeks of 25 Jan and 1 Feb 2027, with decisions before 1 March, so apply by mid-January. Good bridge between a mechanical background and ML.",
+   "deadline": "not stated",
+   "source": "ETH Zurich job portal",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_AUmT7tc75KfdQZK3sA",
+   "tags": [
+    "machine learning",
+    "engineering design",
+    "mechanical"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. No fixed deadline; interviews late Jan 2027, so apply by mid-January (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
    "id": "eth-loco-dc-phd",
@@ -386,6 +562,35 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "check",
    "statusNote": "Posting found on ETH's portal but no deadline shown — confirm it's still listed."
+  },
+  {
+   "id": "eth-transcritical-heatpump-phd",
+   "title": "Doctoral Position: Model-Based Optimization of Industrial Heat Pumps",
+   "org": "ETH Zurich — Energy and Process Systems Engineering",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Design tools and demonstration for 160–250 °C transcritical industrial heat pumps",
+   "requirements": "Excellent MSc in mechanical, energy, process or chemical engineering",
+   "paid": "Funded (ETH doctoral salary)",
+   "duration": "PhD (~4 yrs), start from 1 Apr 2027",
+   "details": "Combines system-level cycle modelling, refrigerant property characterisation and an experimental demonstrator for high-temperature industrial heat pumps. Apply only through ETH's online portal by 3 Jan 2027; interviews end of January or early February. Strong thermal-energy fit.",
+   "deadline": "2027-01-03",
+   "source": "ETH Zurich job portal",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_MpbNPi2TQ0Z1GQQIht",
+   "tags": [
+    "heat pumps",
+    "industrial decarbonisation",
+    "thermodynamics"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 3 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
    "id": "fortum-nntp-2027",
@@ -565,6 +770,122 @@
    "statusNote": "Closed: TU Dublin listing expired (Sep/Oct 2026). Ask phd@tudublin.ie about a new round."
   },
   {
+   "id": "kth-building-renewable-control-lic",
+   "title": "Doctoral Student (Licentiate): Building Automation and Renewable Control",
+   "org": "KTH Royal Institute of Technology — Civil and Architectural Engineering",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Predictive control linking building HVAC, renewables and storage to BMS",
+   "requirements": "MSc energy, control or building-services engineering or related",
+   "paid": "Funded (KTH doctoral salary)",
+   "duration": "Licentiate (~2.5 yrs), 20% teaching",
+   "details": "Develops automated onboarding, modelling and predictive control of HVAC and renewable systems in positive-energy buildings, tested in real buildings with industry partners. Note: the target is a licentiate (a half-PhD), not a full doctorate.",
+   "deadline": "2027-01-15",
+   "source": "KTH Royal Institute of Technology job portal",
+   "url": "https://kth.varbi.com/en/what:job/jobID:993325/",
+   "tags": [
+    "building energy",
+    "control",
+    "renewables"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Jan 2027 (licentiate, not a full PhD) (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "kth-probabilistic-ml-fluids-phd",
+   "title": "Doctoral Student: Probabilistic Machine Learning for Fluid Mechanics",
+   "org": "KTH Royal Institute of Technology — FLOW, Engineering Mechanics",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Probabilistic ML for inference, data assimilation and control of turbulent flows",
+   "requirements": "MSc engineering mechanics, physics, applied maths or related; ML",
+   "paid": "Funded (KTH doctoral salary)",
+   "duration": "PhD (~4–5 yrs)",
+   "details": "Develops trustworthy probabilistic methods that combine simulations and sparse experimental data, applied to charged turbulent flows such as those in power transformers. Strong ML and physics fit.",
+   "deadline": "2026-12-21",
+   "source": "KTH Royal Institute of Technology job portal",
+   "url": "https://kth.varbi.com/en/what:job/jobID:982870/",
+   "tags": [
+    "probabilistic ML",
+    "CFD",
+    "power transformers"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 21 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "kth-ready-robust-grids-phd",
+   "title": "Doctoral Students: Robust Power Grids (READY competence centre)",
+   "org": "KTH Royal Institute of Technology — Electrical Engineering",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Resilient grid design, operation and asset management under extreme conditions",
+   "requirements": "MSc power/electrical/energy systems, engineering physics or related",
+   "paid": "Funded (KTH doctoral salary)",
+   "duration": "PhD (~4–5 yrs)",
+   "details": "Several PhD positions in a 2027–2031 centre with Uppsala University, Hitachi Energy, Svenska kraftnät, Vattenfall, E.ON and NKT. Areas include robust grid and HVDC design, operation under extreme events and asset management. Energy-systems graduates are eligible.",
+   "deadline": "2027-02-11",
+   "source": "KTH Royal Institute of Technology job portal",
+   "url": "https://kth.varbi.com/en/what:job/jobID:995041/",
+   "tags": [
+    "power grids",
+    "resilience",
+    "industry partners"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 11 Feb 2027 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "kth-surpass-digital-twin-lic",
+   "title": "Doctoral Student (Licentiate): Physics-Informed and Data-Driven Modelling for Digital Twins",
+   "org": "KTH Royal Institute of Technology — Civil and Architectural Engineering",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Surrogate models for digital twins of repaired infrastructure (FE + monitoring data)",
+   "requirements": "MSc civil, structural or mechanical engineering; FE modelling",
+   "paid": "Funded (KTH doctoral salary)",
+   "duration": "Licentiate (~2.5 yrs)",
+   "details": "Part of the Horizon Europe SURPASS project: monitoring-based damage assessment and physics-informed surrogate models calibrated with finite-element simulations and experiments. Note: the target is a licentiate (a half-PhD), not a full doctorate.",
+   "deadline": "2027-01-07",
+   "source": "KTH Royal Institute of Technology job portal",
+   "url": "https://kth.varbi.com/en/what:job/jobID:991500/",
+   "tags": [
+    "digital twin",
+    "surrogate models",
+    "FEM"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 7 Jan 2027 (licentiate, not a full PhD) (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
    "id": "lcp-energy-modelling-grad-2027",
    "title": "Energy Modelling & Technology Development Graduate Programme 2027",
    "org": "Lane Clark & Peacock (LCP Delta)",
@@ -622,6 +943,122 @@
    "found": "2026-12-03T21:30:00Z",
    "status": "check",
    "statusNote": "Probably closed: the listing is ~8 months old. Confirm on jobs.ac.uk."
+  },
+  {
+   "id": "ntnu-compact-steam-cycles-phd",
+   "title": "PhD Candidate: Thermal Cycling of Compact Steam Cycles",
+   "org": "NTNU — Department of Energy and Process Engineering",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Transient thermal analysis of compact steam cycles from lab data and simulation",
+   "requirements": "MSc mechanical/energy engineering; modelling and scripting",
+   "paid": "NOK 580,000/year gross",
+   "duration": "3 yrs, start by Aug 2027",
+   "details": "Supervised by Prof. Lars O. Nord (thermal power plants, process modelling). Numerical and experimental work, including automated scripting to process steam-lab measurements. Thermal power-plant fit.",
+   "deadline": "2026-12-15",
+   "source": "NTNU job portal",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311478/phd-candidate-within-thermal-cycling-of-compact-steam-cycles",
+   "tags": [
+    "steam cycles",
+    "thermal analysis",
+    "power plants"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "ntnu-flexibuild-predictive-control-phd",
+   "title": "PhD Candidate: Predictive Control and Energy Flexibility in Smart Buildings (FLEXI-BUILD)",
+   "org": "NTNU — Civil and Environmental Engineering",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Human-in-the-loop predictive control for building load shifting and peak cuts",
+   "requirements": "MSc; Python/MATLAB data analysis; forecasting or ML a plus",
+   "paid": "NOK 580,000/year gross",
+   "duration": "3 yrs",
+   "details": "EU-funded project combining forecasts, building thermal dynamics and user preferences, integrated into existing building management systems. Load forecasting and ML experience are listed as assets.",
+   "deadline": "2026-12-15",
+   "source": "NTNU job portal",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/312375/phd-candidate-in-predictive-control-and-energy-flexibility-in-smart-buildings",
+   "tags": [
+    "forecasting",
+    "building energy",
+    "control"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "ntnu-power-state-estimation-phd",
+   "title": "PhD Candidate: Power System State Estimation",
+   "org": "NTNU — Department of Electric Energy",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Data-driven state estimation for grids with massive renewables",
+   "requirements": "MSc power/energy engineering; ML or statistics; Python",
+   "paid": "NOK 580,000/year gross",
+   "duration": "3 yrs (+3–12 months possible)",
+   "details": "Works within the p-SWAMP and INNO4GRID projects on wide-area monitoring and renewables integration. Data-driven, ML and statistical methods are explicitly wanted.",
+   "deadline": "2027-01-06",
+   "source": "NTNU job portal",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311829/phd-candidate-in-power-system-state-estimation",
+   "tags": [
+    "power systems",
+    "state estimation",
+    "machine learning"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 6 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "ntnu-reliability-ai-systems-phd",
+   "title": "PhD Candidate: Reliability Science for AI-Enabled Systems",
+   "org": "NTNU — Norwegian University of Science and Technology",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Methods to assess and improve the reliability of AI-enabled industrial systems",
+   "requirements": "MSc mechanical/industrial eng. or CS; ML knowledge; programming",
+   "paid": "NOK 580,000/year gross",
+   "duration": "3 yrs",
+   "details": "Combines reliability engineering, AI, prognostics and health management (PHM) and industrial decision support, with academic and industry partners. Master's students can apply if the degree is finished before the start. Very close to predictive maintenance and condition monitoring.",
+   "deadline": "2027-01-10",
+   "source": "NTNU job portal",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/312534/phd-candidate-in-reliability-science-for-ai-enabled-systems",
+   "tags": [
+    "reliability",
+    "PHM",
+    "machine learning"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 10 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
    "id": "orsted-grad-2027",
@@ -1005,6 +1442,36 @@
    "found": "2026-12-04T12:35:00Z",
    "status": "open",
    "statusNote": "Open — closes 13 Dec 2026 (apply via careers.tudelft.nl). Supervisor: Dr. Pedro P. Vergara."
+  },
+  {
+   "id": "tue-co2urage-renewable-capture-phd",
+   "title": "PhD: Dynamic CO₂ Capture and Conversion with Intermittent Renewable Power",
+   "org": "Eindhoven University of Technology (TU/e)",
+   "location": "Eindhoven, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Electrified reactors for direct air capture running on variable renewable power",
+   "requirements": "MSc chemical or mechanical engineering, applied physics or related",
+   "paid": "€3,204–4,051/month + 8% holiday + 8.3% bonus",
+   "duration": "4 yrs (10–15% teaching)",
+   "details": "Part of the CO2URAGE consortium on electrified production of syngas, methane and methanol from captured CO₂, covering heat recovery and sorbent regeneration as power availability changes. Mechanical engineers are eligible.",
+   "deadline": "2026-12-11",
+   "source": "Eindhoven University of Technology (TU/e) job portal",
+   "url": "https://tue.varbi.com/en/what:job/jobID:989670/",
+   "tags": [
+    "CO2 capture",
+    "power-to-X",
+    "heat transfer"
+   ],
+   "found": "2026-12-04T16:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 11 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
    "id": "uea-phd-windcm",
