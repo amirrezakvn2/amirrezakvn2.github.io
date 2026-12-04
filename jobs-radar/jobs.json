@@ -1,0 +1,1157 @@
+{
+ "updated": "2026-12-04T15:42:17+00:00",
+ "jobs": [
+  {
+   "id": "aegis-msca-dn-2027",
+   "title": "AEGIS MSCA Doctoral Network: 15 PhDs in Sustainable Computing & Energy Systems",
+   "org": "AEGIS Marie Skłodowska-Curie Doctoral Network",
+   "location": "Denmark + European partners",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "PhD research incl. digital twins, energy modelling and machine learning.",
+   "requirements": "Master's degree; MSCA mobility rule (not lived in host country >12 of last 36 months).",
+   "paid": "Funded (MSCA salary + mobility allowance)",
+   "duration": "36 months",
+   "details": "Horizon Europe MSCA network with 15 positions. Research topics include digital twins, energy modelling, ML and workload optimisation. MSCA salaries are among the best for PhDs in Europe. Check which host universities/projects match energy engineering.",
+   "deadline": "2027-03-31",
+   "source": "euraxess.ec.europa.eu",
+   "url": "https://euraxess.ec.europa.eu/worldwide/india/news/denmark-15-funded-phd-positions-available-sustainable-computing-and-energy",
+   "tags": [
+    "MSCA",
+    "digital twin",
+    "energy modelling"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Network deadline 31 Mar 2027, but individual projects close earlier (Aalto project: 15 Dec 2026). Contact aegis@compute.dtu.dk."
+  },
+  {
+   "id": "basf-pdm-2027",
+   "title": "Internship Predictive Maintenance (m/f/d)",
+   "org": "BASF",
+   "location": "Ludwigshafen, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Integrate plant machines into condition-monitoring / predictive-maintenance systems.",
+   "requirements": "Enrolled BSc/MSc in engineering or physics; mandatory internship.",
+   "paid": "Paid (German intern rate)",
+   "duration": "5–6 months, from Jan 2027",
+   "details": "Mandatory (Pflichtpraktikum) placement of five to six months, optionally extended with a voluntary placement. Hands-on predictive maintenance in a chemical plant. Germany: EU students or enrolled students with valid residence permit.",
+   "deadline": "apply ASAP (Jan 2027 start)",
+   "source": "basf.jobs",
+   "url": "https://basf.jobs/dark_blue_EMEA/job/Internship-Predictive-Maintenance-(mfd)/106019-en_US/",
+   "tags": [
+    "predictive maintenance",
+    "condition monitoring",
+    "Europe"
+   ],
+   "found": "2026-12-03T12:00:00Z",
+   "status": "open",
+   "statusNote": "Still advertised (reposted several times). Needs good German as well as English."
+  },
+  {
+   "id": "cranfield-phd-dt-offshore",
+   "title": "Funded PhD: Digital Twins for Offshore Wind Systems",
+   "org": "Cranfield University",
+   "location": "Cranfield, UK",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "renew",
+    "phd",
+    "mech"
+   ],
+   "mlFit": true,
+   "role": "Physics models + AI + structural health monitoring for wind predictive maintenance.",
+   "requirements": "Good degree in Mech/Aero/related; open to any nationality.",
+   "paid": "Funded studentship (Horizon Europe)",
+   "duration": "3–4 years",
+   "details": "Fully funded and open to all nationalities. Start date not shown in search results — check the page for the current round.",
+   "deadline": "check site",
+   "source": "cranfield.ac.uk",
+   "url": "https://www.cranfield.ac.uk/research/phd/digital-twins-for-offshore-wind-systems",
+   "tags": [
+    "digital twin",
+    "offshore wind",
+    "SHM"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "closed",
+   "statusNote": "Closed: deadline was 26 Aug 2026 (checked 2026-12-04)."
+  },
+  {
+   "id": "dtu-met2adapt-rbm-wind-phd",
+   "title": "PhD Scholarship (MSCA MET2ADAPT): Risk-Based Maintenance Planning for Wind Turbine Components",
+   "org": "DTU Wind and Energy Systems",
+   "location": "Roskilde, Denmark",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "renew",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Digital-twin-assisted tools for real-time risk-based maintenance decisions on wind turbine components.",
+   "requirements": "Relevant MSc (wind/mechanical/energy); reliability, digital twins; MSCA eligibility.",
+   "paid": "Funded (MSCA salary)",
+   "duration": "3 years",
+   "details": "Part of the MET2ADAPT MSCA Doctoral Network (16 doctoral candidates) on metamaterials for wind and wave energy. MSCA mobility rule applies: you must not have lived in Denmark for more than 12 months in the last 3 years. Direct predictive-maintenance and digital-twin fit. Some sister posts closed on 2026-11-01, so check the deadline is still open.",
+   "deadline": "check site",
+   "source": "Jobindex / DTU",
+   "url": "https://www.jobindex.dk/vis-job/h1630124?lang=en",
+   "tags": [
+    "MSCA",
+    "digital twin",
+    "maintenance",
+    "wind",
+    "Denmark"
+   ],
+   "found": "2026-12-04T12:35:00Z",
+   "status": "closed",
+   "statusNote": "Closed: deadline was Feb/Mar 2026 (checked 2026-12-04)."
+  },
+  {
+   "id": "dtu-phd-dt-wind",
+   "title": "PhD Scholarship: Next-Generation Digital Twins for Wind Turbines",
+   "org": "DTU Wind and Energy Systems",
+   "location": "Roskilde / Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "renew",
+    "phd",
+    "mech"
+   ],
+   "mlFit": true,
+   "role": "Digital twins for wind turbine operation and maintenance.",
+   "requirements": "Master's in mech/wind/related engineering.",
+   "paid": "Funded (Danish PhD salary)",
+   "duration": "3 years",
+   "details": "Danish PhDs are salaried employees, so pay is good. Deadline not shown in search results — confirm on DTU's vacancy page.",
+   "deadline": "check site",
+   "source": "researchersjob.com",
+   "url": "https://researchersjob.com/phd-scholarship-in-next-generation-digital-twins/",
+   "tags": [
+    "digital twin",
+    "wind",
+    "Denmark"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "closed",
+   "statusNote": "Closed: deadline was 31 Oct 2026 (checked 2026-12-04)."
+  },
+  {
+   "id": "edf-stage-fm-renew-forecast",
+   "title": "Stage: Foundation Models for Renewable Production Forecasting",
+   "org": "EDF (DOAAT)",
+   "location": "Saint-Denis, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "renew",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Benchmark time-series foundation models against EDF's current renewable production forecasts.",
+   "requirements": "Bac+4/+5; ML/deep learning, time series, Python (PyTorch).",
+   "paid": "Paid (gratification not stated)",
+   "duration": "not stated",
+   "details": "Posted 3 Nov 2026 (ref 2026-184893). State-of-the-art review, experimental comparison across forecast horizons, compute/robustness analysis and industrialisation proposals for DOAAT's forecasting platforms. Posting is in French — French likely required. Excellent energy + ML forecasting fit; start date reported around early 2027.",
+   "deadline": "not stated",
+   "source": "EDF Recrute",
+   "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-184893",
+   "tags": [
+    "forecasting",
+    "foundation models",
+    "renewables",
+    "France"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "check",
+   "statusNote": "Could not confirm; EDF postings usually need French."
+  },
+  {
+   "id": "edf-stage-ia-optim-energie",
+   "title": "Stage: AI for Energy Optimisation",
+   "org": "EDF",
+   "location": "Saint-Denis, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Apply AI methods to support EDF's energy optimisation business teams.",
+   "requirements": "not stated (engineering/data-science master's level).",
+   "paid": "Paid (gratification not stated)",
+   "duration": "not stated",
+   "details": "Listed on Welcome to the Jungle. Details beyond the title were not confirmed (EDF site blocked from this session). French likely required. Check the posting for start date and scope.",
+   "deadline": "check site",
+   "source": "Welcome to the Jungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/edf/jobs/stage-intelligence-artificielle-au-service-des-metiers-de-l-optimisation-energetique-f-h_saint-denis",
+   "tags": [
+    "AI",
+    "optimisation",
+    "France"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open"
+  },
+  {
+   "id": "edf-stage-pdm-nuclear-instrum",
+   "title": "Stage: Multi-source Data Analysis for Predictive Maintenance of Nuclear Instrumentation",
+   "org": "EDF (mirror lists Framatome)",
+   "location": "Rhône region, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Analyse multi-source plant data to build predictive maintenance for nuclear instrumentation.",
+   "requirements": "Final-year engineering/master's; data analysis and Python (details not stated).",
+   "paid": "Paid (gratification not stated)",
+   "duration": "not stated",
+   "details": "May lead to a CIFRE industrial PhD from October 2027. A mirror page names Framatome as the employer, so verify on the official listing. French almost certainly required. Strong predictive-maintenance fit in power generation.",
+   "deadline": "not stated",
+   "source": "freehire (EDF listing)",
+   "url": "https://freehire.me/jobs/stage-analyse-de-donnees-multi-sources-pour-la-maintenance-predictive-de-l-instrum-nucleaire-f-h-groupe-edf-gs7auz74",
+   "tags": [
+    "predictive maintenance",
+    "nuclear",
+    "CIFRE path",
+    "France"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open"
+  },
+  {
+   "id": "element61-pdm",
+   "title": "Internship: ML-driven Predictive Maintenance on Industrial Equipment",
+   "org": "element61",
+   "location": "Belgium",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build ML predictive-maintenance models on industrial equipment data.",
+   "requirements": "Master's student in engineering / data science.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Data consultancy internship centred on predictive maintenance. Check whether it's a thesis or regular internship on the posting.",
+   "deadline": "not stated",
+   "source": "element61.be",
+   "url": "https://www.element61.be/en/vacancy/building-ml-driven-predictive-maintenance-industrial-equipment-%E2%80%93-ab-test",
+   "tags": [
+    "predictive maintenance",
+    "ML",
+    "Belgium"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Could not confirm it's still open."
+  },
+  {
+   "id": "engie-be-data-pdm-intern",
+   "title": "Internship: Data Predictive Maintenance",
+   "org": "ENGIE Belgium",
+   "location": "Linkebeek, Belgium",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Data-science internship building predictive maintenance on energy assets.",
+   "requirements": "Master's student in engineering/data science (details not stated).",
+   "paid": "Paid (rate not stated)",
+   "duration": "3-6 months",
+   "details": "Republished 8 Sept 2026 on aggregators; original version targeted summer 2026, so confirm a 2027 intake is open. Durations listed as 4-6 months / minimum 3 months. Predictive maintenance on energy infrastructure — good ML fit.",
+   "deadline": "check site",
+   "source": "ENGIE careers",
+   "url": "https://jobs.engie.com/job/Internship-Data-Predictive-Maintenance/62586-en_US/",
+   "tags": [
+    "predictive maintenance",
+    "Belgium",
+    "data"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "closed",
+   "statusNote": "Likely closed: posted Mar 2026 for a 1 Jul 2026 start."
+  },
+  {
+   "id": "eth-esa-sydef-phd",
+   "title": "Doctoral Researcher: Energy Systems Modelling, AI & Digitalization (SyDEF)",
+   "org": "ETH Zurich – Chair of Energy Systems Analysis",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Develop methods to represent digitalization in large-scale energy system models.",
+   "requirements": "MSc; energy systems, optimisation, ML or data science background.",
+   "paid": "Funded (ETH doctoral salary)",
+   "duration": "not stated (100% fixed-term)",
+   "details": "Industry-financed SyDEF project led by Dr. Fabian Heymann with PSI (Dr. Evangelos Panos) and Prof. Russell McKenna; collaboration with PSI's Laboratory of Energy Systems Analysis. Apply via ETH portal only. Deadline and start not confirmed.",
+   "deadline": "check site",
+   "source": "ApplyKite (ETH listing)",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k",
+   "tags": [
+    "energy systems",
+    "AI",
+    "Switzerland",
+    "PhD"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "check",
+   "statusNote": "May be closed: one job board lists deadline 18 Nov 2026, but ETH often keeps posts open until filled. Check jobs.ethz.ch (official: https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k)."
+  },
+  {
+   "id": "eth-loco-dc-phd",
+   "title": "Doctoral Researcher: Energy Systems, Data Centers and Digitalization (LOCO-DC)",
+   "org": "ETH Zurich – Chair of Energy Systems Analysis",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "ml",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Optimise data-centre locations within multi-energy systems (SNSF project).",
+   "requirements": "MSc in energy/engineering; optimisation and modelling skills.",
+   "paid": "Funded (ETH doctoral salary)",
+   "duration": "not stated",
+   "details": "SNSF-financed LOCO-DC project led by Dr. Fabian Heymann on locational optimisation of data centres in multi-energy systems (heat reuse, grid integration). Deadline not confirmed.",
+   "deadline": "check site",
+   "source": "AcademicJobs (ETH listing)",
+   "url": "https://www.academicjobs.com/university-jobs/doctoral-researcher-in-energy-systems-data-centers-and-digitalization-zurich-zurich/421460",
+   "tags": [
+    "data centres",
+    "multi-energy",
+    "Switzerland"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "closed",
+   "statusNote": "Closed: listing says no longer accepting applications (checked 2026-12-04)."
+  },
+  {
+   "id": "eth-phd-ml-hydro-riverflow",
+   "title": "PhD: ML Predictions of River Flow & Water Temperature in a Changing Climate",
+   "org": "ETH Zurich",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "renew",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "ML forecasting of Swiss river flow/temperature for hydropower and thermal-plant risk.",
+   "requirements": "MSc in engineering/environmental science; ML and hydrology interest.",
+   "paid": "Funded (ETH doctoral salary)",
+   "duration": "not stated",
+   "details": "Funded under SWEET programme, RECIPE project; links to hydrological drought risk for hydropower and riverine heatwave risk for thermal power plants. Deadline not confirmed — check ETH portal.",
+   "deadline": "check site",
+   "source": "ETH jobs",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_D4FRVpNEgr7F0vssLi",
+   "tags": [
+    "hydropower",
+    "forecasting",
+    "ML",
+    "Switzerland"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "check",
+   "statusNote": "Posting found on ETH's portal but no deadline shown — confirm it's still listed."
+  },
+  {
+   "id": "fortum-nntp-2027",
+   "title": "Nordic Nuclear Trainee Program 2027",
+   "org": "Fortum, TVO, Uniper & Vattenfall",
+   "location": "Finland / Sweden",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "One-year trainee rotations across four Nordic nuclear power companies.",
+   "requirements": "Recent master's in energy, mechanical, nuclear or related engineering.",
+   "paid": "Paid (full-time salary)",
+   "duration": "1 year",
+   "details": "Applications open for 2027. Nuclear-focused but run jointly by major utilities, so it's a strong entry into Nordic energy companies.",
+   "deadline": "check site",
+   "source": "fortum.com",
+   "url": "https://www.fortum.com/careers/NNTP",
+   "tags": [
+    "nuclear",
+    "Nordics",
+    "trainee"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "closed",
+   "statusNote": "Closed: applications ended 20 Sep 2026; programme runs Jan–Dec 2027."
+  },
+  {
+   "id": "hitachi-baden-fm-grids-intern",
+   "title": "Internship: Foundation Models and Optimization for Power Grids (80-100%)",
+   "org": "Hitachi Energy Research",
+   "location": "Baden-Dättwil, Switzerland",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build ML/foundation models plus numerical optimisation for power-grid monitoring.",
+   "requirements": "Enrolled MSc; numerical optimisation, PyTorch; GNNs a plus.",
+   "paid": "Paid (rate not stated)",
+   "duration": "6 months",
+   "details": "On-site at Hitachi Energy's Swiss research centre. Non-EU/EFTA citizens need an official university certificate showing the internship is mandatory. Combines grid physics, foundation models and optimisation — top ML + energy fit.",
+   "deadline": "not stated",
+   "source": "Hitachi Energy careers",
+   "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-217719",
+   "tags": [
+    "foundation models",
+    "power grids",
+    "GNN",
+    "Switzerland"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open",
+   "statusNote": "Listed: ML / foundation models to speed up real-time grid monitoring algorithms."
+  },
+  {
+   "id": "iberdrola-alumni-practicas-2027",
+   "title": "Programa Prácticas Alumni 2027",
+   "org": "Iberdrola España",
+   "location": "Madrid, Spain",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Six-month part-time internship in areas incl. renewables, network projects, smart grids.",
+   "requirements": "Enrolled student with ≥50% credits passed; Spanish likely required.",
+   "paid": "Paid (rate not stated)",
+   "duration": "6 months (Feb–Jul 2027, mornings 09:00–13:00)",
+   "details": "Apply via Iberdrola's Workday job channel to the 'Programa Iberdrola Alumni' vacancy. Requires current university enrolment, so suitable only while still a master's student. Areas include Renovables, Proyectos de Redes and Smart Grids. Spanish-language programme.",
+   "deadline": "check site",
+   "source": "Iberdrola Workday",
+   "url": "https://iberdrola.wd3.myworkdayjobs.com/es/Iberdrola/job/Espaa-Madrid/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
+   "tags": [
+    "prácticas",
+    "smart grids",
+    "Spain"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "check",
+   "statusNote": "2027 call not confirmed; Spain-based, Feb–Jul, must be enrolled."
+  },
+  {
+   "id": "imperial-msca-ibr-dt",
+   "title": "MSCA Doctoral Researcher: AI for Stability of Inverter-Based Power Systems",
+   "org": "Imperial College London",
+   "location": "London, UK",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "AI/ML uncertainty quantification, stability certification and an AI-enabled digital twin.",
+   "requirements": "Master's in electrical/energy engineering or related; MSCA mobility rule.",
+   "paid": "Funded (MSCA salary)",
+   "duration": "~3 years, start Apr–Sep 2027",
+   "details": "Power systems dominated by inverter-based resources (wind, solar, batteries). Includes developing an AI-enabled digital twin for validation. Strong fit for energy engineering + ML.",
+   "deadline": "2027-01-03",
+   "source": "freehire.me (aggregator)",
+   "url": "https://freehire.me/jobs/marie-sklodowska-curie-doctoral-network-researcher-imperial-college-london-swinop6x",
+   "tags": [
+    "MSCA",
+    "power systems",
+    "digital twin",
+    "UK"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Closes 3 Jan 2027; start Feb–Sep 2027 (jobs.ac.uk ref ENG04111 may be this post)."
+  },
+  {
+   "id": "ipercept-pdm",
+   "title": "Predictive Maintenance Internship",
+   "org": "IPercept",
+   "location": "Stockholm, Sweden",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Assess mechanical health of machines from real sensor data.",
+   "requirements": "Student in Mechanical, Mechatronics or similar engineering.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "IPercept is a predictive-maintenance start-up for metalworking machines. Explicitly asks for mechanical students, which is rare for PdM roles.",
+   "deadline": "not stated",
+   "source": "thehub.io",
+   "url": "https://thehub.io/jobs/68b6eb83eb367b63dfa8a462",
+   "tags": [
+    "predictive maintenance",
+    "vibration",
+    "start-up"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Could not confirm it's still open."
+  },
+  {
+   "id": "ireland-phd-dt-pdm",
+   "title": "PhD: AI-Driven Digital Twin for Predictive Maintenance in Smart Manufacturing",
+   "org": "Irish university (via gradireland)",
+   "location": "Ireland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "AI digital twin for predictive maintenance of manufacturing equipment.",
+   "requirements": "Master's or good bachelor's in mech/energy/related; Python.",
+   "paid": "Funded (check stipend)",
+   "duration": "3–4 years",
+   "details": "Core digital twin + predictive maintenance topic, though in manufacturing rather than energy. Host university named on the posting.",
+   "deadline": "check site",
+   "source": "gradireland.com",
+   "url": "https://gradireland.com/jobs/phd-project-ai-driven-digital-twin-predictive-maintenance-smart-manufacturing-230872",
+   "tags": [
+    "digital twin",
+    "predictive maintenance",
+    "Ireland"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "closed",
+   "statusNote": "Closed: TU Dublin listing expired (Sep/Oct 2026). Ask phd@tudublin.ie about a new round."
+  },
+  {
+   "id": "lcp-energy-modelling-grad-2027",
+   "title": "Energy Modelling & Technology Development Graduate Programme 2027",
+   "org": "Lane Clark & Peacock (LCP Delta)",
+   "location": "London, UK",
+   "type": "Graduate programme",
+   "cats": [
+    "ml",
+    "energy",
+    "grad"
+   ],
+   "mlFit": true,
+   "role": "Build and develop energy market and system models and software tools.",
+   "requirements": "Graduate with coding (C#/Python); quantitative background; training provided.",
+   "paid": "Paid (rate not stated)",
+   "duration": "Permanent role (graduate programme)",
+   "details": "Starts September 2027. Gradcracker tags it with analytics, machine learning, AI and energy. UK right-to-work and visa sponsorship not stated. A good fit for energy modelling plus data skills.",
+   "deadline": "not stated",
+   "source": "Gradcracker",
+   "url": "https://www.gradcracker.com/hub/1462/lane-clark-and-peacock-lcp/graduate-job/84906/energy-modelling-and-technology-development-graduate-programme",
+   "tags": [
+    "graduate",
+    "energy modelling",
+    "Python",
+    "UK"
+   ],
+   "found": "2026-12-04T12:35:00Z",
+   "status": "check",
+   "statusNote": "Probably closed: sibling LCP programmes closed 16 Oct 2026."
+  },
+  {
+   "id": "manchester-phd-dt-energy",
+   "title": "PhD Studentship: Data-Driven Digital Twins for Measured Energy Systems",
+   "org": "University of Manchester",
+   "location": "Manchester, UK",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Build data-driven digital twins from measured energy-system data.",
+   "requirements": "Good master's/bachelor's in engineering; data/programming skills.",
+   "paid": "Funded studentship (check eligibility)",
+   "duration": "3.5 years",
+   "details": "UK studentships sometimes fund home fees only; check whether international fees are covered.",
+   "deadline": "check site",
+   "source": "jobs.ac.uk",
+   "url": "https://www.jobs.ac.uk/job/DQX756/phd-studentship-data-driven-digital-twins-for-measured-energy-systems",
+   "tags": [
+    "digital twin",
+    "energy data",
+    "UK"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "check",
+   "statusNote": "Probably closed: the listing is ~8 months old. Confirm on jobs.ac.uk."
+  },
+  {
+   "id": "orsted-grad-2027",
+   "title": "Ørsted Graduate Programme 2027",
+   "org": "Ørsted",
+   "location": "Denmark / UK / other European markets",
+   "type": "Graduate programme",
+   "cats": [
+    "renew",
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Two-year rotations across offshore wind and green energy business.",
+   "requirements": "Recent master's graduate.",
+   "paid": "Paid (full-time salary)",
+   "duration": "2 years",
+   "details": "Listed on UK 2027 graduate trackers but dates not published yet. Linked page is Ørsted's programme brochure; watch orsted.com/careers for the opening.",
+   "deadline": "not stated",
+   "source": "orsted.com / the-trackr",
+   "url": "https://orsted.com/-/media/www/docs/corp/com/careers/explorer-graduate-programme-folder_final.ashx?la=da&hash=9e35290d3487292468d7c1bab8ed4481",
+   "tags": [
+    "offshore wind",
+    "Denmark",
+    "rotational"
+   ],
+   "found": "2026-12-03T21:30:00Z",
+   "status": "check",
+   "statusNote": "2027 dates not published; link is a brochure."
+  },
+  {
+   "id": "peakwind-grad-2027",
+   "title": "Graduate Programme 2027",
+   "org": "PEAK Wind",
+   "location": "Denmark (Aarhus/Copenhagen)",
+   "type": "Graduate programme",
+   "cats": [
+    "renew",
+    "grad",
+    "ml",
+    "energy"
+   ],
+   "mlFit": true,
+   "role": "2-yr rotations incl. WTG & BoP Engineering and Commercial Analytics in wind.",
+   "requirements": "Technical, commercial or financial master's by 1 Sep 2027.",
+   "paid": "Paid (full-time salary)",
+   "duration": "2 years, from Sep 2027",
+   "details": "Wind asset-management consultancy. Rotations include wind-turbine & balance-of-plant engineering and analytics on operational data — a direct route into wind performance / predictive-maintenance work.",
+   "deadline": "2027-01-15",
+   "source": "freehire.me (aggregator)",
+   "url": "https://freehire.me/jobs/graduate-programme-2027-peak-wind-aps-zsr35guy",
+   "tags": [
+    "wind",
+    "operations analytics",
+    "Europe"
+   ],
+   "found": "2026-12-03T12:00:00Z",
+   "status": "open"
+  },
+  {
+   "id": "repsol-talent-energy-2027",
+   "title": "Prácticas Talent Energy 2027 – Primer Semestre",
+   "org": "Repsol",
+   "location": "Madrid, Spain",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Six-month internship in Repsol business areas, including engineering and data/digital.",
+   "requirements": "Enrolled bachelor's or master's student (university agreement); engineering, data, physics, maths.",
+   "paid": "Paid · €500–1,100/month",
+   "duration": "6 months (extendable)",
+   "details": "Hybrid and full-time, starting in the first half of 2027. You need a university internship agreement, so current enrolment is required. The posting is in Spanish, so Spanish is likely expected. The pay range and the 2026-12-31 deadline for the general programme come from becas.com.",
+   "deadline": "2026-12-31",
+   "source": "Repsol / Climatebase",
+   "url": "https://www.repsol.com/en/careers/internships-and-graduate-programs/talent-energy-program/index.cshtml",
+   "tags": [
+    "prácticas",
+    "Spain",
+    "energy",
+    "internship"
+   ],
+   "found": "2026-12-04T12:35:00Z",
+   "status": "check",
+   "statusNote": "No official deadline found; aimed mainly at students in Spain."
+  },
+  {
+   "id": "rwe-gen-eng-grad-2027",
+   "title": "Generation Engineering Graduate Programme 2027",
+   "org": "RWE",
+   "location": "Germany / Netherlands / UK",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "mech",
+    "grad",
+    "renew"
+   ],
+   "mlFit": false,
+   "role": "Rotations across RWE power-generation engineering sites.",
+   "requirements": "Engineering degree (various disciplines).",
+   "paid": "Paid (full-time salary)",
+   "duration": "18 months, from Oct 2027",
+   "details": "Application windows: UK 19 Oct 2026 – 4 Jan 2027; Germany & Netherlands 11 Jan – 14 Feb 2027. Home base at any RWE Generation site in those countries.",
+   "deadline": "2027-02-14",
+   "source": "rwe.com",
+   "url": "https://www.rwe.com/en/rwe-careers-portal/early-careers/graduate-programmes/rwe-generation-energineering-graduate-programme/",
+   "tags": [
+    "power generation",
+    "rotational",
+    "Europe"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "open"
+  },
+  {
+   "id": "rwe-renewables-intl-grad",
+   "title": "Renewables International Graduate Programme",
+   "org": "RWE",
+   "location": "Europe (multi-country)",
+   "type": "Graduate programme",
+   "cats": [
+    "renew",
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "International rotations in wind and solar development, engineering and operations.",
+   "requirements": "Recent master's graduate; mobility across countries.",
+   "paid": "Paid (full-time salary)",
+   "duration": "~2 years, starts 1 Oct",
+   "details": "Applications open each December for an October start. Check the page now — the 2027 window should be opening.",
+   "deadline": "December window (annual)",
+   "source": "rwe.com",
+   "url": "https://www.rwe.com/en/rwe-careers-portal/early-careers/graduate-programmes/renewables-international-graduate-programme/",
+   "tags": [
+    "wind",
+    "solar",
+    "international"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Window opens in December each year — check if the 2027 posting is live."
+  },
+  {
+   "id": "scottishpower-eng-grad-2027",
+   "title": "Engineering Graduate Programme 2027",
+   "org": "ScottishPower (Iberdrola)",
+   "location": "UK (Scotland / England)",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "renew",
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Two-year engineering scheme across networks and renewables.",
+   "requirements": "2:2+ honours in Electrical, Mechanical or Energy Engineering.",
+   "paid": "Paid (full-time salary)",
+   "duration": "2 years, from 13 Sep 2027",
+   "details": "ScottishPower is Iberdrola's UK arm and a major wind operator. Check UK right-to-work rules for your situation.",
+   "deadline": "2027-01-03",
+   "source": "scottishpower.com",
+   "url": "https://www.scottishpower.com/w/engineering-graduate",
+   "tags": [
+    "wind",
+    "networks",
+    "UK"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "open"
+  },
+  {
+   "id": "siemens-dl-energy-systems",
+   "title": "Mandatory Internship: Data Science & Deep Learning for Energy Systems",
+   "org": "Siemens AG (Technology)",
+   "location": "Munich or Erlangen, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Deep learning and data science applied to energy-system data.",
+   "requirements": "Master's student (internship in curriculum); Python, PyTorch, ML/DL basics.",
+   "paid": "Paid (German intern rate)",
+   "duration": "~4–6 months",
+   "details": "Forecasting and modelling of energy systems with deep learning; time-series experience is a plus. Posted 24 Jul 2026. Requires the internship to be part of your study curriculum (Pflichtpraktikum) — good fit for a current energy-engineering master's student.",
+   "deadline": "not stated",
+   "source": "jobs.siemens.com",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/510059",
+   "tags": [
+    "deep learning",
+    "energy systems",
+    "Germany"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Posted Jul 2026 — could not confirm it's still open."
+  },
+  {
+   "id": "siemens-energy-erfurt-sim",
+   "title": "Mandatory Internship: Simulation, Calculation & Experimentation",
+   "org": "Siemens Energy",
+   "location": "Erfurt, Germany",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "FEM and CFD simulations for electrical machines and components.",
+   "requirements": "Enrolled engineering student needing a mandatory internship (Pflichtpraktikum).",
+   "paid": "Paid (German intern rate)",
+   "duration": "~3–6 months",
+   "details": "Numerical simulation (FEM, CFD) and testing of transformer/electrical-machine components. Simulation is the backbone of digital twins, so it's a solid stepping stone. German mandatory internships require enrolment at a university.",
+   "deadline": "not stated",
+   "source": "jobs.siemens-energy.com",
+   "url": "https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Mandatory-Internship-Simulation-Calculation-Experimentation/305706",
+   "tags": [
+    "FEM",
+    "CFD",
+    "simulation",
+    "Germany"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Could not confirm it's still open."
+  },
+  {
+   "id": "siemens-erlangen-thermal",
+   "title": "Mandatory Internship: Energy Systems & Thermal System Modelling",
+   "org": "Siemens AG",
+   "location": "Erlangen, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Simulation models for heat pumps, district heating and flexibility provision.",
+   "requirements": "Enrolled mech/energy engineering student; mandatory internship.",
+   "paid": "Paid (German intern rate)",
+   "duration": "~4–6 months",
+   "details": "Thermal-systems modelling and operation for the energy transition (heat pumps, district heating networks). Good fit for energy engineering; modelling work can lean toward digital twins.",
+   "deadline": "not stated",
+   "source": "jobs.siemens.com",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/487454",
+   "tags": [
+    "heat pumps",
+    "district heating",
+    "modelling"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Could not confirm it's still open."
+  },
+  {
+   "id": "sintef-msca-hthp-control",
+   "title": "PhD Candidate (MSCA): Optimal High-Temperature Heat Pump Control",
+   "org": "SINTEF Energy (HeatMinds doctoral network)",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Develop optimal control strategies for industrial high-temperature heat pumps.",
+   "requirements": "MSc in energy/mechanical engineering; PhD admission within three months.",
+   "paid": "Funded (MSCA salary)",
+   "duration": "3 years",
+   "details": "Part of an MSCA doctoral network on high-temperature heat pumps, with secondments. MSCA mobility rule applies (normally not resident in Norway >12 months in last 3 years). Sister positions (digital twin, ejector design) closed 15/22 Nov 2026; this one's deadline not shown — check quickly.",
+   "deadline": "check site",
+   "source": "jobbank.dk (SINTEF listing)",
+   "url": "https://jobbank.dk/en/job/3145248/sintef/phd-candidate-msca-in-optimal-high-temperature-heat-pump-control",
+   "tags": [
+    "heat pumps",
+    "MSCA",
+    "control",
+    "Norway"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "closed",
+   "statusNote": "Closed: deadline was 22 Nov 2026 (checked 2026-12-04)."
+  },
+  {
+   "id": "subsea7-grad-2027",
+   "title": "Graduate Engineers 2027",
+   "org": "Subsea 7",
+   "location": "Westhill, Aberdeen, UK",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "mech",
+    "grad",
+    "renew"
+   ],
+   "mlFit": false,
+   "role": "Two-year engineering programme in offshore energy incl. offshore wind.",
+   "requirements": "Engineering degree (mechanical welcome).",
+   "paid": "Paid (full-time salary)",
+   "duration": "2 years, from Sep 2027",
+   "details": "Offshore engineering contractor working on oil & gas and offshore wind foundations/cables.",
+   "deadline": "not stated",
+   "source": "brightnetwork.co.uk",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/subsea-7/graduate-engineers-aberdeen-2027-ali6",
+   "tags": [
+    "offshore",
+    "subsea",
+    "UK"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "closed",
+   "statusNote": "Closed: deadline was 11 Oct 2026. 2028 intake likely opens ~Sep 2027."
+  },
+  {
+   "id": "train-fast-msca-dortmund",
+   "title": "MSCA TRAIN-FAST: 3 PhD Positions in Ultra-Fast EV Charging Systems",
+   "org": "TU Dortmund (TRAIN-FAST Doctoral Network)",
+   "location": "Dortmund, Germany",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Doctoral research on safe, resilient ultra-fast battery charging infrastructure.",
+   "requirements": "MSc (electrical/energy); no prior PhD; MSCA mobility rule.",
+   "paid": "Funded (MSCA salary)",
+   "duration": "3 years (start Apr–Sep 2027)",
+   "details": "15-researcher network coordinated with DTU, Uppsala, PoliTo, Cardiff, Siemens DISW. Deadline 10 Jan 2027, 23:59 CET. MSCA mobility rule: must not have lived/worked in Germany >12 months in the last 3 years. Grid/storage-energy fit; ML content not stated.",
+   "deadline": "check site",
+   "source": "EURAXESS",
+   "url": "https://euraxess.ec.europa.eu/worldwide/india/news/germany-3-fully-funded-phd-positions-available-msca-train-fast-doctoral",
+   "tags": [
+    "MSCA",
+    "EV charging",
+    "storage",
+    "Germany"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open",
+   "statusNote": "Open. 3 PhDs at TU Dortmund ie³; deadline on the application form. Network starts 1 Feb 2027."
+  },
+  {
+   "id": "tudelft-phd-dh-grid-planning",
+   "title": "PhD: Data-Driven Distribution Systems Planning with District Heating",
+   "org": "TU Delft – Intelligent Electrical Power Grids (EEMCS)",
+   "location": "Delft, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Data-driven planning coordinating electricity distribution grids with district heating networks.",
+   "requirements": "Technical MSc; optimization/OR; power systems or district heating basics; Python/ML a plus.",
+   "paid": "Funded · €3,204–4,051/month",
+   "duration": "4 years",
+   "details": "Part of the NWO 'Share the Warmth' project, supervised by Vergara, Palensky and Pothof. Work is in English; TOEFL/IELTS may be requested. Combines district heating, grids and data-driven methods. The deadline of 2026-12-12 comes from Magnet.me, so confirm it on AcademicTransfer.",
+   "deadline": "2026-12-13",
+   "source": "AcademicTransfer",
+   "url": "https://www.academictransfer.com/en/jobs/365658/",
+   "tags": [
+    "PhD",
+    "district heating",
+    "grids",
+    "optimization",
+    "Netherlands"
+   ],
+   "found": "2026-12-04T12:35:00Z",
+   "status": "open",
+   "statusNote": "Open — closes 13 Dec 2026 (apply via careers.tudelft.nl). Supervisor: Dr. Pedro P. Vergara."
+  },
+  {
+   "id": "uea-phd-windcm",
+   "title": "PhD: AI-Driven Condition Monitoring for Offshore Wind Generators",
+   "org": "University of East Anglia",
+   "location": "Norwich, UK",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "renew",
+    "phd",
+    "mech"
+   ],
+   "mlFit": true,
+   "role": "Hybrid physics + AI fault diagnosis for offshore wind drivetrains.",
+   "requirements": "Good degree in Mech/Elec Eng or related; strong maths/programming.",
+   "paid": "Funded studentship",
+   "duration": "3–4 years, start 1 Oct 2027",
+   "details": "Integrate physics-based drivetrain models with AI-driven data analysis — essentially digital-twin-style predictive maintenance for offshore wind.",
+   "deadline": "2027-02-24",
+   "source": "freehire.me (aggregator)",
+   "url": "https://freehire.me/jobs/phd-studentship-ai-driven-condition-monitoring-system-for-offshore-wind-generators-university-of-east-anglia-7on4ek2i",
+   "tags": [
+    "predictive maintenance",
+    "offshore wind",
+    "PhD"
+   ],
+   "found": "2026-12-03T12:00:00Z",
+   "status": "closed",
+   "statusNote": "Closed for international applicants (30 Sep 2026); home deadline 30 Nov 2026. Could email Dr Salman Abdi Jalebi to ask about a later round."
+  },
+  {
+   "id": "vanderlande-pdm",
+   "title": "Internship: Automating the Predictive Maintenance Development Cycle",
+   "org": "Vanderlande",
+   "location": "Veghel, Netherlands",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Automate building and deploying predictive-maintenance models for logistics equipment.",
+   "requirements": "Master's student; listing prefers Computer Science.",
+   "paid": "Paid (Dutch intern allowance)",
+   "duration": "5 months, ASAP start",
+   "details": "Software-leaning PdM role on conveyors/baggage systems. A mechanical student with solid Python/MLOps could apply by stressing equipment-domain knowledge.",
+   "deadline": "not stated",
+   "source": "careers.vanderlande.com",
+   "url": "https://careers.vanderlande.com/all-jobs/internship-automating-the-predictive-maintenance-development-cycle-jr36098/",
+   "tags": [
+    "predictive maintenance",
+    "MLOps",
+    "Netherlands"
+   ],
+   "found": "2026-12-03T21:00:00Z",
+   "status": "check",
+   "statusNote": "Could not confirm it's still open."
+  },
+  {
+   "id": "vestas-grad-eng-2027",
+   "title": "Vestas Graduate Programme 2027 – Engineering, R&D & Innovation",
+   "org": "Vestas",
+   "location": "Aarhus, Denmark / Portugal",
+   "type": "Graduate programme",
+   "cats": [
+    "grad",
+    "renew",
+    "mech",
+    "energy"
+   ],
+   "mlFit": false,
+   "role": "Two-year wind-turbine engineering/R&D graduate scheme with two rotations.",
+   "requirements": "Relevant MSc/BSc by Sept 2027; fluent English; existing work permit.",
+   "paid": "Paid (salary not stated)",
+   "duration": "2 years (start Sept 2027)",
+   "details": "Two rotations within the Engineering, R&D & Innovation graduate area; 2027 listing names Portugal and Denmark as work locations. Vestas does not sponsor visas for the programme — you must already hold a valid work permit for the country. Assessment centre tentatively 2 and 4 March 2027. Good fit for wind/mechanical engineering; ML not explicit.",
+   "deadline": "2027-01-15",
+   "source": "Vestas careers",
+   "url": "https://www.vestas.com/en/careers/early-careers/graduate-programme/graduate-recruitment-process",
+   "tags": [
+    "wind",
+    "graduate",
+    "Denmark",
+    "no visa sponsorship"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open",
+   "statusNote": "Applications opened 1 Dec 2026; assessment centre ~3 Mar 2027. Requires a valid work permit for the country."
+  },
+  {
+   "id": "wsp-energy-advisory-grad-2027",
+   "title": "2027 Graduate Programme – Energy Advisory",
+   "org": "WSP",
+   "location": "UK",
+   "type": "Graduate programme",
+   "cats": [
+    "grad",
+    "energy",
+    "renew"
+   ],
+   "mlFit": false,
+   "role": "Graduate consultant in energy advisory (energy transition, renewables projects).",
+   "requirements": "2:2+ relevant Bachelor's/Master's; start Apr or Sep 2027.",
+   "paid": "Paid (salary not stated)",
+   "duration": "not stated",
+   "details": "Listed on Gradcracker for April or September 2027 starts. UK right-to-work/visa sponsorship not stated. Fits energy engineering graduates; ML not explicit.",
+   "deadline": "not stated",
+   "source": "Gradcracker",
+   "url": "https://www.gradcracker.com/hub/408/wsp/graduate-job/86432/2027-graduate-programme-energy-advisory",
+   "tags": [
+    "consulting",
+    "graduate",
+    "UK"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open",
+   "statusNote": "Rolling review — apply early."
+  },
+  {
+   "id": "zest-msca-zinc-storage",
+   "title": "MSCA ZEST: 15 PhD Positions in Zinc Energy Storage",
+   "org": "ZEST Doctoral Network",
+   "location": "Belgium / Germany / Sweden / UK / Italy",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Doctoral research on zinc-based batteries as alternative to lithium-ion.",
+   "requirements": "Relevant master's; no doctoral degree; MSCA mobility rule.",
+   "paid": "Funded (MSCA salary)",
+   "duration": "3 years",
+   "details": "Apply via the official ZEST recruitment platform for up to three positions. Deadline 15 Dec 2026 per secondary source (online registration reportedly 27 Nov) — confirm on official page. Storage-focused; little ML.",
+   "deadline": "2026-12-15",
+   "source": "CareerAidHub",
+   "url": "https://careeraidhub.com/15-phd-positions-in-msca-zest-doctoral-network-on-zinc-energy-storage-technology/",
+   "tags": [
+    "MSCA",
+    "batteries",
+    "storage"
+   ],
+   "found": "2026-12-04T00:21:40Z",
+   "status": "open",
+   "statusNote": "Open until 15 Dec 2026 (registration may have closed 27 Nov — check dn-zest.eu)."
+  }
+ ]
+}
