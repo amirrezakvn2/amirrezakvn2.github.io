@@ -59,6 +59,10 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 18px}
 .tools input{font:16px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;font-family:inherit;padding:7px 10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;border-radius:0}
 .tools input:focus{border-color:var(--acc);outline:0}
+.sort{display:flex;align-items:center;gap:4px;font-size:14px;color:var(--sub);white-space:nowrap}
+.sort span{margin-right:4px}
+.sort button{background:none;border:2px solid var(--line);color:var(--ink);font:600 13px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;padding:4px 10px;min-height:32px;cursor:pointer;text-transform:lowercase}
+.sort button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 .chk{white-space:nowrap;display:flex;gap:6px;align-items:center;font-size:14px;color:var(--sub);cursor:pointer}
 .list{display:grid;gap:0}
 .job{display:grid;grid-template-columns:8px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
@@ -191,6 +195,7 @@ body.lock{overflow:hidden}
   <div class="tools">
     <input id="q" type="search" placeholder="filter: company, country (germany, uk…), skill…" aria-label="Filter listings">
     <label class="chk"><input type="checkbox" id="hideold" checked> hide closed</label>
+    <div class="sort" role="group" aria-label="Sort listings"><span>sort</span><button data-sort="best" aria-pressed="true">best match</button><button data-sort="new" aria-pressed="false">newest</button></div>
   </div>
   <div class="jgrid" id="list"></div>
 </div>
@@ -220,7 +225,7 @@ const ICONS={
  gear:'<circle cx="20" cy="20" r="7" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M20 3v7M20 30v7M3 20h7M30 20h7M8 8l5 5M27 27l5 5M32 8l-5 5M13 27l-5 5" stroke="#fff" stroke-width="3"/>',
  bolt:'<path d="M23 3 L9 23 H19 L16 37 L31 15 H21 Z" fill="#fff"/>',
  wind:'<path d="M20 20 L20 38" stroke="#fff" stroke-width="2.5"/><path d="M20 20 L18 4 L22 4 Z M20 20 L34 27 L32 30 Z M20 20 L6 28 L5 25 Z" fill="#fff"/><circle cx="20" cy="20" r="2.5" fill="#fff"/>',
- case:'<rect x="5" y="12" width="30" height="22" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M15 12V7h10v5M5 21h30" stroke="#fff" stroke-width="2.5"/>',
+ case:'<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><rect x="5" y="13" width="30" height="21" rx="2"/><path d="M15 13v-3.5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2V13" stroke-linecap="round"/><path d="M5 22h30"/></g>',
  cap:'<path d="M2 15 L20 7 L38 15 L20 23 Z" fill="#fff"/><path d="M10 19v8c0 3 20 3 20 0v-8M34 16v12" stroke="#fff" stroke-width="2.5" fill="none"/>',
  star:'<path d="M20 4 L24.5 15 L36 15.5 L27 23 L30 34.5 L20 28 L10 34.5 L13 23 L4 15.5 L15.5 15 Z" fill="#fff"/>',
  pinmap:'<path d="M20 37 C20 37 8 24 8 15 a12 12 0 0 1 24 0 C32 24 20 37 20 37Z" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="15" r="4.5" fill="#fff"/>',
@@ -233,11 +238,13 @@ try{cat=localStorage.getItem("jr-cat")||"all"}catch(e){}
 const today=new Date().toISOString().slice(0,10);
 const catColor=id=>(CATS.find(c=>c.id===id)||TYPES[0]).c;
 const typeColor=j=>(TYPES.find(t=>t.types&&t.types.includes(j.type))||TYPES[0]).c;
+const added=j=>{const t=Date.parse(j.found||"");return isNaN(t)?"":new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric"})};
 const isNew=j=>j.found&&(Date.now()-Date.parse(j.found))<36e5*30;
 const inCat=(j,id)=>{if(id==="all")return true;if(id==="new")return isNew(j);if(id==="saved")return saved.has(j.id);
   if(id.startsWith("c:"))return countriesOf(j).includes(id.slice(2));const t=TYPES.find(x=>x.id===id);return !!(t&&t.types&&t.types.includes(j.type))};
 const closed=j=>j.status==="closed"||(j.deadline&&/^\d{4}-\d\d-\d\d$/.test(j.deadline)&&j.deadline<today);
 
+let sortBy="best";try{if(localStorage.getItem("jr-sort")==="new")sortBy="new"}catch(e){}
 let animNext=true,swipeDir=0,cty="",ctyList=[];
 try{cty=localStorage.getItem("jr-cty")||""}catch(e){}
 const inCty=j=>!cty||countriesOf(j).includes(cty);
@@ -279,7 +286,7 @@ function drawList(){
   let L=jobs.filter(j=>inCat(j,cat)&&inCty(j)&&(!ho||!closed(j)));
   const ct=TYPES.find(c=>c.id===cat);$("listlbl").textContent=(ct?ct.name:"all")+(cty?" · "+cty:"")+(loaded?" · "+L.length:"");
   if(q)L=L.filter(j=>[j.title,j.org,j.location,j.role,j.requirements,j.details,(j.tags||[]).join(" ")].join(" ").toLowerCase().includes(q));
-  L.sort((a,b)=>(closed(a)-closed(b))||((b.mlFit?1:0)-(a.mlFit?1:0))||String(b.found).localeCompare(String(a.found)));
+  L.sort(sortBy==="new"?(a,b)=>(closed(a)-closed(b))||String(b.found||"").localeCompare(String(a.found||"")):(a,b)=>(closed(a)-closed(b))||((b.mlFit?1:0)-(a.mlFit?1:0))||String(b.found||"").localeCompare(String(a.found||"")));
   const LI=$("list");
   if(!loaded){LI._h=undefined;LI.innerHTML='<div class="empty">loading…</div>';return}
   if(!L.length){LI._h=undefined;LI.innerHTML=`<div class="empty">${jobs.length?"nothing here yet. the next sweep may add some.":"no listings yet. the first sweep fills this board."}</div>`;return}
@@ -293,13 +300,14 @@ function drawList(){
     return `<button class="jtile${cl?" off":""}" data-j="${esc(j.id)}" style="--c:${typeColor(j)};--i:${Math.min(i,14)}" aria-label="${esc(j.title)}, ${esc(j.org)}">
       <span class="jface jf"><span class="jt-title">${esc(j.title)}</span></span>
       <span class="jface jb"><span class="jt-type">${esc(j.type||"")}</span>
-        <span class="jt-bot"><span class="jt-org">${esc(j.org)}</span><span class="jt-meta">${esc(cty)}</span>${dl?`<span class="jt-meta">${esc(dl)}</span>`:""}
+        <span class="jt-bot"><span class="jt-org">${esc(j.org)}</span><span class="jt-meta">${esc(cty)}</span>${dl?`<span class="jt-meta">${esc(dl)}</span>`:""}${added(j)?`<span class="jt-meta">added ${esc(added(j))}</span>`:""}
         ${flags.length?`<span class="jt-flags">${flags.map(f=>`<span class="jt-pin">${esc(f)}</span>`).join("")}</span>`:""}</span></span>
     </button>`}).join(""),an);
 }
 let openId=null;
 function openJob(id){
-  const j=jobs.find(x=>x.id===id);if(!j)return;const same=openId===id&&!$("detail").hidden;openId=id;
+  const j=jobs.find(x=>x.id===id);if(!j)return;const wasOpen=!$("detail").hidden,same=openId===id&&wasOpen;openId=id;
+  if(!wasOpen&&!detailPushed){try{history.pushState({jrDetail:1},"");detailPushed=true}catch(e){}}
   const cl=closed(j),ck=j.status==="check",url=/^https:\/\//.test(j.url||"")?j.url:"";
   const d=$("detail");d.style.setProperty("--c",typeColor(j));
   $("dbody").innerHTML=`<p class="app">${esc(j.type||"")} · ${esc(j.org)}</p>
@@ -315,7 +323,11 @@ function openJob(id){
     `;
   d.classList.remove("leaving");d.hidden=false;document.body.classList.add("lock");if(!same){d.scrollTop=0;$("dclose").focus()}
 }
-function closeJob(){const d=$("detail");openId=null;document.body.classList.remove("lock");
+let detailPushed=false;
+/* the phone's back button (popstate) closes the details; the on-page back goes through history too */
+addEventListener("popstate",()=>{if(detailPushed){detailPushed=false;if(!$("detail").hidden)closeJob(true)}});
+function closeJob(fromPop){if(detailPushed&&!fromPop){history.back();return}
+  const d=$("detail");openId=null;document.body.classList.remove("lock");
   if(matchMedia("(prefers-reduced-motion:reduce)").matches){d.hidden=true;return}
   d.classList.add("leaving");setTimeout(()=>{d.hidden=true;d.classList.remove("leaving")},240)}
 function render(){buildCats();drawTiles();drawList();if(openId&&!$("detail").hidden)openJob(openId)}
@@ -377,6 +389,8 @@ let sx=0,sy=0,st=0;
     if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6&&Date.now()-st<800){untilt();unflipAll();
       const i=TYPES.findIndex(c=>c.id===cat),n=(i+(dx<0?1:-1)+TYPES.length)%TYPES.length;swipeDir=dx<0?1:-1;setCat(TYPES[n].id)}},{passive:true})});
 document.addEventListener("click",e=>{
+  const so=e.target.closest("[data-sort]");if(so){sortBy=so.dataset.sort;try{localStorage.setItem("jr-sort",sortBy)}catch(err){}
+    document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.sort===sortBy)));animNext=true;drawList();return}
   const ft=e.target.closest(FLIP);
   if(lastPT==="touch"||lastPT==="pen"){
     if(ft&&!ft.classList.contains("flip")){unflipAll(ft);flipOn(ft);return}
@@ -400,6 +414,7 @@ async function toggleSave(id){
 }
 try{JSON.parse(localStorage.getItem("jr-saved")||"[]").forEach(x=>saved.add(x))}catch(e){}
 
+document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.sort===sortBy)));
 render();
 (async()=>{
   try{const r=await fetch("jobs.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();
