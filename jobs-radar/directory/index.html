@@ -49,6 +49,8 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .tile.on .face{box-shadow:inset 0 0 0 4px #fff}
 .casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*40ms);transform-origin:0 50%}
 html,.casc{overflow-x:clip}
+.hold>*{animation-play-state:paused!important}
+@view-transition{navigation:auto}
 @keyframes feather{from{opacity:0;transform:perspective(900px) rotateY(-75deg) translateX(-14px)}to{opacity:1;transform:none}}
 .sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
 @keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
@@ -146,14 +148,19 @@ function tiles(){
   const U=D?all("unis"):[],K=D?all("cos"):[],ok=[...U,...K].filter(x=>x[3]).length,num=n=>D?n.toLocaleString("en"):"–";
   const t=[["unis","universities",U.length,"var(--cobalt)","cap",1],["cos","companies",K.length,"var(--teal)","bld",1]];
   $("stats").innerHTML=`<b>${num(ok)}</b> jobs pages found · <b>${D?(cc?1:Object.keys(D.countries).length):"–"}</b> ${cc?"country":"countries"}`;
-  put($("tiles"),t.map(([id,l,n,c,i,w],k)=>`<button class="tile${w?" wide":""}${id===pv?" on":""}" style="--c:${c};--i:${k}" data-t="${id}" aria-label="${esc(l)}: ${n}"><span class="face front"><span class="tt"><svg class="ico" viewBox="0 0 40 40">${ICONS[i]}</svg><span class="count">${num(n)}</span></span><span class="lbl">${esc(l)}</span></span><span class="face back"><span class="t"></span><span class="o"></span></span></button>`).join(""),false);
+  const TL=$("tiles");
+  if(TL._h!==undefined&&TL.children.length===t.length){t.forEach(([id,l,n],k)=>{const b=TL.children[k],c=b.querySelector(".count"),v=num(n);
+    b.classList.toggle("on",id===pv);b.setAttribute("aria-label",l+": "+n);
+    if(c.textContent!==v){c.textContent=v;if(!b.closest(".hold"))c.animate([{opacity:0,transform:"translateY(8px)"},{opacity:1,transform:"none"}],{duration:260,easing:"cubic-bezier(.1,.9,.2,1)"})}});return}
+  put(TL,t.map(([id,l,n,c,i,w],k)=>`<button class="tile${w?" wide":""}${id===pv?" on":""}" style="--c:${c};--i:${k}" data-t="${id}" aria-label="${esc(l)}: ${n}"><span class="face front"><span class="tt"><svg class="ico" viewBox="0 0 40 40">${ICONS[i]}</svg><span class="count">${num(n)}</span></span><span class="lbl">${esc(l)}</span></span><span class="face back"><span class="t"></span><span class="o"></span></span></button>`).join(""),false);
 }
 /* only touch the DOM when something changed, so animations never restart */
 function put(el,html,animate){if(el._h===html)return false;const first=el._h===undefined;el._h=html;
   if(animate||first)cascade(el);else el.classList.remove("casc");
   const fl=[...el.querySelectorAll(".flip")].map(x=>x.dataset.t);
   el.innerHTML=html;fl.forEach(k=>{const x=el.querySelector(`[data-t="${CSS.escape(k)}"]`);if(x)x.classList.add("flip")});return true}
-function cascade(el){el.classList.add("casc");clearTimeout(el._ct);el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
+var painted=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{painted=true;document.querySelectorAll(".hold").forEach(e=>{e.classList.remove("hold");clearTimeout(e._ct);e._ct=setTimeout(()=>e.classList.remove("casc"),1100)})}));
+function cascade(el){el.classList.add("casc");clearTimeout(el._ct);if(!painted){el.classList.add("hold");return}el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
 let animNext=true,swipeDir=0;
 function picker(){
   const L=Object.entries(D.countries).sort((a,b)=>a[1].name.localeCompare(b[1].name));

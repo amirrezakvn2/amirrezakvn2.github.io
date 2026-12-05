@@ -154,6 +154,8 @@ body.lock{overflow:hidden}
 @keyframes fadeout{to{opacity:0}}
 .casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*40ms);transform-origin:0 50%}
 html,.casc{overflow-x:clip}
+.hold>*{animation-play-state:paused!important}
+@view-transition{navigation:auto}
 @keyframes feather{from{opacity:0;transform:perspective(900px) rotateY(-75deg) translateX(-14px)}to{opacity:1;transform:none}}
 .sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
 @keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
@@ -300,7 +302,8 @@ function openPicker(o){const P=$("picker"),W=P.querySelector(".pk-wrap"),cur=$("
     W._a=W.animate([{height:h0+"px"},{height:"44px"}],{duration:130,easing:"cubic-bezier(.4,0,.9,.6)"});
     W._a.onfinish=()=>{W._a=null;P.classList.remove("open")}}}
 function setCty(v){if(v!==cty)animNext=true;cty=v;try{localStorage.setItem("jr-cty",v)}catch(e){}openPicker(false);render();$("pkcur").focus({preventScroll:true})}
-function cascade(el){el.classList.add("casc");clearTimeout(el._ct);el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
+var painted=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{painted=true;document.querySelectorAll(".hold").forEach(e=>{e.classList.remove("hold");clearTimeout(e._ct);e._ct=setTimeout(()=>e.classList.remove("casc"),1100)})}));
+function cascade(el){el.classList.add("casc");clearTimeout(el._ct);if(!painted){el.classList.add("hold");return}el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
 function drawList(){
   const q=$("q").value.trim().toLowerCase(),ho=$("hideold").checked;
   let L=jobs.filter(j=>inCat(j,cat)&&inCty(j)&&(!ho||!closed(j)));
