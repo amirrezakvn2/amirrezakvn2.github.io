@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:50:10+00:00",
+ "updated": "2026-12-05T14:08:40+00:00",
  "jobs": [
   {
    "id": "aalto-floating-wind-dt-piml-phd-2027",
@@ -595,6 +595,36 @@
    "statusNote": "Open. Deadline 3 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
+   "id": "fzj-power-gas-hydrogen-phd-2027",
+   "title": "PhD Position: Analysis of Integrated Power, Gas and Hydrogen Systems",
+   "org": "Forschungszentrum Jülich — Institute of Climate and Energy Research, Energy Systems Engineering (ICE-1)",
+   "location": "Jülich, Germany",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Scenario modelling and simulation of coupled European electricity, gas and hydrogen networks",
+   "requirements": "Excellent MSc in electrical/mechanical/energy engineering; numerical modelling; Python; English B2+",
+   "paid": "Yes — TVöD-Bund pay group 13 (75%) plus year-end bonus",
+   "duration": "3.5 years (fixed-term)",
+   "details": "English-language PhD (German appreciated but not required) at one of Europe's largest research centres. Develops cross-sectoral simulation frameworks and extends the institute's GasNetSim tool to study flexibility and bottlenecks between power, gas and hydrogen infrastructures under energy-transition scenarios. Not an MSCA post. Fits the energy-systems modelling side of the profile (scenario automation in Python, techno-economic models).",
+   "deadline": "not stated",
+   "source": "recruiting.fz-juelich.de (FZ Jülich careers)",
+   "url": "https://recruiting.fz-juelich.de/jobposting/476f091506c47f6ec8551fd066942cc79782a51c0",
+   "tags": [
+    "hydrogen",
+    "sector coupling",
+    "gas grids",
+    "energy systems modelling"
+   ],
+   "found": "2026-12-05T14:15:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed on FZ Jülich's own portal; published until filled, start as soon as possible (checked 5 Dec 2026)."
+  },
+  {
    "id": "hitachi-baden-fm-grids-intern",
    "title": "Internship: Foundation Models and Optimization for Power Grids (80-100%)",
    "org": "Hitachi Energy Research",
@@ -712,6 +742,36 @@
    "found": "2026-12-03T21:00:00Z",
    "status": "closed",
    "statusNote": "Closed: thehub.io marks the job as no longer active (checked 2026-12-05)."
+  },
+  {
+   "id": "kth-ai-railway-monitoring-lic-2027",
+   "title": "Doctoral Student (Licentiate) in AI and Multi-Sensor Railway Monitoring",
+   "org": "KTH Royal Institute of Technology — Architecture and the Built Environment (Geodesy and Geoinformatics)",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "AI-based LiDAR/camera inspection for condition monitoring and proactive railway maintenance",
+   "requirements": "Master's (or 240 ECTS incl. 60 advanced); Python data processing; English B/6",
+   "paid": "Yes — monthly salary per KTH doctoral student salary agreement",
+   "duration": "Licentiate degree (about 2 years full-time); start January 2027",
+   "details": "English-language licentiate (half-PhD) supervised by Assoc. Prof. Andrea Nascetti, in collaboration with Trafikverket using real Swedish railway data. Develops ML/computer-vision methods on multi-modal sensor data for condition monitoring and maintenance planning of railway drainage. Not an MSCA post. Fits the ML condition-monitoring priority, though the application is infrastructure rather than energy and it leads to a licentiate, not a full PhD.",
+   "deadline": "2026-12-24",
+   "source": "kth.varbi.com (KTH careers)",
+   "url": "https://kth.varbi.com/en/what:job/jobID:992477/",
+   "tags": [
+    "condition monitoring",
+    "computer vision",
+    "LiDAR",
+    "predictive maintenance"
+   ],
+   "found": "2026-12-05T14:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Last application date 24 Dec 2026 on KTH's own Varbi page; published 3 Dec 2026 (checked 5 Dec 2026)."
   },
   {
    "id": "kth-building-renewable-control-lic",
@@ -1446,6 +1506,36 @@
    "statusNote": "Open. Application deadline 10 Jan 2027, 23:59 CET via the TU Dortmund ie3 online form (checked 2026-12-05)."
   },
   {
+   "id": "tudelft-ml-microstructure-descriptors-phd-2027",
+   "title": "PhD Position: Statistical and Machine Learning Descriptors for Metallic Microstructures",
+   "org": "TU Delft — Materials Science and Engineering & Delft Institute of Applied Mathematics",
+   "location": "Delft, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Interpretable statistical/ML representations linking steel microstructure to properties, green-steel consortium",
+   "requirements": "MSc in maths, statistics, materials, mechanical or related; ML/statistics; Python",
+   "paid": "Yes — €3,204–4,051 gross/month (Dutch university CAO)",
+   "duration": "4 years (1.5-year contract plus 2.5-year extension after go/no-go)",
+   "details": "English-language PhD supervised by Dr. Martina Vittorietti, Dr. Maria Santofimia and Dr. Sid Kumar, embedded in a green-steel research consortium. Uses statistical analysis, topological data analysis and manifold learning to describe microstructures, with links to predictive digital twins of materials. Not an MSCA post. Fits the ML plus solid-mechanics profile (data-driven models in mechanical engineering), though the domain is materials rather than energy systems.",
+   "deadline": "2027-01-04",
+   "source": "careers.tudelft.nl (TU Delft careers)",
+   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Statistical-and-Machine-Learning-Descriptors-for-Metallic-Microstructures-2628-CD/1377926257/",
+   "tags": [
+    "machine learning",
+    "microstructure",
+    "green steel",
+    "digital twin"
+   ],
+   "found": "2026-12-05T14:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply no later than 4 Jan 2027 per TU Delft's own posting (checked 5 Dec 2026)."
+  },
+  {
    "id": "tudelft-phd-dh-grid-planning",
    "title": "PhD: Data-Driven Distribution Systems Planning with District Heating",
    "org": "TU Delft – Intelligent Electrical Power Grids (EEMCS)",
@@ -1506,6 +1596,36 @@
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 11 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "tue-electrified-dmr-reactors-phd-2027",
+   "title": "PhD in Electrically Heated Reactors for Dry Methane Reforming (HyCARB)",
+   "org": "Eindhoven University of Technology (TU/e) — Sustainable Process Technology",
+   "location": "Eindhoven, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Experiments and coupled CFD of electrically heated reactors for CO2/methane conversion",
+   "requirements": "MSc chemical/mechanical engineering or applied physics; transport phenomena; English C1",
+   "paid": "Yes — €3,204–4,051 gross/month (CAO scale P) plus 8% holiday and 8.3% year-end bonus",
+   "duration": "4 years, full-time",
+   "details": "English-language PhD in the HyCARB programme, supervised by Prof. Martin van Sint Annaland (TU/e) with Prof. Johan Padding (TU Delft). Combines ~10 kW reactor experiments with coupled CFD of resistive, impedance and inductive heating. Not an MSCA post, so no mobility rule. Fits the energy/process-electrification and CFD side of the profile (ANSYS Fluent, thermal modelling).",
+   "deadline": "2026-12-11",
+   "source": "tue.varbi.com (TU/e careers)",
+   "url": "https://tue.varbi.com/en/what:job/jobID:989684/",
+   "tags": [
+    "electrification",
+    "CFD",
+    "CO2 utilisation",
+    "reactors"
+   ],
+   "found": "2026-12-05T14:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Last application date 11 Dec 2026 on TU/e's own Varbi page (checked 5 Dec 2026)."
   },
   {
    "id": "vanderlande-pdm",
