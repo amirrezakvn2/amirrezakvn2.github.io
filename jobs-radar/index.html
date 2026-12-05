@@ -153,6 +153,7 @@ body.lock{overflow:hidden}
 @keyframes turnout{to{opacity:0;transform:rotateY(70deg)}}
 @keyframes fadeout{to{opacity:0}}
 .casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*40ms);transform-origin:0 50%}
+html,.casc{overflow-x:clip}
 @keyframes feather{from{opacity:0;transform:perspective(900px) rotateY(-75deg) translateX(-14px)}to{opacity:1;transform:none}}
 .sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
 @keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
