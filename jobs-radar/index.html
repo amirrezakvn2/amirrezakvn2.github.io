@@ -95,7 +95,11 @@ details[open] summary::before{content:"− "}
 .cl summary{color:var(--indigo)}
 .letter{white-space:pre-wrap;font:15px/1.55 "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;font-family:inherit;background:color-mix(in srgb,var(--indigo) 8%,var(--bg));padding:14px 16px;margin:10px 0 8px;max-width:72ch;border-left:3px solid var(--indigo)}
 .copy{background:var(--indigo);color:#fff;border:0;font:600 13px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;padding:6px 14px;cursor:pointer;text-transform:lowercase}
-.topbar{display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.apps{display:flex;gap:18px;flex-wrap:wrap}
+.apps a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;letter-spacing:.01em;text-transform:uppercase;color:var(--sub);text-decoration:none}
+.apps a[aria-current]{color:var(--ink)}
+.apps a:not([aria-current]):hover{color:var(--acc)}
 .theme{display:flex;align-items:center;gap:8px;background:none;border:0;color:var(--ink);font:600 13px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;cursor:pointer;padding:6px 0;text-transform:lowercase;min-height:44px}
 .sw{width:46px;height:22px;border:2px solid var(--ink);position:relative;display:inline-block}
 .knob{position:absolute;top:2px;left:2px;width:14px;height:14px;background:var(--ink);transition:transform .1s ease}
@@ -179,6 +183,7 @@ body.lock{overflow:hidden}
 
 <div class="wrap">
   <div class="topbar">
+    <nav class="apps" aria-label="switch page"><a aria-current="page">jobs radar</a><a href="directory/">directory</a></nav>
     <button class="theme" id="theme" aria-pressed="false" aria-label="Night mode"><span class="sw"><span class="knob"></span></span><span class="tl">light</span></button></div>
   <h1>jobs radar</h1>
   <div class="tiles" id="tiles"></div>

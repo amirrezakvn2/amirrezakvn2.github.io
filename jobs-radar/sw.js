@@ -1,6 +1,6 @@
 /* Jobs Radar service worker: app shell cached for offline use,
    listings fetched fresh when online and kept for offline viewing. */
-const CACHE = "jobs-radar-v1";
+const CACHE = "jobs-radar-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -15,7 +15,7 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  const fresh = url.pathname.endsWith("/jobs.json") || req.mode === "navigate" || url.pathname.endsWith("/index.html");
+  const fresh = url.pathname.endsWith(".json") || req.mode === "navigate" || url.pathname.endsWith("/index.html");
   if (fresh) {
     // network first, so listings and page updates show as soon as you are online
     e.respondWith(fetch(req).then(r => {

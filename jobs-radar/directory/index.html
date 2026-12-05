@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jobs radar directory</title>
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool, companion to the jobs radar board
+   IDEA a Windows Phone 8.1 app: start-screen tiles, a drop-down picker, then a pivot of lists
+   PICTURE the tile row with the totals, tiles switch the pivot
+   COLOUR black / white ground, cobalt, teal, emerald, steel tiles, cyan accent
+   TYPE Segoe UI / Segoe WP where installed, Open Sans fallback, light 300 headers
+   LAYOUT title, tiles, country picker, pivot headers, list; phone: two tiles across */
+:root{color-scheme:light;--bg:#ffffff;--ink:#000000;--sub:#5a5a5a;--line:#d6d6d6;--acc:#1ba1e2;--cobalt:#0050ef;--teal:#00aba9;--emerald:#008a00;--steel:#647687}
+@media(prefers-color-scheme:dark){:root:not([data-jr=light]){color-scheme:dark;--bg:#000000;--ink:#ffffff;--sub:#a6a6a6;--line:#2b2b2b}}
+:root[data-jr=dark]{color-scheme:dark;--bg:#000000;--ink:#ffffff;--sub:#a6a6a6;--line:#2b2b2b}
+:root[data-jr=light]{color-scheme:light;--bg:#ffffff;--ink:#000000;--sub:#5a5a5a;--line:#d6d6d6}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+button,input{font-family:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.apps{display:flex;gap:18px;flex-wrap:wrap}
+.apps a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;letter-spacing:.01em;text-transform:uppercase;color:var(--sub);text-decoration:none}
+.apps a[aria-current]{color:var(--ink)}
+.apps a:not([aria-current]):hover{color:var(--acc)}
+h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-.03em;margin:2px 0 26px;text-transform:lowercase}
+.theme{display:flex;align-items:center;gap:8px;background:none;border:0;color:var(--ink);font-weight:600;font-size:13px;cursor:pointer;padding:6px 0;text-transform:lowercase;min-height:44px}
+.sw{width:46px;height:22px;border:2px solid var(--ink);position:relative;display:inline-block}
+.knob{position:absolute;top:2px;left:2px;width:14px;height:14px;background:var(--ink);transition:transform .1s ease}
+.theme[aria-pressed=true] .sw{background:var(--acc);border-color:var(--acc)}
+.theme[aria-pressed=true] .knob{transform:translateX(24px);background:#fff}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.1s;animation-timing-function:linear}
+::view-transition-group(root){animation:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));grid-auto-rows:150px;gap:8px;margin-bottom:28px}
+.tile{position:relative;border:0;padding:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer;perspective:600px;transition:transform .15s;-webkit-tap-highlight-color:transparent}
+.face{position:absolute;inset:0;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.face.back{transform:rotateX(-180deg);background:color-mix(in srgb,var(--c) 82%,#000)}
+.tile.flip .front,.tile:focus-visible .front{transform:rotateX(180deg)}
+.tile.flip .back,.tile:focus-visible .back{transform:rotateX(0)}
+.back .t{font-size:15px;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.back .o{font-size:13px;opacity:.85}
+.tile.wide{grid-column:span 2}
+.tile.on .face{box-shadow:inset 0 0 0 4px #fff}
+.casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*40ms);transform-origin:0 50%}
+@keyframes feather{from{opacity:0;transform:perspective(900px) rotateY(-75deg) translateX(-14px)}to{opacity:1;transform:none}}
+.sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
+@keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
+@media(prefers-reduced-motion:reduce){.casc>*,.sl,.sr{animation:none}.face,.knob{transition:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+.tile:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.tile[disabled]{cursor:default}
+.count{font-weight:300;font-size:56px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tile.wide .count{font-size:64px}
+.lbl{font-size:14px}
+.ico{width:40px;height:40px}
+.tt{display:flex;justify-content:space-between;align-items:flex-start}
+.tiles{margin-bottom:12px}
+.stats{font-size:15px;color:var(--sub);margin:0 0 28px}
+.stats b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:0 0 8px;color:var(--sub)}
+.picker{max-width:420px;margin:0 0 28px}
+.pk-box{border:2px solid var(--line);transition:border-color .2s}
+.picker.open .pk-box{border-color:var(--acc)}
+.pk-cur,.pk-opt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;width:100%;background:none;border:0;color:var(--ink);font-size:18px;padding:8px 12px;cursor:pointer;text-align:left;min-height:44px}
+.picker.open .pk-cur{display:none}
+.pk-wrap{height:0;overflow:hidden}
+.pk-list{position:relative;max-height:min(60vh,520px);overflow-y:auto;overscroll-behavior:contain}
+.picker.open .pk-wrap{height:auto}
+.pk-opt[aria-selected=true]{color:var(--acc);font-weight:600}
+.pk-n{color:var(--sub);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pk-opt[aria-selected=true] .pk-n{color:var(--acc)}
+.pk-opt:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.pivot{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;margin:0 0 6px;white-space:nowrap}
+.pivot::-webkit-scrollbar{display:none}
+.pivot button{flex:none;background:none;border:0;padding:0 0 4px;color:var(--sub);font-size:clamp(28px,5vw,40px);font-weight:300;letter-spacing:-.02em;text-transform:lowercase;cursor:pointer;opacity:.55}
+.pivot button[aria-selected=true]{color:var(--ink);opacity:1}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 14px}
+.tools input{font-size:16px;padding:7px 10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;border-radius:0}
+.tools input:focus{border-color:var(--acc);outline:0}
+.chk{white-space:nowrap;display:flex;gap:6px;align-items:center;font-size:14px;color:var(--sub);cursor:pointer}
+.sum{font-size:14px;color:var(--sub);margin:0 0 6px}
+.list{list-style:none;margin:0;padding:0}
+.it{padding:12px 0;border-top:1px solid var(--line)}
+.it a,.it .nm{font-size:20px;line-height:1.2;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.it a:hover{color:var(--acc)}
+.it .s{font-size:14px;color:var(--sub);margin-top:2px}
+.ok{color:var(--acc);font-weight:600}
+.more{margin-top:12px;background:none;border:2px solid var(--line);color:var(--ink);font-weight:600;font-size:13px;padding:6px 14px;cursor:pointer;text-transform:lowercase;min-height:40px}
+.src li{padding:10px 0;border-top:1px solid var(--line);font-size:17px}
+.src a{color:var(--acc);text-decoration:none}
+.src a:hover{text-decoration:underline}
+.empty{color:var(--sub);padding:16px 0;border-top:1px solid var(--line)}
+.note{font-size:13px;color:var(--sub);margin-top:24px;max-width:70ch}
+@media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:calc((100vw - max(10vw,32px) - 8px)/2)}.count{font-size:48px}.tile.wide .count{font-size:52px}}
+</style>
+</head><body>
+
+<div class="wrap">
+  <div class="topbar">
+    <nav class="apps" aria-label="switch page"><a href="../">jobs radar</a><a aria-current="page">directory</a></nav>
+    <button class="theme" id="theme" aria-pressed="false" aria-label="Night mode"><span class="sw"><span class="knob"></span></span><span class="tl">light</span></button>
+  </div>
+  <h1>directory</h1>
+  <div class="tiles" id="tiles"></div>
+  <p class="stats" id="stats"></p>
+  <h2 class="glbl">country</h2>
+  <div class="picker" id="picker"><div class="pk-box">
+    <button class="pk-cur" id="pkcur" aria-haspopup="listbox" aria-expanded="false"><span>all countries</span><span class="pk-n">–</span></button>
+    <div class="pk-wrap"><div class="pk-list" id="pklist" role="listbox" aria-label="country"></div></div>
+  </div></div>
+  <div class="pivot" role="tablist" id="pivot">
+    <button role="tab" data-p="unis" aria-selected="true">universities</button>
+    <button role="tab" data-p="cos" aria-selected="false">companies</button>
+    <button role="tab" data-p="src" aria-selected="false">sources</button>
+  </div>
+  <div class="tools" id="tools">
+    <input type="search" id="q" placeholder="search names" aria-label="search names">
+    <label class="chk"><input type="checkbox" id="onlyok"> jobs page found</label>
+  </div>
+  <p class="sum" id="sum"></p>
+  <ul class="list" id="list"><li class="empty">loading…</li></ul>
+  <p class="note" id="note">The job sweep opens every website on these lists, finds its jobs or PhD page and reads it for matching postings. "jobs page found" means it already knows where that page is.</p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https?:\/\//i.test(u||"")?u:(u?"https://"+u:"");
+const ICONS={
+  cap:'<g fill="#fff"><path d="M20 8 2 16l18 8 14-6.2V27h2.5V16.5z"/><path d="M10 21.5v6c0 2.5 4.5 4.5 10 4.5s10-2 10-4.5v-6l-10 4.4z"/></g>',
+  bld:'<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><path d="M7 34V11l12-5v28M19 34V16l14 4v14M4 34h32"/><path d="M11 15h4M11 21h4M11 27h4M24 24h4M24 29h4" stroke-linecap="round"/></g>',
+  ok:'<path d="M8 21l8 8L33 11" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>',
+  globe:'<g fill="none" stroke="#fff" stroke-width="2.5"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c4.5 4 6.5 9 6.5 14S24.5 30 20 34M20 6c-4.5 4-6.5 9-6.5 14S15.5 30 20 34"/></g>'};
+let D=null,cc="",pv="unis",lim=50;
+try{cc=localStorage.getItem("sd-cc")||"";pv=localStorage.getItem("sd-pv")||"unis"}catch(e){}
+const C=()=>cc?{[cc]:D.countries[cc]}:D.countries;
+const all=k=>Object.entries(C()).flatMap(([c,v])=>v[k].map(x=>[...x,c]));
+function tiles(){
+  const U=all("unis"),K=all("cos"),ok=[...U,...K].filter(x=>x[3]).length;
+  const t=[["unis","universities",U.length,"var(--cobalt)","cap",1],["cos","companies",K.length,"var(--teal)","bld",1]];
+  $("stats").innerHTML=`<b>${ok.toLocaleString("en")}</b> jobs pages found · <b>${cc?1:Object.keys(D.countries).length}</b> ${cc?"country":"countries"}`;
+  put($("tiles"),t.map(([id,l,n,c,i,w],k)=>`<button class="tile${w?" wide":""}${id===pv?" on":""}" style="--c:${c};--i:${k}" data-t="${id}" aria-label="${esc(l)}: ${n}"><span class="face front"><span class="tt"><svg class="ico" viewBox="0 0 40 40">${ICONS[i]}</svg><span class="count">${n.toLocaleString("en")}</span></span><span class="lbl">${esc(l)}</span></span><span class="face back"><span class="t"></span><span class="o"></span></span></button>`).join(""),false);
+}
+/* only touch the DOM when something changed, so animations never restart */
+function put(el,html,animate){if(el._h===html)return false;const first=el._h===undefined;el._h=html;
+  if(animate||first)cascade(el);else el.classList.remove("casc");
+  const fl=[...el.querySelectorAll(".flip")].map(x=>x.dataset.t);
+  el.innerHTML=html;fl.forEach(k=>{const x=el.querySelector(`[data-t="${CSS.escape(k)}"]`);if(x)x.classList.add("flip")});return true}
+function cascade(el){el.classList.add("casc");clearTimeout(el._ct);el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
+let animNext=true,swipeDir=0;
+function picker(){
+  const L=Object.entries(D.countries).sort((a,b)=>a[1].name.localeCompare(b[1].name));
+  const opts=[["","all countries",D.nu,D.nc]].concat(L.map(([k,v])=>[k,v.name,v.unis.length,v.cos.length]));
+  const cur=opts.find(o=>o[0]===cc)||opts[0];
+  const n=o=>`${o[2]} · ${o[3]}`;
+  $("pkcur").innerHTML=`<span>${esc(cur[1])}</span><span class="pk-n">${n(cur)}</span>`;
+  $("pklist").innerHTML=opts.map(o=>`<button class="pk-opt" role="option" data-cc="${esc(o[0])}" aria-selected="${o[0]===cc}" tabindex="-1"><span>${esc(o[1])}</span><span class="pk-n">${n(o)}</span></button>`).join("");
+}
+function openPicker(o){const P=$("picker"),W=P.querySelector(".pk-wrap"),cur=$("pkcur"),L=$("pklist");
+  if(o===P.classList.contains("open")&&!W._a)return;
+  if(W._a){W._a.cancel();W._a=null}
+  const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  cur.setAttribute("aria-expanded",String(o));[...L.children].forEach(b=>b.tabIndex=o?0:-1);
+  if(o){const h0=cur.offsetHeight||44;P.classList.add("open");
+    const sel=L.querySelector("[aria-selected=true]")||L.firstElementChild;
+    if(sel){L.scrollTop=Math.max(0,sel.offsetTop-L.clientHeight/2+sel.offsetHeight/2);sel.focus({preventScroll:true})}
+    if(still)return;
+    const h1=W.offsetHeight;
+    W._a=W.animate([{height:h0+"px"},{height:h1+"px"}],{duration:170,easing:"cubic-bezier(.2,.9,.3,1)"});
+    L.animate([{opacity:.35},{opacity:1}],{duration:170,easing:"ease-out"});
+    W._a.onfinish=()=>{W._a=null}}
+  else{if(!P.classList.contains("open"))return;
+    if(still){P.classList.remove("open");return}
+    const h0=W.offsetHeight;
+    W._a=W.animate([{height:h0+"px"},{height:"44px"}],{duration:130,easing:"cubic-bezier(.4,0,.9,.6)"});
+    W._a.onfinish=()=>{W._a=null;P.classList.remove("open")}}}
+function list(){
+  const an=animNext;animNext=false;
+  const LI=$("list");
+  if(an&&swipeDir){LI.classList.remove("sl","sr");void LI.offsetWidth;LI.classList.add(swipeDir>0?"sl":"sr")}swipeDir=0;
+  document.querySelectorAll("#pivot button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.p===pv)));
+  $("tools").hidden=pv==="src";
+  if(pv==="src"){
+    const S=cc?D.countries[cc].src:D.common;
+    $("sum").textContent=cc?"where the lists for "+D.countries[cc].name+" come from":"where the lists come from";
+    LI.classList.add("src");
+    put(LI,S.map(([l,u],i)=>`<li style="--i:${Math.min(i,14)}"><a href="${esc(safe(u))}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join(""),an);return}
+  LI.classList.remove("src");
+  const q=$("q").value.trim().toLowerCase(),ok=$("onlyok").checked;
+  const A=all(pv).filter(x=>(!q||(x[0]+" "+x[2]).toLowerCase().includes(q))&&(!ok||x[3])).sort((a,b)=>a[0].localeCompare(b[0]));
+  const col=pv==="unis"?"var(--cobalt)":"var(--teal)";
+  $("sum").textContent=`${A.length.toLocaleString("en")} ${pv==="unis"?"universities":"companies"}${cc?" in "+D.countries[cc].name:""}`;
+  if(!A.length){put(LI,'<li class="empty">nothing matches.</li>',false);return}
+  put(LI,A.slice(0,lim).map((x,i)=>{const u=safe(x[1]);
+    return `<li class="it" style="--i:${Math.min(i,14)}"><div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x[0])}</a>`:`<span class="nm">${esc(x[0])}</span>`}
+      <div class="s">${[x[2],cc?"":D.countries[x[4]]?.name].filter(Boolean).map(esc).join(" · ")}${x[3]?' · <span class="ok">jobs page found</span>':""}</div></div></li>`}).join("")+
+    (A.length>lim?`<li style="list-style:none;--i:14"><button class="more" id="more">show ${Math.min(200,A.length-lim)} more</button></li>`:""),an);
+}
+let goT=0;
+function goToList(){const el=$("pivot");clearTimeout(goT);
+  const off=()=>el.getBoundingClientRect().top-8,maxY=()=>document.documentElement.scrollHeight-innerHeight;
+  const smooth=!matchMedia("(prefers-reduced-motion:reduce)").matches;
+  requestAnimationFrame(()=>{
+    if(maxY()>2)window.scrollTo({top:Math.min(maxY(),scrollY+off()),behavior:smooth?"smooth":"auto"});
+    else el.scrollIntoView({block:"start",behavior:smooth?"smooth":"auto"});
+    goT=setTimeout(()=>{if(Math.abs(off())<30)return;
+      if(maxY()>2&&scrollY<maxY()-2)window.scrollTo({top:Math.min(maxY(),scrollY+off()),behavior:"auto"});
+      if(Math.abs(off())>=30)el.scrollIntoView({block:"start"})},750)});
+}
+function render(){tiles();picker();list()}
+function setCc(v){if(v!==cc)animNext=true;cc=v;lim=50;try{localStorage.setItem("sd-cc",v)}catch(e){}openPicker(false);render()}
+const PV=["unis","cos","src"];
+function setPv(v){if(v!==pv){animNext=true;if(!swipeDir)swipeDir=PV.indexOf(v)>PV.indexOf(pv)?1:-1}pv=v;lim=50;try{localStorage.setItem("sd-pv",v)}catch(e){}tiles();list()}
+/* live tiles: flip to show an example from the list */
+let lastPT="mouse";
+document.addEventListener("pointerdown",e=>{lastPT=e.pointerType||"mouse"},true);
+document.addEventListener("keydown",()=>{lastPT="key"},true);
+function unflipAll(ex){document.querySelectorAll(".tile.flip").forEach(x=>{if(x!==ex)x.classList.remove("flip")})}
+function flipOn(t){const k=t.dataset.t,A=all(k),okA=A.filter(x=>x[3]),pool=okA.length?okA:A,x=pool[Math.floor(Math.random()*pool.length)];
+  t.querySelector(".back .t").textContent=x?x[0]:"nothing here yet";
+  t.querySelector(".back .o").textContent=x?(D.countries[x[4]]?.name||"")+" · "+okA.length.toLocaleString("en")+" with jobs page":"";
+  t.classList.add("flip")}
+document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".tile");if(t&&!t.contains(e.relatedTarget))flipOn(t)});
+document.addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".tile");if(t&&!t.contains(e.relatedTarget))t.classList.remove("flip")});
+/* tilt: the pressed spot sinks, like Windows Phone */
+let tilted=null;
+document.addEventListener("pointerdown",e=>{const t=e.target.closest(".tile");if(!t||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  t.style.transform=`perspective(600px) rotateX(${(-y*16).toFixed(1)}deg) rotateY(${(x*16).toFixed(1)}deg) scale(.97)`;tilted=t});
+const untilt=()=>{if(tilted){tilted.style.transform="";tilted=null}};
+["pointerup","pointercancel","dragstart"].forEach(ev=>document.addEventListener(ev,untilt));
+document.addEventListener("pointerout",e=>{if(tilted&&e.target.closest(".tile")===tilted&&!tilted.contains(e.relatedTarget))untilt()});
+/* swipe the list to move between pivots */
+let sx=0,sy=0,st=0;
+$("list").addEventListener("touchstart",e=>{const p=e.touches[0];sx=p.clientX;sy=p.clientY;st=Date.now()},{passive:true});
+$("list").addEventListener("touchend",e=>{const p=e.changedTouches[0],dx=p.clientX-sx,dy=p.clientY-sy;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6&&Date.now()-st<800){const i=PV.indexOf(pv),n=(i+(dx<0?1:-1)+PV.length)%PV.length;swipeDir=dx<0?1:-1;setPv(PV[n])}},{passive:true});
+document.addEventListener("click",e=>{
+  const ft=e.target.closest(".tile");
+  if(lastPT==="touch"||lastPT==="pen"){if(ft&&!ft.classList.contains("flip")){unflipAll(ft);flipOn(ft);return}if(!ft)unflipAll()}
+  if(e.target.closest("#pkcur")){openPicker(true);return}
+  const o=e.target.closest(".pk-opt");if(o){setCc(o.dataset.cc);return}
+  if($("picker").classList.contains("open")&&!e.target.closest("#picker"))openPicker(false);
+  const t=e.target.closest(".tile");if(t){setPv(t.dataset.t);goToList();return}
+  const p=e.target.closest("#pivot button");if(p){setPv(p.dataset.p);return}
+  if(e.target.id==="more"){lim+=200;list()}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")openPicker(false)});
+$("q").addEventListener("input",()=>{lim=50;animNext=true;list()});
+$("onlyok").addEventListener("input",()=>{lim=50;animNext=true;list()});
+function applyTheme(t){const r=document.documentElement;if(t)r.dataset.jr=t;else delete r.dataset.jr;
+  const dark=t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+  $("theme").setAttribute("aria-pressed",String(dark));$("theme").querySelector(".tl").textContent=dark?"night":"light"}
+let theme=null;try{theme=localStorage.getItem("jr-theme")}catch(e){}
+applyTheme(theme);
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>applyTheme(theme));
+$("theme").addEventListener("click",()=>{const dark=$("theme").getAttribute("aria-pressed")==="true";theme=dark?"light":"dark";try{localStorage.setItem("jr-theme",theme)}catch(e){}
+  if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&document.startViewTransition){try{document.startViewTransition(()=>applyTheme(theme));return}catch(e){}}
+  applyTheme(theme)});
+fetch("dir.json").then(r=>r.json()).then(d=>{D=d;if(cc&&!D.countries[cc])cc="";if(!["unis","cos","src"].includes(pv))pv="unis";
+  $("note").textContent+=" Updated "+D.updated+".";render()}).catch(()=>{$("list").innerHTML='<li class="empty">the directory file could not be loaded.</li>'});
+}
+</script>
+
+</body></html>
