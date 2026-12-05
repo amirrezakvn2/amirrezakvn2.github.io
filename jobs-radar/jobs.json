@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-04T23:38:15+00:00",
+ "updated": "2026-12-05T13:50:10+00:00",
  "jobs": [
+  {
+   "id": "aalto-floating-wind-dt-piml-phd-2027",
+   "title": "Doctoral Researcher: Physics-Enhanced Machine Learning for Floating Offshore Wind Digital Twins",
+   "org": "Aalto University",
+   "location": "Espoo, Finland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Physics-enhanced ML digital twins estimating mooring loads and detecting degradation in floating wind",
+   "requirements": "MSc (by start) mechanical/marine/related; linear algebra, dynamics or fluids; Python; ML interest",
+   "paid": "Paid (approx. EUR 3,000/month gross starting salary)",
+   "duration": "About 4 years (initial 2-year contract, extendable)",
+   "details": "Marine and Arctic Technology group, School of Engineering. Builds Koopman/DMD-based, physics-consistent ML models from sensor data to estimate unmeasured wave-induced motions and mooring tensions, with Bayesian uncertainty quantification and early degradation detection. English required, Finnish not required. Top ML fit: digital twins, condition monitoring and wind.",
+   "deadline": "2026-12-28",
+   "source": "Aalto University open positions",
+   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins",
+   "tags": [
+    "digital twin",
+    "floating wind",
+    "condition monitoring",
+    "physics-informed ML"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Application closes 28 Dec 2026, 23:59 Finnish time (checked on Aalto's own page, 5 Dec 2026)."
+  },
   {
    "id": "aalto-offshore-wind-climate-risk-phd",
    "title": "Doctoral Researcher: Cascading Energy-System Risks from Climate Impacts on Offshore Wind",
@@ -172,100 +203,8 @@
     "Europe"
    ],
    "found": "2026-12-03T12:00:00Z",
-   "status": "open",
-   "statusNote": "Still advertised (reposted several times). Needs good German as well as English."
-  },
-  {
-   "id": "cranfield-phd-dt-offshore",
-   "title": "Funded PhD: Digital Twins for Offshore Wind Systems",
-   "org": "Cranfield University",
-   "location": "Cranfield, UK",
-   "type": "PhD",
-   "cats": [
-    "ml",
-    "renew",
-    "phd",
-    "mech"
-   ],
-   "mlFit": true,
-   "role": "Physics models + AI + structural health monitoring for wind predictive maintenance.",
-   "requirements": "Good degree in Mech/Aero/related; open to any nationality.",
-   "paid": "Funded studentship (Horizon Europe)",
-   "duration": "3–4 years",
-   "details": "Fully funded and open to all nationalities. Start date not shown in search results — check the page for the current round.",
-   "deadline": "check site",
-   "source": "cranfield.ac.uk",
-   "url": "https://www.cranfield.ac.uk/research/phd/digital-twins-for-offshore-wind-systems",
-   "tags": [
-    "digital twin",
-    "offshore wind",
-    "SHM"
-   ],
-   "found": "2026-12-03T21:00:00Z",
    "status": "closed",
-   "statusNote": "Closed: deadline was 26 Aug 2026 (checked 2026-12-04)."
-  },
-  {
-   "id": "dtu-met2adapt-rbm-wind-phd",
-   "title": "PhD Scholarship (MSCA MET2ADAPT): Risk-Based Maintenance Planning for Wind Turbine Components",
-   "org": "DTU Wind and Energy Systems",
-   "location": "Roskilde, Denmark",
-   "type": "PhD",
-   "cats": [
-    "ml",
-    "renew",
-    "mech",
-    "phd"
-   ],
-   "mlFit": true,
-   "role": "Digital-twin-assisted tools for real-time risk-based maintenance decisions on wind turbine components.",
-   "requirements": "Relevant MSc (wind/mechanical/energy); reliability, digital twins; MSCA eligibility.",
-   "paid": "Funded (MSCA salary)",
-   "duration": "3 years",
-   "details": "Part of the MET2ADAPT MSCA Doctoral Network (16 doctoral candidates) on metamaterials for wind and wave energy. MSCA mobility rule applies: you must not have lived in Denmark for more than 12 months in the last 3 years. Direct predictive-maintenance and digital-twin fit. Some sister posts closed on 2026-11-01, so check the deadline is still open.",
-   "deadline": "check site",
-   "source": "Jobindex / DTU",
-   "url": "https://www.jobindex.dk/vis-job/h1630124?lang=en",
-   "tags": [
-    "MSCA",
-    "digital twin",
-    "maintenance",
-    "wind",
-    "Denmark"
-   ],
-   "found": "2026-12-04T12:35:00Z",
-   "status": "closed",
-   "statusNote": "Closed: deadline was Feb/Mar 2026 (checked 2026-12-04)."
-  },
-  {
-   "id": "dtu-phd-dt-wind",
-   "title": "PhD Scholarship: Next-Generation Digital Twins for Wind Turbines",
-   "org": "DTU Wind and Energy Systems",
-   "location": "Roskilde / Lyngby, Denmark",
-   "type": "PhD",
-   "cats": [
-    "ml",
-    "renew",
-    "phd",
-    "mech"
-   ],
-   "mlFit": true,
-   "role": "Digital twins for wind turbine operation and maintenance.",
-   "requirements": "Master's in mech/wind/related engineering.",
-   "paid": "Funded (Danish PhD salary)",
-   "duration": "3 years",
-   "details": "Danish PhDs are salaried employees, so pay is good. Deadline not shown in search results — confirm on DTU's vacancy page.",
-   "deadline": "check site",
-   "source": "researchersjob.com",
-   "url": "https://researchersjob.com/phd-scholarship-in-next-generation-digital-twins/",
-   "tags": [
-    "digital twin",
-    "wind",
-    "Denmark"
-   ],
-   "found": "2026-12-03T21:00:00Z",
-   "status": "closed",
-   "statusNote": "Closed: deadline was 31 Oct 2026 (checked 2026-12-04)."
+   "statusNote": "Closed: BASF job page says the job is not available (checked 2026-12-05)."
   },
   {
    "id": "edf-stage-fm-renew-forecast",
@@ -295,8 +234,8 @@
     "France"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "Could not confirm; EDF postings usually need French."
+   "status": "closed",
+   "statusNote": "Closed: EDF posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
    "id": "edf-stage-ia-optim-energie",
@@ -324,7 +263,8 @@
     "France"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "open"
+   "status": "check",
+   "statusNote": "Could not confirm: Welcome to the Jungle blocked the automated check; no deadline shown (checked 2026-12-05)."
   },
   {
    "id": "edf-stage-pdm-nuclear-instrum",
@@ -353,7 +293,8 @@
     "France"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "open"
+   "status": "open",
+   "statusNote": "Open. Still listed on freehire (aggregator); desired start 4 Jan 2027, Lyon; listing names Framatome as the company (checked 2026-12-05)."
   },
   {
    "id": "element61-pdm",
@@ -383,35 +324,6 @@
    "found": "2026-12-03T21:00:00Z",
    "status": "check",
    "statusNote": "Could not confirm it's still open."
-  },
-  {
-   "id": "engie-be-data-pdm-intern",
-   "title": "Internship: Data Predictive Maintenance",
-   "org": "ENGIE Belgium",
-   "location": "Linkebeek, Belgium",
-   "type": "Internship",
-   "cats": [
-    "ml",
-    "energy",
-    "intern"
-   ],
-   "mlFit": true,
-   "role": "Data-science internship building predictive maintenance on energy assets.",
-   "requirements": "Master's student in engineering/data science (details not stated).",
-   "paid": "Paid (rate not stated)",
-   "duration": "3-6 months",
-   "details": "Republished 8 Sept 2026 on aggregators; original version targeted summer 2026, so confirm a 2027 intake is open. Durations listed as 4-6 months / minimum 3 months. Predictive maintenance on energy infrastructure — good ML fit.",
-   "deadline": "check site",
-   "source": "ENGIE careers",
-   "url": "https://jobs.engie.com/job/Internship-Data-Predictive-Maintenance/62586-en_US/",
-   "tags": [
-    "predictive maintenance",
-    "Belgium",
-    "data"
-   ],
-   "found": "2026-12-04T00:21:40Z",
-   "status": "closed",
-   "statusNote": "Likely closed: posted Mar 2026 for a 1 Jul 2026 start."
   },
   {
    "id": "epfl-imos-trustworthy-ai-plant-phd",
@@ -445,6 +357,67 @@
    "statusNote": "Open. No fixed deadline; parallel EDOC application required (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
+   "id": "epfl-turboimpact-aero-materials-phd-2027",
+   "title": "PhD Position: Aerodynamic Design of Small-Scale Turbomachinery (TurboImpact MSCA-DN)",
+   "org": "EPFL — Laboratory for Applied Mechanical Design (LAMD), TurboImpact MSCA-DN",
+   "location": "Neuchâtel, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Effect of materials, surface finish and tolerances on small turbocompressor aerodynamics",
+   "requirements": "Two-year MSc mechanical or related; turbomachinery aerodynamics, CFD and FEA",
+   "paid": "Yes — MSCA doctoral-candidate salary with mobility (and family, if applicable) allowances",
+   "duration": "3 years, start 1 Feb 2027 or by agreement",
+   "details": "One of 14 doctoral candidates in the Horizon Europe TurboImpact MSCA Doctoral Network, coordinated by EPFL. Studies how materials, surface finish and geometric tolerances affect small turbomachinery performance and validates ceramic vs conventional turbocompressor components experimentally. MSCA mobility rule applies; one-PDF application with BSc and MSc theses and three referees. Fits a mechanical/energy background with CFD and FEA experience.",
+   "deadline": "2026-12-31",
+   "source": "EPFL careers portal",
+   "url": "https://careers.epfl.ch/job/Neuch%C3%A2tel-PhD-position-in-Aerodynamic-Design-of-Small-Scale-Turbomachinery-2/1165538555/",
+   "tags": [
+    "MSCA",
+    "turbomachinery",
+    "CFD",
+    "EPFL"
+   ],
+   "found": "2026-12-05T12:45:00Z",
+   "status": "open",
+   "statusNote": "Open. EPFL page live with 'Apply now'; deadline 31 Dec 2026 23:59 (checked 5 Dec 2026)."
+  },
+  {
+   "id": "epfl-turboimpact-thermostructural-phd-2027",
+   "title": "PhD Position: Thermo-Structural Design of Small-Scale Turbomachinery (TurboImpact MSCA-DN)",
+   "org": "EPFL — Laboratory for Applied Mechanical Design (LAMD), TurboImpact MSCA-DN",
+   "location": "Neuchâtel, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Topology optimisation and internal cooling of hollow hubs/blades in small turbomachinery",
+   "requirements": "Two-year MSc mechanical/materials/data; heat transfer, structural mechanics, optimisation",
+   "paid": "Yes — MSCA doctoral-candidate salary with mobility (and family, if applicable) allowances",
+   "duration": "3 years, start 1 Feb 2027 or by agreement",
+   "details": "One of 14 doctoral candidates in the Horizon Europe TurboImpact MSCA Doctoral Network, coordinated by EPFL, on small-scale turbomachinery for heat pumps, fuel cells, ORC and gas turbines. Tasks: multi-objective topology optimisation trading structural integrity against heat transfer, internal-cooling concepts and robust design under uncertainty. MSCA mobility rule applies; applicants may apply before finishing the MSc but must hold it at the start; one-PDF application with BSc and MSc theses and three referees. Good fit for an FE/thermal mechanical-energy profile.",
+   "deadline": "2026-12-31",
+   "source": "EPFL careers portal",
+   "url": "https://careers.epfl.ch/job/Neuch%C3%A2tel-PhD-position-in-Aerodynamic-Design-of-Small-Scale-Turbomachinery/1165538855/",
+   "tags": [
+    "MSCA",
+    "turbomachinery",
+    "heat pumps",
+    "topology optimisation",
+    "EPFL"
+   ],
+   "found": "2026-12-05T12:45:00Z",
+   "status": "open",
+   "statusNote": "Open. EPFL page live with 'Apply now'; deadline 31 Dec 2026 23:59 (checked 5 Dec 2026)."
+  },
+  {
    "id": "eth-esa-sydef-phd",
    "title": "Doctoral Researcher: Energy Systems Modelling, AI & Digitalization (SyDEF)",
    "org": "ETH Zurich – Chair of Energy Systems Analysis",
@@ -461,7 +434,7 @@
    "paid": "Funded (ETH doctoral salary)",
    "duration": "not stated (100% fixed-term)",
    "details": "Industry-financed SyDEF project led by Dr. Fabian Heymann with PSI (Dr. Evangelos Panos) and Prof. Russell McKenna; collaboration with PSI's Laboratory of Energy Systems Analysis. Apply via ETH portal only. Deadline and start not confirmed.",
-   "deadline": "check site",
+   "deadline": "not stated",
    "source": "ApplyKite (ETH listing)",
    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k",
    "tags": [
@@ -471,8 +444,8 @@
     "PhD"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "May be closed: one job board lists deadline 18 Nov 2026, but ETH often keeps posts open until filled. Check jobs.ethz.ch (official: https://jobs.ethz.ch/job/view/JOPG_ethz_9IsXaApO43zfSPqD2k)."
+   "status": "open",
+   "statusNote": "Open. Still listed on ETH's job portal with 'Apply online now' (published 18 Nov 2026; no fixed deadline shown; checked 2026-12-05)."
   },
   {
    "id": "eth-ideal-ml-engineering-design-phd",
@@ -560,8 +533,37 @@
     "Switzerland"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "Posting found on ETH's portal but no deadline shown — confirm it's still listed."
+   "status": "closed",
+   "statusNote": "Closed: ETH job link now redirects to the job overview; posting removed (checked 2026-12-05)."
+  },
+  {
+   "id": "eth-ssm-nonlinear-dynamics-data-phd-2027",
+   "title": "PhD Position: Modeling and Control of Nonlinear Dynamical Systems from Data",
+   "org": "ETH Zurich (Chair in Nonlinear Dynamics)",
+   "location": "Zurich, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Data-driven spectral submanifold model reduction and control for fluid-structure and mechanical systems",
+   "requirements": "MSc mechanical engineering/maths/physics; strong maths; vibrations, fluids or control research",
+   "paid": "Paid (ETH doctoral salary)",
+   "duration": "not stated",
+   "details": "Prof. George Haller's group develops interpretable spectral-submanifold (SSM) reduced-order models as an alternative to black-box neural networks, applied to fluid-structure interaction, turbulent flows and structures. Start date flexible, early start preferred; maths skills tested in technical interviews. Good surrogate-modelling fit for a mechanical background.",
+   "deadline": "not stated",
+   "source": "ETH Zurich job portal",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_fV3FNoofTG427Xo88T",
+   "tags": [
+    "reduced-order models",
+    "dynamical systems",
+    "surrogate models"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Still listed on ETH's portal with 'Apply online now' (published Jul 2026; no deadline stated; checked 5 Dec 2026)."
   },
   {
    "id": "eth-transcritical-heatpump-phd",
@@ -593,35 +595,6 @@
    "statusNote": "Open. Deadline 3 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
-   "id": "fortum-nntp-2027",
-   "title": "Nordic Nuclear Trainee Program 2027",
-   "org": "Fortum, TVO, Uniper & Vattenfall",
-   "location": "Finland / Sweden",
-   "type": "Graduate programme",
-   "cats": [
-    "energy",
-    "mech",
-    "grad"
-   ],
-   "mlFit": false,
-   "role": "One-year trainee rotations across four Nordic nuclear power companies.",
-   "requirements": "Recent master's in energy, mechanical, nuclear or related engineering.",
-   "paid": "Paid (full-time salary)",
-   "duration": "1 year",
-   "details": "Applications open for 2027. Nuclear-focused but run jointly by major utilities, so it's a strong entry into Nordic energy companies.",
-   "deadline": "check site",
-   "source": "fortum.com",
-   "url": "https://www.fortum.com/careers/NNTP",
-   "tags": [
-    "nuclear",
-    "Nordics",
-    "trainee"
-   ],
-   "found": "2026-12-03T21:30:00Z",
-   "status": "closed",
-   "statusNote": "Closed: applications ended 20 Sep 2026; programme runs Jan–Dec 2027."
-  },
-  {
    "id": "hitachi-baden-fm-grids-intern",
    "title": "Internship: Foundation Models and Optimization for Power Grids (80-100%)",
    "org": "Hitachi Energy Research",
@@ -648,8 +621,8 @@
     "Switzerland"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "open",
-   "statusNote": "Listed: ML / foundation models to speed up real-time grid monitoring algorithms."
+   "status": "closed",
+   "statusNote": "Closed: Hitachi Energy posting returns HTTP 410 (removed) (checked 2026-12-05)."
   },
   {
    "id": "iberdrola-alumni-practicas-2027",
@@ -737,37 +710,8 @@
     "start-up"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not confirm it's still open."
-  },
-  {
-   "id": "ireland-phd-dt-pdm",
-   "title": "PhD: AI-Driven Digital Twin for Predictive Maintenance in Smart Manufacturing",
-   "org": "Irish university (via gradireland)",
-   "location": "Ireland",
-   "type": "PhD",
-   "cats": [
-    "ml",
-    "mech",
-    "phd"
-   ],
-   "mlFit": true,
-   "role": "AI digital twin for predictive maintenance of manufacturing equipment.",
-   "requirements": "Master's or good bachelor's in mech/energy/related; Python.",
-   "paid": "Funded (check stipend)",
-   "duration": "3–4 years",
-   "details": "Core digital twin + predictive maintenance topic, though in manufacturing rather than energy. Host university named on the posting.",
-   "deadline": "check site",
-   "source": "gradireland.com",
-   "url": "https://gradireland.com/jobs/phd-project-ai-driven-digital-twin-predictive-maintenance-smart-manufacturing-230872",
-   "tags": [
-    "digital twin",
-    "predictive maintenance",
-    "Ireland"
-   ],
-   "found": "2026-12-03T21:30:00Z",
    "status": "closed",
-   "statusNote": "Closed: TU Dublin listing expired (Sep/Oct 2026). Ask phd@tudublin.ie about a new round."
+   "statusNote": "Closed: thehub.io marks the job as no longer active (checked 2026-12-05)."
   },
   {
    "id": "kth-building-renewable-control-lic",
@@ -941,8 +885,38 @@
     "UK"
    ],
    "found": "2026-12-03T21:30:00Z",
-   "status": "check",
-   "statusNote": "Probably closed: the listing is ~8 months old. Confirm on jobs.ac.uk."
+   "status": "closed",
+   "statusNote": "Closed: jobs.ac.uk says the job is no longer advertised (checked 2026-12-05)."
+  },
+  {
+   "id": "ntnu-ai-battery-ships-ports-phd-2027",
+   "title": "PhD Candidate: AI-based Energy and Battery Management for Ships and Ports",
+   "org": "NTNU (Norwegian Maritime AI Centre)",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "PINN and agentic-AI models for marine battery monitoring, load prediction and energy management",
+   "requirements": "MSc control engineering, cybernetics, computer science or equivalent; MSc by 31 Jul 2027",
+   "paid": "Paid (salaried NTNU PhD position)",
+   "duration": "not stated",
+   "details": "Department of Marine Technology, supervised by Prof. Roger Skjetne and funded by the Maritime AI Centre. Tasks include physics-informed neural networks, reinforcement learning, a synthetic training gym from numerical models and real ship/port data. Master's students can apply if the degree is finished before start. Strong ML + energy-storage fit, though the listed degrees lean to control/computing.",
+   "deadline": "2026-12-15",
+   "source": "NTNU vacancies / Jobbnorge",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311698/phd-candidate-in-marine-cybernetics-on-ai-based-energy-and-battery-management-for-ships-and-ports",
+   "tags": [
+    "PINN",
+    "battery",
+    "energy management",
+    "maritime"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
   },
   {
    "id": "ntnu-compact-steam-cycles-phd",
@@ -974,6 +948,35 @@
    "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
+   "id": "ntnu-dist-grid-flexibility-phd-2027",
+   "title": "PhD Candidate: Distributed Value-stacking Flexibility for Efficient Distribution Grid Operation",
+   "org": "NTNU",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Optimisation of distributed flexibility across markets for distribution grid operation",
+   "requirements": "MSc electrical power, control, quantitative economics or OR; MSc by Aug 2027",
+   "paid": "Paid (salaried NTNU PhD position)",
+   "duration": "3 years",
+   "details": "Department of Electric Energy, Electricity Markets and Energy System Planning group, part of the NTNU Energy initiative on Resilient and Integrated Energy Systems. Focus on energy systems, markets and optimisation. Master's students can apply if the degree is documented before start. Fits energy-system modelling and optimisation experience.",
+   "deadline": "2026-12-15",
+   "source": "NTNU vacancies / Jobbnorge",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311340/phd-candidate-distributed-value-stacking-flexibility-for-efficient-distribution-grid-operation",
+   "tags": [
+    "grids",
+    "flexibility",
+    "electricity markets",
+    "optimisation"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 15 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+  },
+  {
    "id": "ntnu-flexibuild-predictive-control-phd",
    "title": "PhD Candidate: Predictive Control and Energy Flexibility in Smart Buildings (FLEXI-BUILD)",
    "org": "NTNU — Civil and Environmental Engineering",
@@ -1001,6 +1004,64 @@
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "ntnu-hydrogen-decarb-pathways-phd-2027",
+   "title": "PhD Candidate: Hydrogen and Industrial Decarbonization Pathways",
+   "org": "NTNU",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Model the future role of hydrogen, electrification and CCS in industrial decarbonisation",
+   "requirements": "Relevant MSc; quantitative modelling skills (see posting)",
+   "paid": "Paid (salaried NTNU PhD position)",
+   "duration": "3 years",
+   "details": "Department of Industrial Economics and Technology Management. Studies 'electrons versus molecules' and how industrial structure may change under deep decarbonisation. English-language position. Fits energy-system and integrated-assessment modelling experience.",
+   "deadline": "2026-12-11",
+   "source": "NTNU vacancies / Jobbnorge",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311174/phd-candidate-hydrogen-and-industrial-decarbonization-pathways",
+   "tags": [
+    "hydrogen",
+    "decarbonisation",
+    "energy modelling"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 11 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+  },
+  {
+   "id": "ntnu-hynoise-msca-hydrogen-flames-phd-2027",
+   "title": "MSCA PhD: Controlled Turbulence–Acoustic Interactions in Hydrogen Flames (HyNOISE)",
+   "org": "NTNU",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Experimental study of noise and thermoacoustics in hydrogen flames on a new combustor rig",
+   "requirements": "MSc in relevant engineering; MSCA eligibility; travel for secondments",
+   "paid": "Paid (MSCA doctoral network)",
+   "duration": "not stated",
+   "details": "Thermofluids group under Prof. James Dawson, Department of Energy and Process Engineering, funded by the MSCA Doctoral Network HyNOISE. Experimental fluid mechanics and combustion with acoustic measurements and laser diagnostics. MSCA mobility rule applies (no more than 12 of the last 36 months in Norway). Fits hydrogen gas-turbine combustion and thermal-systems background.",
+   "deadline": "2026-12-31",
+   "source": "NTNU vacancies / Jobbnorge",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/312571/phd-candidate-in-controlled-turbulence-acoustic-interactions-in-hydrogen-flames",
+   "tags": [
+    "MSCA",
+    "hydrogen",
+    "combustion",
+    "thermoacoustics"
+   ],
+   "found": "2026-12-05T10:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 31 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
   },
   {
    "id": "ntnu-power-state-estimation-phd",
@@ -1116,7 +1177,8 @@
     "Europe"
    ],
    "found": "2026-12-03T12:00:00Z",
-   "status": "open"
+   "status": "open",
+   "statusNote": "Open. Posted 30 Nov 2026; apply via PEAK Wind's website by 15 Jan 2027; start Sep 2027 (checked 2026-12-05)."
   },
   {
    "id": "repsol-talent-energy-2027",
@@ -1174,7 +1236,8 @@
     "Europe"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "open"
+   "status": "closed",
+   "statusNote": "Closed: RWE page says there are no more places available for the 2027 graduate programme (checked 2026-12-05)."
   },
   {
    "id": "rwe-renewables-intl-grad",
@@ -1202,8 +1265,8 @@
     "international"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Window opens in December each year — check if the 2027 posting is live."
+   "status": "open",
+   "statusNote": "Open. RWE page shows 'Apply now (2027)'; application window is December and may close early (checked 2026-12-05)."
   },
   {
    "id": "scottishpower-eng-grad-2027",
@@ -1232,7 +1295,8 @@
     "UK"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "open"
+   "status": "open",
+   "statusNote": "Open per earlier check; closes 3 Jan 2027. ScottishPower site blocked the automated re-check on 2026-12-05."
   },
   {
    "id": "siemens-dl-energy-systems",
@@ -1260,8 +1324,8 @@
     "Germany"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Posted Jul 2026 — could not confirm it's still open."
+   "status": "closed",
+   "statusNote": "Closed: Siemens posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
    "id": "siemens-energy-erfurt-sim",
@@ -1290,8 +1354,8 @@
     "Germany"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not confirm it's still open."
+   "status": "closed",
+   "statusNote": "Closed: Siemens Energy posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
    "id": "siemens-erlangen-thermal",
@@ -1319,8 +1383,8 @@
     "modelling"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not confirm it's still open."
+   "status": "closed",
+   "statusNote": "Closed: Siemens posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
    "id": "sintef-msca-hthp-control",
@@ -1353,36 +1417,6 @@
    "statusNote": "Closed: deadline was 22 Nov 2026 (checked 2026-12-04)."
   },
   {
-   "id": "subsea7-grad-2027",
-   "title": "Graduate Engineers 2027",
-   "org": "Subsea 7",
-   "location": "Westhill, Aberdeen, UK",
-   "type": "Graduate programme",
-   "cats": [
-    "energy",
-    "mech",
-    "grad",
-    "renew"
-   ],
-   "mlFit": false,
-   "role": "Two-year engineering programme in offshore energy incl. offshore wind.",
-   "requirements": "Engineering degree (mechanical welcome).",
-   "paid": "Paid (full-time salary)",
-   "duration": "2 years, from Sep 2027",
-   "details": "Offshore engineering contractor working on oil & gas and offshore wind foundations/cables.",
-   "deadline": "not stated",
-   "source": "brightnetwork.co.uk",
-   "url": "https://www.brightnetwork.co.uk/graduate-jobs/subsea-7/graduate-engineers-aberdeen-2027-ali6",
-   "tags": [
-    "offshore",
-    "subsea",
-    "UK"
-   ],
-   "found": "2026-12-03T21:00:00Z",
-   "status": "closed",
-   "statusNote": "Closed: deadline was 11 Oct 2026. 2028 intake likely opens ~Sep 2027."
-  },
-  {
    "id": "train-fast-msca-dortmund",
    "title": "MSCA TRAIN-FAST: 3 PhD Positions in Ultra-Fast EV Charging Systems",
    "org": "TU Dortmund (TRAIN-FAST Doctoral Network)",
@@ -1398,7 +1432,7 @@
    "paid": "Funded (MSCA salary)",
    "duration": "3 years (start Apr–Sep 2027)",
    "details": "15-researcher network coordinated with DTU, Uppsala, PoliTo, Cardiff, Siemens DISW. Deadline 10 Jan 2027, 23:59 CET. MSCA mobility rule: must not have lived/worked in Germany >12 months in the last 3 years. Grid/storage-energy fit; ML content not stated.",
-   "deadline": "check site",
+   "deadline": "2027-01-10",
    "source": "EURAXESS",
    "url": "https://euraxess.ec.europa.eu/worldwide/india/news/germany-3-fully-funded-phd-positions-available-msca-train-fast-doctoral",
    "tags": [
@@ -1409,7 +1443,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Open. 3 PhDs at TU Dortmund ie³; deadline on the application form. Network starts 1 Feb 2027."
+   "statusNote": "Open. Application deadline 10 Jan 2027, 23:59 CET via the TU Dortmund ie3 online form (checked 2026-12-05)."
   },
   {
    "id": "tudelft-phd-dh-grid-planning",
@@ -1474,36 +1508,6 @@
    "statusNote": "Open. Deadline 11 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
-   "id": "uea-phd-windcm",
-   "title": "PhD: AI-Driven Condition Monitoring for Offshore Wind Generators",
-   "org": "University of East Anglia",
-   "location": "Norwich, UK",
-   "type": "PhD",
-   "cats": [
-    "ml",
-    "renew",
-    "phd",
-    "mech"
-   ],
-   "mlFit": true,
-   "role": "Hybrid physics + AI fault diagnosis for offshore wind drivetrains.",
-   "requirements": "Good degree in Mech/Elec Eng or related; strong maths/programming.",
-   "paid": "Funded studentship",
-   "duration": "3–4 years, start 1 Oct 2027",
-   "details": "Integrate physics-based drivetrain models with AI-driven data analysis — essentially digital-twin-style predictive maintenance for offshore wind.",
-   "deadline": "2027-02-24",
-   "source": "freehire.me (aggregator)",
-   "url": "https://freehire.me/jobs/phd-studentship-ai-driven-condition-monitoring-system-for-offshore-wind-generators-university-of-east-anglia-7on4ek2i",
-   "tags": [
-    "predictive maintenance",
-    "offshore wind",
-    "PhD"
-   ],
-   "found": "2026-12-03T12:00:00Z",
-   "status": "closed",
-   "statusNote": "Closed for international applicants (30 Sep 2026); home deadline 30 Nov 2026. Could email Dr Salman Abdi Jalebi to ask about a later round."
-  },
-  {
    "id": "vanderlande-pdm",
    "title": "Internship: Automating the Predictive Maintenance Development Cycle",
    "org": "Vanderlande",
@@ -1529,8 +1533,8 @@
     "Netherlands"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not confirm it's still open."
+   "status": "closed",
+   "statusNote": "Closed: Vanderlande posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
    "id": "vestas-grad-eng-2027",
@@ -1561,7 +1565,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Applications opened 1 Dec 2026; assessment centre ~3 Mar 2027. Requires a valid work permit for the country."
+   "statusNote": "Open. Applications opened 1 Dec 2026; rolling screening; assessment centre 2 and 4 Mar 2027; requires a work permit for the country (checked 2026-12-05)."
   },
   {
    "id": "wsp-energy-advisory-grad-2027",
@@ -1590,7 +1594,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Rolling review — apply early."
+   "statusNote": "Open per earlier check; rolling review, apply early. Gradcracker blocked the automated re-check on 2026-12-05."
   },
   {
    "id": "zest-msca-zinc-storage",
