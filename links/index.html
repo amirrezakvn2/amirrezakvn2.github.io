@@ -46,6 +46,18 @@
       .panel:hover .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
       .panel:hover .chev { transform: translateX(8px); }
     }
+    /* Touch screens: no hover, so animate on tap and keep the photos gently alive. */
+    @media (hover: none) {
+      .panel .bg { animation: drift 18s ease-in-out infinite alternate; }
+      .panel:nth-child(2) .bg { animation-delay: -6s; }
+      .panel:nth-child(3) .bg { animation-delay: -12s; }
+      .panel.pressed .bg { filter: grayscale(0) brightness(.85); }
+      .panel.pressed .chev { transform: translateX(8px); }
+      .panel.pressed .text { transform: translateY(-4px); }
+      .panel .text { transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+      .panel .bg { transition: filter .35s; }
+    }
+    @keyframes drift { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.12) translate(-1.5%, -1.5%); } }
     .panel:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
 
     .name { position: fixed; top: 0; left: 0; right: 0; z-index: 5; padding: 20px clamp(22px, 3.4vw, 48px); font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; mix-blend-mode: difference; }
@@ -59,7 +71,7 @@
       .panel .art { transform: scale(.65); }
       .panel:hover .art { transform: scale(.65); }
     }
-    @media (prefers-reduced-motion: reduce) { .panel, .panel .bg, .art .spin, .art .wave rect { animation: none; opacity: 1; transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .panel, .panel .bg, .art .spin, .art .wave rect { animation: none !important; opacity: 1; transition: none; } }
   </style>
 </head>
 <body>
@@ -108,6 +120,17 @@
           <h2>${esc(p.title.split(" ").slice(0, -1).join(" "))} <span class="last">${esc(p.title.split(" ").pop())}<span class="chev" aria-hidden="true"><svg viewBox="0 0 5.5 18"><path d="M1 1.5L4.5 9L1 16.5"/></svg></span></span></h2>
         </div>
       </a>`).join("");
+
+    if (matchMedia("(hover: none)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      wrap.addEventListener("click", (e) => {
+        const a = e.target.closest(".panel");
+        if (!a || e.metaKey || e.ctrlKey) return;
+        e.preventDefault();
+        a.classList.add("pressed");
+        setTimeout(() => { location.href = a.href; }, 320);
+      });
+      addEventListener("pageshow", () => document.querySelectorAll(".panel.pressed").forEach((p) => p.classList.remove("pressed")));
+    }
   </script>
 </body>
 </html>
