@@ -1,9 +1,12 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jobs radar directory</title>
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="../manifest.webmanifest">
-<link rel="icon" href="../icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="dir.json" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -57,7 +60,7 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .ico{width:40px;height:40px}
 .tt{display:flex;justify-content:space-between;align-items:flex-start}
 .tiles{margin-bottom:12px}
-.stats{font-size:15px;color:var(--sub);margin:0 0 28px}
+.stats{font-size:15px;color:var(--sub);margin:0 0 28px;min-height:1.45em}
 .stats b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 .glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:0 0 8px;color:var(--sub)}
 .picker{max-width:420px;margin:0 0 28px}
@@ -139,10 +142,10 @@ try{cc=localStorage.getItem("sd-cc")||"";pv=localStorage.getItem("sd-pv")||"unis
 const C=()=>cc?{[cc]:D.countries[cc]}:D.countries;
 const all=k=>Object.entries(C()).flatMap(([c,v])=>v[k].map(x=>[...x,c]));
 function tiles(){
-  const U=all("unis"),K=all("cos"),ok=[...U,...K].filter(x=>x[3]).length;
+  const U=D?all("unis"):[],K=D?all("cos"):[],ok=[...U,...K].filter(x=>x[3]).length,num=n=>D?n.toLocaleString("en"):"–";
   const t=[["unis","universities",U.length,"var(--cobalt)","cap",1],["cos","companies",K.length,"var(--teal)","bld",1]];
-  $("stats").innerHTML=`<b>${ok.toLocaleString("en")}</b> jobs pages found · <b>${cc?1:Object.keys(D.countries).length}</b> ${cc?"country":"countries"}`;
-  put($("tiles"),t.map(([id,l,n,c,i,w],k)=>`<button class="tile${w?" wide":""}${id===pv?" on":""}" style="--c:${c};--i:${k}" data-t="${id}" aria-label="${esc(l)}: ${n}"><span class="face front"><span class="tt"><svg class="ico" viewBox="0 0 40 40">${ICONS[i]}</svg><span class="count">${n.toLocaleString("en")}</span></span><span class="lbl">${esc(l)}</span></span><span class="face back"><span class="t"></span><span class="o"></span></span></button>`).join(""),false);
+  $("stats").innerHTML=`<b>${num(ok)}</b> jobs pages found · <b>${D?(cc?1:Object.keys(D.countries).length):"–"}</b> ${cc?"country":"countries"}`;
+  put($("tiles"),t.map(([id,l,n,c,i,w],k)=>`<button class="tile${w?" wide":""}${id===pv?" on":""}" style="--c:${c};--i:${k}" data-t="${id}" aria-label="${esc(l)}: ${n}"><span class="face front"><span class="tt"><svg class="ico" viewBox="0 0 40 40">${ICONS[i]}</svg><span class="count">${num(n)}</span></span><span class="lbl">${esc(l)}</span></span><span class="face back"><span class="t"></span><span class="o"></span></span></button>`).join(""),false);
 }
 /* only touch the DOM when something changed, so animations never restart */
 function put(el,html,animate){if(el._h===html)return false;const first=el._h===undefined;el._h=html;
@@ -253,13 +256,16 @@ $("q").addEventListener("input",()=>{lim=50;animNext=true;list()});
 $("onlyok").addEventListener("input",()=>{lim=50;animNext=true;list()});
 function applyTheme(t){const r=document.documentElement;if(t)r.dataset.jr=t;else delete r.dataset.jr;
   const dark=t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
-  $("theme").setAttribute("aria-pressed",String(dark));$("theme").querySelector(".tl").textContent=dark?"night":"light"}
+  $("theme").setAttribute("aria-pressed",String(dark));$("theme").querySelector(".tl").textContent=dark?"night":"light";
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{m.removeAttribute("media");m.content=dark?"#000000":"#ffffff"})}
 let theme=null;try{theme=localStorage.getItem("jr-theme")}catch(e){}
 applyTheme(theme);
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>applyTheme(theme));
 $("theme").addEventListener("click",()=>{const dark=$("theme").getAttribute("aria-pressed")==="true";theme=dark?"light":"dark";try{localStorage.setItem("jr-theme",theme)}catch(e){}
   if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&document.startViewTransition){try{document.startViewTransition(()=>applyTheme(theme));return}catch(e){}}
   applyTheme(theme)});
+if(!["unis","cos","src"].includes(pv))pv="unis";
+tiles();
 fetch("dir.json").then(r=>r.json()).then(d=>{D=d;if(cc&&!D.countries[cc])cc="";if(!["unis","cos","src"].includes(pv))pv="unis";
   $("note").textContent+=" Updated "+D.updated+".";render()}).catch(()=>{$("list").innerHTML='<li class="empty">the directory file could not be loaded.</li>'});
 }
