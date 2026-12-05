@@ -246,14 +246,15 @@ const closed=j=>j.status==="closed"||(j.deadline&&/^\d{4}-\d\d-\d\d$/.test(j.dea
 let sortBy="best";try{if(localStorage.getItem("jr-sort")==="new")sortBy="new"}catch(e){}
 let animNext=true,swipeDir=0,cty="",ctyList=[];
 try{cty=localStorage.getItem("jr-cty")||""}catch(e){}
+const shown=j=>!$("hideold").checked||!closed(j);
 const inCty=j=>!cty||countriesOf(j).includes(cty);
 function buildCats(){
-  const cnt={};jobs.filter(j=>!closed(j)).forEach(j=>countriesOf(j).forEach(c=>cnt[c]=(cnt[c]||0)+1));
+  const cnt={};jobs.filter(shown).forEach(j=>countriesOf(j).forEach(c=>cnt[c]=(cnt[c]||0)+1));
   const cs=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b));
   ctyList=cs.map(n=>[n,cnt[n]]);
   if(loaded&&jobs.length){if(!TYPES.some(c=>c.id===cat))cat="all";if(cty&&!cnt[cty])cty=""}
 }
-function tileHTML(c,i){const n=jobs.filter(j=>inCat(j,c.id)&&inCty(j)&&!closed(j)).length;
+function tileHTML(c,i){const n=jobs.filter(j=>inCat(j,c.id)&&inCty(j)&&shown(j)).length;
   return `<button class="tile${c.wide?" wide":""}${c.id===cat?" on":""}" data-c="${esc(c.id)}" style="--c:${c.c};--i:${i}" aria-label="${esc(c.name)}: ${n} open">
       <span class="face front"><span class="top"><svg class="ico" viewBox="0 0 40 40">${ICONS[c.ico]}</svg><span class="count">${n}</span></span><span class="lbl">${esc(c.name)}</span></span>
       <span class="face back"><span class="t"></span><span class="o"></span></span></button>`}
@@ -268,7 +269,7 @@ function drawTiles(){
   drawPicker();
 }
 function drawPicker(){
-  const total=jobs.filter(j=>!closed(j)).length;
+  const total=jobs.filter(shown).length;
   const opts=[["",total,"all countries"]].concat(ctyList.map(([n,c])=>[n,c,n]));
   const cur=opts.find(o=>o[0]===cty)||opts[0];
   $("pkcur").innerHTML=`<span>${esc(cur[2])}</span><span class="pk-n">${loaded?cur[1]:"–"}</span>`;
@@ -403,7 +404,8 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-close]")||e.target.id==="detail"){closeJob();return}
   const s=e.target.closest("[data-s]");if(s)toggleSave(s.dataset.s);
 });
-["q","hideold"].forEach(id=>$(id).addEventListener("input",()=>{animNext=true;drawList()}));
+$("q").addEventListener("input",()=>{animNext=true;drawList()});
+$("hideold").addEventListener("input",()=>{animNext=true;render()});
 
 
 async function toggleSave(id){
