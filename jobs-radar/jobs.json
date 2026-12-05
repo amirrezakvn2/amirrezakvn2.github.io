@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:08:40+00:00",
+ "updated": "2026-12-05T17:34:09+00:00",
  "jobs": [
   {
    "id": "aalto-floating-wind-dt-piml-phd-2027",
@@ -205,6 +205,189 @@
    "found": "2026-12-03T12:00:00Z",
    "status": "closed",
    "statusNote": "Closed: BASF job page says the job is not available (checked 2026-12-05)."
+  },
+  {
+   "id": "blueheart-reliability-engineering-intern-2027",
+   "title": "Reliability Engineering Intern",
+   "org": "BlueHeart Energy",
+   "location": "Heemskerk, Netherlands",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build statistical reliability and accelerated-test models for thermoacoustic heat pumps.",
+   "requirements": "MSc student in mechanical/systems/industrial engineering or data science; Python/MATLAB/R.",
+   "paid": "Internship allowance + travel allowance",
+   "duration": "not stated",
+   "details": "Climate-tech scale-up developing thermoacoustic heat pumps; work covers lifetime distributions, reliability prediction, sample sizes and accelerated life testing. English working environment, hybrid. Strong reliability/PHM fit in heat-pump technology.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.blueheartenergy.com",
+   "url": "https://careers.blueheartenergy.com/o/reliability-engineering-intern",
+   "tags": [
+    "reliability",
+    "heat pumps",
+    "statistics",
+    "Netherlands"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. BlueHeart careers page live with Apply button (checked 2026-12-05)."
+  },
+  {
+   "id": "cambridge-ieef-energy-flows-phd-2027",
+   "title": "PhD Studentships: Institute for Energy and Environmental Flows",
+   "org": "University of Cambridge — Institute for Energy and Environmental Flows",
+   "location": "Cambridge, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "PhD projects in energy, environment and fluid mechanics (choose from IEEF project list).",
+   "requirements": "Background in engineering, applied maths, physics or related; Cambridge PhD admission.",
+   "paid": "Funded: living expenses + graduate fees at UKRI-home-comparable level",
+   "duration": "3.5 years",
+   "details": "Series of scholarships; applicants pick a project from the IEEF list and apply through the University system quoting LB51220. Funding is set at a level comparable to a UKRI home studentship, so check whether it covers international fees. Fits energy/fluid-mechanics interests; ML depends on project chosen.",
+   "deadline": "2026-12-15",
+   "source": "Directory crawl → cam.ac.uk",
+   "url": "https://www.cam.ac.uk/jobs/phd-studentships-in-institute-for-energy-and-environmental-flows-fixed-term-lb51220",
+   "tags": [
+    "fluid mechanics",
+    "energy",
+    "UK"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Cambridge jobs page live; recommended submission by 15 Dec 2026 (closing date 15 Dec 2026) (checked 2026-12-05)."
+  },
+  {
+   "id": "dtu-corfat-phase-field-corrosion-fatigue-phd-2027",
+   "title": "PhD Scholarship: Phase-Field Modelling of Corrosion Fatigue (CorFat)",
+   "org": "DTU Construct — Section of Solid Mechanics",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Extend a Julia FE phase-field framework to predict corrosion-fatigue crack growth (offshore wind).",
+   "requirements": "Two-year MSc (120 ECTS); solid mechanics, FEM, programming; fracture/fatigue a plus.",
+   "paid": "Funded (DTU PhD salary, collective agreement)",
+   "duration": "3 years, start 1 Feb 2027",
+   "details": "Funded by the Independent Research Fund Denmark with Vattenfall as industry partner; corrosion fatigue limits the lifetime of offshore wind structures. English-language position, supervised by Prof. Christian F. Niordson. Strong mechanical fit: fracture, fatigue crack growth and FE simulation; ML is not part of the project.",
+   "deadline": "2026-12-07",
+   "source": "Directory crawl → DTU job portal (rendered)",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8653",
+   "tags": [
+    "fracture",
+    "fatigue",
+    "offshore wind",
+    "FEM",
+    "Denmark"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on DTU portal (posted 23 Nov 2026); deadline 7 Dec 2026, 23:59 CET (checked 2026-12-05)."
+  },
+  {
+   "id": "dtu-multimam-dc3-cooling-am-phd-2027",
+   "title": "MSCA PhD: Strength, Microstructure, Heat Transfer and Corrosion in 2-Metal AM Cooling Components (MultiMAM DC-3)",
+   "org": "DTU Construct (MultiMAM Doctoral Network)",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Print and test Cu/Al multi-material cooling parts: thermal, mechanical and corrosion behaviour.",
+   "requirements": "Two-year MSc in mechanical/materials engineering; testing and characterisation; MSCA mobility rule.",
+   "paid": "Funded (MSCA allowances, DTU employment)",
+   "duration": "3 years",
+   "details": "Doctoral Network on multi-material additive manufacturing; DC-3 develops bi-metallic cooling components with industrial partner Heatflow ApS, with in-situ X-ray CT of corrosion. Secondments at Heatflow (Denmark) and Politecnico di Torino. MSCA mobility rule applies for Denmark. Mechanical/heat-transfer fit; experimental focus, no ML.",
+   "deadline": "2027-02-05",
+   "source": "Directory crawl → DTU job portal (rendered)",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8740",
+   "tags": [
+    "MSCA",
+    "additive manufacturing",
+    "heat transfer",
+    "Denmark"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on DTU portal (posted 2 Dec 2026); deadline 5 Feb 2027, 23:59 CET (checked 2026-12-05)."
+  },
+  {
+   "id": "dtu-trainfast-ev-battery-thermal-phd-2027",
+   "title": "MSCA PhD Scholarships: Thermal Management of EV Batteries and Ultra-Fast Charging Systems (TRAIN-FAST)",
+   "org": "DTU Construct (TRAIN-FAST Doctoral Network)",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Electro-thermal CFD and two-phase cooling of batteries and chargers under ultra-fast charging (4 posts).",
+   "requirements": "Two-year MSc in mechanical/thermal engineering; CFD/thermal sciences; MSCA mobility rule.",
+   "paid": "Funded (MSCA, DTU salary)",
+   "duration": "3 years",
+   "details": "Four DTU projects: multiscale electro-thermal cell/module modelling, two-phase cooling of packs, thermo-fluid design of charging systems, and thermal runaway safety. MSCA mobility rule applies for Denmark; English-language. Strong thermal/mechanical fit; ML not central. Separate from the TU Dortmund and Siemens TRAIN-FAST posts already listed.",
+   "deadline": "2027-01-10",
+   "source": "Directory crawl → DTU job portal (rendered)",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8624",
+   "tags": [
+    "MSCA",
+    "battery",
+    "thermal management",
+    "CFD",
+    "Denmark"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on DTU portal (posted 17 Nov 2026); deadline 10 Jan 2027, 23:59 CET (checked 2026-12-05)."
+  },
+  {
+   "id": "dtu-wind-cyber-resilient-grid-intelligence-phd-2027",
+   "title": "PhD Scholarship: Trustworthy and Cyber-Resilient Grid Intelligence for Digital Energy Systems",
+   "org": "DTU Wind and Energy Systems — Power and Energy Systems Division",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Data-driven methods to detect compromised measurements and keep grid monitoring reliable.",
+   "requirements": "Two-year MSc; knowledge in two of: power systems, AI, maths, networks, control; Python/Julia.",
+   "paid": "Funded (DTU PhD salary)",
+   "duration": "3 years (approx. 6 months at NTNU)",
+   "details": "DTU–NTNU Alliance PhD combining power-system engineering with data-driven anomaly detection and decision support under cyberattacks, missing data and communication failures; validation on real-time simulators/hardware-in-the-loop. English-language. Good ML fit (anomaly detection on grid sensor data); power-systems depth is a gap.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → DTU job portal (rendered)",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8753",
+   "tags": [
+    "anomaly detection",
+    "grids",
+    "AI",
+    "Denmark"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on DTU portal (posted 4 Dec 2026); deadline 15 Jan 2027, 23:59 CET (checked 2026-12-05)."
   },
   {
    "id": "edf-stage-fm-renew-forecast",
@@ -625,6 +808,36 @@
    "statusNote": "Open. Listed on FZ Jülich's own portal; published until filled, start as soon as possible (checked 5 Dec 2026)."
   },
   {
+   "id": "grenzebach-data-science-digital-twin-intern-2027",
+   "title": "Internship (or Working Student): Data Science / Simulation and Digital Twin",
+   "org": "Grenzebach Maschinenbau GmbH",
+   "location": "Asbach-Bäumenheim, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Support research projects in data science, simulation and digital twins of industrial machinery.",
+   "requirements": "Studies in data science, EE, CS or similar; Python/SQL; first data-science or digital-twin experience.",
+   "paid": "not stated",
+   "duration": "not stated (full-time internship; part-time working-student variant also posted)",
+   "details": "Machine-builder for glass/automation lines; tasks cover data analysis, data processing and model development in research projects. German-language posting (published 21 Nov 2026); a parallel Werkstudent posting exists at the same site. Fits digital-twin/ML interests on mechanical equipment, not energy-specific.",
+   "deadline": "not stated",
+   "source": "Directory crawl → grenzebach.softgarden.io",
+   "url": "https://grenzebach.softgarden.io/job/68251011/Praktikum-im-Bereich-Data-Science-m-w-d-?l=de",
+   "tags": [
+    "digital twin",
+    "data science",
+    "machinery",
+    "Germany"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Softgarden posting live, published 21 Nov 2026 (checked 2026-12-05)."
+  },
+  {
    "id": "hitachi-baden-fm-grids-intern",
    "title": "Internship: Foundation Models and Optimization for Power Grids (80-100%)",
    "org": "Hitachi Energy Research",
@@ -653,6 +866,37 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "closed",
    "statusNote": "Closed: Hitachi Energy posting returns HTTP 410 (removed) (checked 2026-12-05)."
+  },
+  {
+   "id": "host-hybrid-heat-systems-intern-2027",
+   "title": "Internship Thermal Combustion: Hybrid Heat (E-boilers, Heat Pumps, Storage, Biomass)",
+   "org": "HoSt Group",
+   "location": "Hengelo, Netherlands",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Design integrated concepts combining biomass plants with e-boilers, heat pumps, heat buffers and batteries.",
+   "requirements": "BSc/MSc in chemical, mechanical or sustainable energy engineering.",
+   "paid": "Paid (minimum wage, 40 h/week, for interns with EU work permit)",
+   "duration": "not stated",
+   "details": "Biomass/RDF heat-plant supplier for industry and district heating; the internship studies market needs and sizes/controls hybrid heat systems. Listed among several internships/graduation assignments in the thermal department; apply and select this topic. Strong fit for heat pumps, district heating and storage.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careersathost.com",
+   "url": "https://careersathost.com/o/internship-thermal-combustion",
+   "tags": [
+    "heat pumps",
+    "district heating",
+    "biomass",
+    "Netherlands"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. HoSt careers page live (checked 2026-12-05); no closing date stated."
   },
   {
    "id": "iberdrola-alumni-practicas-2027",
@@ -703,7 +947,7 @@
    "details": "Power systems dominated by inverter-based resources (wind, solar, batteries). Includes developing an AI-enabled digital twin for validation. Strong fit for energy engineering + ML.",
    "deadline": "2027-01-03",
    "source": "freehire.me (aggregator)",
-   "url": "https://freehire.me/jobs/marie-sklodowska-curie-doctoral-network-researcher-imperial-college-london-swinop6x",
+   "url": "https://www.jobs.ac.uk/job/DTS217/marie-sk-odowska-curie-doctoral-network-researcher",
    "tags": [
     "MSCA",
     "power systems",
@@ -712,7 +956,37 @@
    ],
    "found": "2026-12-03T21:30:00Z",
    "status": "open",
-   "statusNote": "Open. Closes 3 Jan 2027; start Feb–Sep 2027 (jobs.ac.uk ref ENG04111 may be this post)."
+   "statusNote": "Open. jobs.ac.uk ad ENG04111 live; closes midnight 3 Jan 2027; start Apr–Sep 2027 (checked 2026-12-05)."
+  },
+  {
+   "id": "innio-jenbacher-vibration-development-intern-2027",
+   "title": "Internship – Vibration Development",
+   "org": "INNIO Jenbacher GmbH & Co OG",
+   "location": "Jenbach, Austria",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Analyse and optimise vibration behaviour of gas engines for power and heat generation.",
+   "requirements": "Engineering student (mechanical or related); English; vibration/testing interest.",
+   "paid": "Paid: at least €2,755.26 gross/month (×14, Austrian CBA)",
+   "duration": "6 months, extendable by 6 months",
+   "details": "Gas-engine power and CHP manufacturer; tasks include vibration reduction, reliability and durability work and component validation tests. A thesis can optionally be incorporated, but the role itself is a paid internship. Mechanical/reliability fit in energy equipment.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.innio.com",
+   "url": "https://careers.innio.com/en/jobs/internship-vibration-development-m-f-d-jenbach-6010203/",
+   "tags": [
+    "vibration",
+    "gas engines",
+    "reliability",
+    "Austria"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. INNIO careers page live with \"Apply now\" (checked 2026-12-05)."
   },
   {
    "id": "ipercept-pdm",
@@ -920,6 +1194,36 @@
    "statusNote": "Probably closed: sibling LCP programmes closed 16 Oct 2026."
   },
   {
+   "id": "liebherr-aerospace-pdm-data-analytics-intern-2027",
+   "title": "Internship: Data Analytics for Predictive Maintenance",
+   "org": "Liebherr-Aerospace Lindenberg GmbH",
+   "location": "Lindenberg im Allgäu, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Analyse aircraft sensor/removal data to find degradation patterns and design monitoring models.",
+   "requirements": "Enrolled student (data science, CS, mechanical/aerospace); MATLAB/Python; German and English.",
+   "paid": "not stated",
+   "duration": "not stated; start March 2027",
+   "details": "Time-series sensor data from airline fleets (e.g. A220, A350) for landing-gear and flight-control equipment: anomaly/degradation detection, alert logic and thresholds, validation against repair data. German-language posting; German and English required; enrolment certificate needed. Aerospace rather than energy, but a direct predictive-maintenance/condition-monitoring match.",
+   "deadline": "not stated",
+   "source": "Directory crawl → liebherr.com",
+   "url": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/85092-de-3364214",
+   "tags": [
+    "predictive maintenance",
+    "anomaly detection",
+    "time series",
+    "Germany"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Liebherr careers page live with \"Jetzt bewerben\"; start March 2027 (checked 2026-12-05)."
+  },
+  {
    "id": "manchester-phd-dt-energy",
    "title": "PhD Studentship: Data-Driven Digital Twins for Measured Energy Systems",
    "org": "University of Manchester",
@@ -947,6 +1251,37 @@
    "found": "2026-12-03T21:30:00Z",
    "status": "closed",
    "statusNote": "Closed: jobs.ac.uk says the job is no longer advertised (checked 2026-12-05)."
+  },
+  {
+   "id": "mdu-reactive-multiphase-cfd-ai-phd-2027",
+   "title": "PhD Student: Modelling of Reactive Multiphase Flows with AI Integration (PyroMet digital twin)",
+   "org": "Mälardalen University — Division of Engineering Sciences (Energy and Environmental Engineering)",
+   "location": "Västerås, Sweden",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "CFD-based digital twin of a slag-fuming furnace, with ML surrogates for fast simulation.",
+   "requirements": "Advanced degree in mechanical/energy/chemical engineering or physics; fluid mechanics coursework.",
+   "paid": "Funded (4-year doctoral employment)",
+   "duration": "4 years, start 1 Feb 2027",
+   "details": "PyroMet project with Boliden, Linde and Luleå University of Technology: physics-based models of high-temperature gas–slag flows and heat transfer plus ML for fast CFD surrogates. The ad is in Swedish; the working language of the research group is not stated. Strong fit: CFD + ML surrogate modelling + digital twin.",
+   "deadline": "2026-12-30",
+   "source": "Directory crawl → MDU (ReachMee)",
+   "url": "https://web103.reachmee.com/ext/I018/1151/main?site=6&validator=b794921ef43b510ae6e5f2dee2761c1b&lang=SE&rmpage=job&rmjob=4068",
+   "tags": [
+    "CFD",
+    "digital twin",
+    "surrogate models",
+    "Sweden"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. MDU posting live (ref 2026/2734); last application date 30 Dec 2026 (checked 2026-12-05)."
   },
   {
    "id": "ntnu-ai-battery-ships-ports-phd-2027",
@@ -1092,6 +1427,37 @@
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 11 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+  },
+  {
+   "id": "ntnu-hynoise-dns-combustion-noise-phd-2027",
+   "title": "MSCA PhD: Direct Numerical Simulations of Combustion Noise in Hydrogen Premixed Flames (HyNOISE)",
+   "org": "NTNU — Department of Energy and Process Engineering",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "DNS/LES of direct and indirect noise from hydrogen premixed flames within an MSCA network.",
+   "requirements": "MSc in mechanical/energy engineering or physics; fluid mechanics, combustion, CFD; MSCA mobility rule.",
+   "paid": "Funded (MSCA, NTNU PhD salary from NOK 580,000/yr)",
+   "duration": "3 years, start 2027",
+   "details": "Part of the HyNOISE MSCA Doctoral Network on noise from hydrogen flames; supervised by Profs. Andrea Gruber and James Dawson (Thermofluids group). MSCA mobility rule applies for Norway; English required. Companion to the HyNOISE turbulence–acoustics post already listed. Fits energy/combustion; numerical, not ML.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → jobbnorge.no",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/312619/phd-candidate-in-direct-numerical-simulations-of-combustion-noise-in-hydrogen-premixed-flames",
+   "tags": [
+    "MSCA",
+    "hydrogen",
+    "combustion",
+    "CFD",
+    "Norway"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Jobbnorge ad live; application deadline 31 Dec 2026 (checked 2026-12-05)."
   },
   {
    "id": "ntnu-hynoise-msca-hydrogen-flames-phd-2027",
@@ -1241,6 +1607,36 @@
    "statusNote": "Open. Posted 30 Nov 2026; apply via PEAK Wind's website by 15 Jan 2027; start Sep 2027 (checked 2026-12-05)."
   },
   {
+   "id": "qub-rolls-royce-geometry-ai-design-phd-2027",
+   "title": "Rolls-Royce Partnership PhD: Finding Patterns in Geometry to Speed Up Design and Simulation",
+   "org": "Queen's University Belfast — School of Mechanical and Aerospace Engineering",
+   "location": "Belfast, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Use AI and geometric pattern finding to speed up CAD/CAE design and simulation.",
+   "requirements": "Engineering degree; programming/scripting, CAD/CAE; residency criteria apply for funding.",
+   "paid": "Funded: fees + £21,805/yr stipend + £6,000/yr top-up",
+   "duration": "3 years, start 1 Oct 2027",
+   "details": "Industry-partnered PhD with Rolls-Royce (secondments possible), supervised by Prof. Trevor Robinson. Funding is open to home and international applicants subject to DfE residency criteria — check eligibility before applying. Fits mechanical design + ML (surrogate/accelerated simulation).",
+   "deadline": "2026-12-11",
+   "source": "Directory crawl → qub.ac.uk",
+   "url": "https://www.qub.ac.uk/courses/postgraduate-research/phd-opportunities/rollsroyce-partnership-phd-finding-patterns-in-geometry-to-speed-up-design-and-simulation.html",
+   "tags": [
+    "CAD/CAE",
+    "AI",
+    "Rolls-Royce",
+    "UK"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. QUB page lists application deadline 11 Dec 2026, start 1 Oct 2027 (checked 2026-12-05). Funding residency criteria apply."
+  },
+  {
    "id": "repsol-talent-energy-2027",
    "title": "Prácticas Talent Energy 2027 – Primer Semestre",
    "org": "Repsol",
@@ -1329,6 +1725,37 @@
    "statusNote": "Open. RWE page shows 'Apply now (2027)'; application window is December and may close early (checked 2026-12-05)."
   },
   {
+   "id": "sbp-sonne-solar-engineering-intern-2027",
+   "title": "Internship (6 months): Civil Engineering / Energy Technology / Renewable Energy",
+   "org": "sbp sonne gmbh (schlaich bergermann partner)",
+   "location": "Stuttgart, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support calculations, design and planning of solar energy systems in international projects.",
+   "requirements": "Studies in civil/energy/renewable engineering, ≥5 semesters; good German and English.",
+   "paid": "not stated",
+   "duration": "6 months",
+   "details": "Independent solar engineering firm known for concentrated solar power (heliostats, parabolic troughs) and PV structures. German and English required. Fits renewables and the CSP-tower modelling background.",
+   "deadline": "not stated",
+   "source": "Directory crawl → sbp.de",
+   "url": "https://www.sbp.de/joboffer/praktikum-6-monate-bauingenieurwesen-energietechnik-erneuerbare-energien-m-w-d/",
+   "tags": [
+    "solar",
+    "CSP",
+    "internship",
+    "Germany"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. sbp job offer page live (checked 2026-12-05); no closing date stated."
+  },
+  {
    "id": "scottishpower-eng-grad-2027",
    "title": "Engineering Graduate Programme 2027",
    "org": "ScottishPower (Iberdrola)",
@@ -1357,6 +1784,35 @@
    "found": "2026-12-03T21:00:00Z",
    "status": "open",
    "statusNote": "Open per earlier check; closes 3 Jan 2027. ScottishPower site blocked the automated re-check on 2026-12-05."
+  },
+  {
+   "id": "sefe-global-graduate-programme-2027",
+   "title": "Global Graduate Programme 2027",
+   "org": "SEFE Securing Energy for Europe",
+   "location": "London, United Kingdom / Kassel, Germany",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "24-month rotational graduate programme across trading, origination, sales, transport and storage.",
+   "requirements": "Recent graduate; online assessments and assessment centre (Feb–Mar 2027).",
+   "paid": "Paid (salary not stated)",
+   "duration": "24 months, start Sept 2027",
+   "details": "First cohort of SEFE global graduate programme; locations London, Manchester, Kassel and Singapore (only European sites in scope). Energy-commercial focus (gas/LNG, power, storage) rather than engineering R&D.",
+   "deadline": "2026-12-16",
+   "source": "Directory crawl → sefe.eu",
+   "url": "https://www.sefe.eu/en/career/graduate-programme/",
+   "tags": [
+    "graduate",
+    "energy trading",
+    "UK",
+    "Germany"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. SEFE page: applications open until 16 Dec 2026 (checked 2026-12-05)."
   },
   {
    "id": "siemens-dl-energy-systems",
@@ -1447,6 +1903,38 @@
    "statusNote": "Closed: Siemens posting returns 404 (removed) (checked 2026-12-05)."
   },
   {
+   "id": "siemens-sisw-trainfast-battery-phd-2027",
+   "title": "MSCA PhD: AI-driven Computational Models for Battery Degradation (TRAIN-FAST)",
+   "org": "Siemens Industry Software NV (TRAIN-FAST Doctoral Network)",
+   "location": "Leuven, Belgium",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Multi-physics battery degradation models with ML/model-order-reduction for a fast-charging digital twin.",
+   "requirements": "Two-year MSc (120 ECTS); multi-physics modelling; fluent English; no PhD; MSCA mobility.",
+   "paid": "Funded (MSCA: €4,010/month gross living allowance + €710 mobility allowance)",
+   "duration": "36 months, start June 2027",
+   "details": "Industrial MSCA doctorate employed by Siemens Industry Software in Leuven, with the PhD degree awarded by Politecnico di Torino. Work combines coupled electro-chemical, thermal and mechanical degradation models with ML-accelerated reduced-order models, active learning and Bayesian optimisation. Any nationality; MSCA mobility rule applies for Belgium. Strong fit: simulation + ML surrogate modelling and mechanical degradation (digital-twin topic).",
+   "deadline": "January 2027 (exact day not stated)",
+   "source": "Web search → Siemens careers site",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525391",
+   "tags": [
+    "MSCA",
+    "battery",
+    "digital twin",
+    "surrogate models",
+    "Belgium"
+   ],
+   "found": "2026-12-05T17:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on Siemens careers (posted 12 Oct 2026); recruitment Oct 2026–Feb 2027, application due by January 2027 (checked 2026-12-05)."
+  },
+  {
    "id": "sintef-msca-hthp-control",
    "title": "PhD Candidate (MSCA): Optimal High-Temperature Heat Pump Control",
    "org": "SINTEF Energy (HeatMinds doctoral network)",
@@ -1475,6 +1963,35 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "closed",
    "statusNote": "Closed: deadline was 22 Nov 2026 (checked 2026-12-04)."
+  },
+  {
+   "id": "tampere-composites-multiscale-phd-2027",
+   "title": "Doctoral Researcher: Multiscale Testing and Simulation of Fibre-Reinforced Composites",
+   "org": "Tampere University — Plastics and Elastomer Technology",
+   "location": "Tampere, Finland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Link microscale interface tests and multiscale FE simulation to predict full-scale composite properties.",
+   "requirements": "MSc in materials/mechanical engineering with composites studies; mechanics of materials; FEA.",
+   "paid": "Funded (approx. €3,000/month starting salary)",
+   "duration": "Until 31 Dec 2030, start early 2027",
+   "details": "Research Council of Finland project SCALES; English-language application; short research visits abroad possible. Fits the mechanical/simulation side of the profile (FEA, experiment–simulation validation); composites coursework is listed as required, so check eligibility.",
+   "deadline": "2026-12-21",
+   "source": "Directory crawl → tuni.rekrytointi.com",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3241",
+   "tags": [
+    "composites",
+    "FEA",
+    "multiscale",
+    "Finland"
+   ],
+   "found": "2026-12-05T17:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Tampere recruitment page live; closing date 21 Dec 2026, 23:59 EET (checked 2026-12-05)."
   },
   {
    "id": "train-fast-msca-dortmund",
