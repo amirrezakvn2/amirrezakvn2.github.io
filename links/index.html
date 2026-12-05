@@ -46,18 +46,13 @@
       .panel:hover .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
       .panel:hover .chev { transform: translateX(8px); }
     }
-    /* Touch screens: no hover, so animate on tap and keep the photos gently alive. */
+    /* Touch screens: the first tap "pops" a tile exactly like a mouse hover; tapping it again opens it. */
     @media (hover: none) {
-      .panel .bg { animation: drift 18s ease-in-out infinite alternate; }
-      .panel:nth-child(2) .bg { animation-delay: -6s; }
-      .panel:nth-child(3) .bg { animation-delay: -12s; }
-      .panel.pressed .bg { filter: grayscale(0) brightness(.85); }
-      .panel.pressed .chev { transform: translateX(8px); }
-      .panel.pressed .text { transform: translateY(-4px); }
-      .panel .text { transition: transform .35s cubic-bezier(.2,.7,.2,1); }
-      .panel .bg { transition: filter .35s; }
+      .panels.has-active .panel { flex-grow: .8; }
+      .panels .panel.active { flex-grow: 1.6; }
+      .panel.active .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
+      .panel.active .chev { transform: translateX(8px); }
     }
-    @keyframes drift { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.12) translate(-1.5%, -1.5%); } }
     .panel:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
 
     .name { position: fixed; top: 0; left: 0; right: 0; z-index: 5; padding: 20px clamp(22px, 3.4vw, 48px); font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; mix-blend-mode: difference; }
@@ -121,15 +116,19 @@
         </div>
       </a>`).join("");
 
-    if (matchMedia("(hover: none)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (matchMedia("(hover: none)").matches) {
       wrap.addEventListener("click", (e) => {
         const a = e.target.closest(".panel");
-        if (!a || e.metaKey || e.ctrlKey) return;
+        if (!a || a.classList.contains("active")) return;
         e.preventDefault();
-        a.classList.add("pressed");
-        setTimeout(() => { location.href = a.href; }, 320);
+        wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active"));
+        a.classList.add("active");
+        wrap.classList.add("has-active");
       });
-      addEventListener("pageshow", () => document.querySelectorAll(".panel.pressed").forEach((p) => p.classList.remove("pressed")));
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".panel")) { wrap.classList.remove("has-active"); wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active")); }
+      });
+      addEventListener("pageshow", () => { wrap.classList.remove("has-active"); wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active")); });
     }
   </script>
 </body>
