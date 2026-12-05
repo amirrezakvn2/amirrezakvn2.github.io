@@ -46,13 +46,11 @@
       .panel:hover .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
       .panel:hover .chev { transform: translateX(8px); }
     }
-    /* Touch screens: the first tap "pops" a tile exactly like a mouse hover; tapping it again opens it. */
-    @media (hover: none) {
-      .panels.has-active .panel { flex-grow: .8; }
-      .panels .panel.active { flex-grow: 1.6; }
-      .panel.active .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
-      .panel.active .chev { transform: translateX(8px); }
-    }
+    /* "Popped" tile: set by a mouse hovering over it (on any device, Android included) or by a first tap on a touch screen. */
+    .panels.has-active .panel { flex-grow: .8; }
+    .panels .panel.active { flex-grow: 1.6; }
+    .panel.active .bg { transform: scale(1.0); filter: grayscale(0) brightness(.78); }
+    .panel.active .chev { transform: translateX(8px); }
     .panel:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
 
     .name { position: fixed; top: 0; left: 0; right: 0; z-index: 5; padding: 20px clamp(22px, 3.4vw, 48px); font-family: "Inter Tight", "Inter", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; mix-blend-mode: difference; }
@@ -116,20 +114,23 @@
         </div>
       </a>`).join("");
 
-    if (matchMedia("(hover: none)").matches) {
-      wrap.addEventListener("click", (e) => {
-        const a = e.target.closest(".panel");
-        if (!a || a.classList.contains("active")) return;
-        e.preventDefault();
-        wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active"));
-        a.classList.add("active");
-        wrap.classList.add("has-active");
-      });
-      document.addEventListener("click", (e) => {
-        if (!e.target.closest(".panel")) { wrap.classList.remove("has-active"); wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active")); }
-      });
-      addEventListener("pageshow", () => { wrap.classList.remove("has-active"); wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active")); });
-    }
+    const clear = () => { wrap.classList.remove("has-active"); wrap.querySelectorAll(".panel.active").forEach((p) => p.classList.remove("active")); };
+    const pop = (a) => { wrap.querySelectorAll(".panel.active").forEach((p) => p !== a && p.classList.remove("active")); a.classList.add("active"); wrap.classList.add("has-active"); };
+    let lastPointer = "mouse";
+    wrap.querySelectorAll(".panel").forEach((a) => {
+      // A mouse (or pen) pops the tile just by hovering, on any device.
+      a.addEventListener("pointerenter", (e) => { if (e.pointerType !== "touch") pop(a); });
+      a.addEventListener("pointerleave", (e) => { if (e.pointerType !== "touch") clear(); });
+    });
+    wrap.addEventListener("pointerdown", (e) => { lastPointer = e.pointerType || "mouse"; });
+    wrap.addEventListener("click", (e) => {
+      const a = e.target.closest(".panel");
+      if (!a) return;
+      // Touch: first tap pops, second tap opens. Mouse: a click opens straight away.
+      if (lastPointer === "touch" && !a.classList.contains("active")) { e.preventDefault(); pop(a); }
+    });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".panel")) clear(); });
+    addEventListener("pageshow", clear);
   </script>
 </body>
 </html>
