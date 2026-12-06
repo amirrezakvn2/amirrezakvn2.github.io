@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:34:09+00:00",
+ "updated": "2026-12-06T00:50:57+00:00",
  "jobs": [
   {
    "id": "aalto-floating-wind-dt-piml-phd-2027",
@@ -176,6 +176,34 @@
    "found": "2026-12-03T21:30:00Z",
    "status": "open",
    "statusNote": "Open. Network deadline 31 Mar 2027, but individual projects close earlier (Aalto project: 15 Dec 2026). Contact aegis@compute.dtu.dk."
+  },
+  {
+   "id": "avio-structural-optimization-intern-2027",
+   "title": "Structural Analysis & Optimization Engineer – Intern",
+   "org": "Avio",
+   "location": "Colleferro, Italy",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Automate CAD–FEM–optimisation loop for composite cryogenic propellant tanks",
+   "requirements": "MSc aerospace/mechanical student eligible for curricular internship; FEM and meshing; composites basics",
+   "paid": "EUR 1,000/month",
+   "duration": "not stated",
+   "details": "Curricular internship in Avio's engineering directorate building an automated process linking parametric CAD, FEM simulations and optimisation algorithms to minimise the mass of CFRP cryogenic tanks. Ad written in Italian; HyperMesh/Marc a plus. Fits FEM and automation skills, though the application is space launchers rather than energy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → zinrec.intervieweb.it/avio",
+   "url": "https://zinrec.intervieweb.it/avio/jobs/structural-analysis-optimization-engineer-intern-159796/en/",
+   "tags": [
+    "FEM",
+    "structural optimisation",
+    "composites"
+   ],
+   "found": "2026-12-06T01:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Avio recruiting page live with application form (checked 2026-12-06)."
   },
   {
    "id": "basf-pdm-2027",
@@ -989,6 +1017,35 @@
    "statusNote": "Open. INNIO careers page live with \"Apply now\" (checked 2026-12-05)."
   },
   {
+   "id": "innio-static-fea-simulation-intern-2027",
+   "title": "Intern – Static FEA Simulation (Engine Development)",
+   "org": "INNIO (Jenbacher / Waukesha)",
+   "location": "Warsaw, Poland",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Finite-element fatigue modelling (TMF, LCF, HCF) of gas-engine components, validated with test data",
+   "requirements": "BSc/MSc mechanical engineering (ongoing ok); simulation interest; Python and data visualisation; English",
+   "paid": "not stated",
+   "duration": "2-year fixed-term contract (pipeline programme)",
+   "details": "Joins INNIO's global mechanical simulation team on FE method development for core components of Jenbacher and Waukesha industrial gas engines, including valvetrain and torsional-vibration analysis, and verifies models against test data. English-language role in the Pipeline Programs track. Fits Abaqus/XFEM fatigue and crack-growth experience.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.jobvite.com/innio",
+   "url": "https://jobs.jobvite.com/innio/job/o2pGAfwr",
+   "tags": [
+    "FEA",
+    "fatigue",
+    "gas engines"
+   ],
+   "found": "2026-12-06T01:00:00Z",
+   "status": "open",
+   "statusNote": "Open. INNIO Jobvite posting live with Apply button (checked 2026-12-06)."
+  },
+  {
    "id": "ipercept-pdm",
    "title": "Predictive Maintenance Internship",
    "org": "IPercept",
@@ -1075,6 +1132,35 @@
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 15 Jan 2027 (licentiate, not a full PhD) (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "kth-multiscale-complex-fluids-sciml-phd-2027",
+   "title": "Doctoral Student in Multiscale Modelling of Complex Fluids",
+   "org": "KTH Royal Institute of Technology — Dept. of Engineering Mechanics (FLOW)",
+   "location": "Stockholm, Sweden",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Particle-resolved suspension simulations, coarse-graining and scientific-ML reduced models",
+   "requirements": "Master's in engineering mechanics/physics-related field; numerical modelling a merit",
+   "paid": "Monthly salary per KTH doctoral salary agreement",
+   "duration": "Up to 4 years full-time doctoral education",
+   "details": "Develops numerical methods for suspensions of complex-shaped particles and uses coarse-graining plus data-driven methods to build reduced constitutive models for larger-scale flow simulations. Proposed supervisor Marco Laudato (co-contact Outi Tammisola); English application, published 3 Dec 2026. Fits the physics-informed / surrogate-modelling priority and FEM-to-ML thesis work; not an MSCA post.",
+   "deadline": "2027-01-27",
+   "source": "Directory crawl → kth.se",
+   "url": "https://www.kth.se/lediga-jobb/992388?l=en",
+   "tags": [
+    "scientific machine learning",
+    "CFD",
+    "reduced-order models"
+   ],
+   "found": "2026-12-06T01:00:00Z",
+   "status": "open",
+   "statusNote": "Open. KTH ad PA-2026-3981 live; last application date 27 Jan 2027 (checked 2026-12-06)."
   },
   {
    "id": "kth-probabilistic-ml-fluids-phd",
@@ -1312,6 +1398,35 @@
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 15 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+  },
+  {
+   "id": "ntnu-balancing-market-design-phd-2027",
+   "title": "PhD Candidate in Impacts of Balancing Market Design on Operational Costs and Market Prices",
+   "org": "NTNU — Department of Electric Energy",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Optimisation models for reserve procurement and balancing energy in hydro-dominated power markets",
+   "requirements": "MSc power/control engineering, quantitative economics or OR; grade B or better",
+   "paid": "NOK 580,000/year gross",
+   "duration": "3 years (+3–12 months possible)",
+   "details": "Develops stochastic, mathematical-programming models (including hydropower system modelling) to study how balancing-market design affects reserve costs and prices; supervised by Prof. Arild Helseth with SINTEF Energy, Statnett as discussion partner. Master's must be completed by August 2027. Listed degree fields are electrical power, control, quantitative economics or OR, so an energy-engineering profile should argue relevance. Fits optimisation modelling in GAMS/Python; not an MSCA post.",
+   "deadline": "2027-01-06",
+   "source": "Jobbnorge public listing → NTNU",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311379/phd-candidate-in-impacts-of-balancing-market-design-on-operational-costs-and-market-prices",
+   "tags": [
+    "electricity markets",
+    "hydropower",
+    "stochastic optimisation"
+   ],
+   "found": "2026-12-06T00:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Jobbnorge ad live; deadline 6 Jan 2027 (checked 2026-12-06)."
   },
   {
    "id": "ntnu-compact-steam-cycles-phd",
@@ -1994,6 +2109,36 @@
    "statusNote": "Open. Tampere recruitment page live; closing date 21 Dec 2026, 23:59 EET (checked 2026-12-05)."
   },
   {
+   "id": "totalenergies-climate-data-wind-intern-2027",
+   "title": "Internship: Climate Data Analyst for Wind Energy Applications",
+   "org": "TotalEnergies OneTech (R&D)",
+   "location": "Palaiseau, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "renew",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Compare CMIP6 vs CMIP7 climate models for wind-resource and climate-risk studies",
+   "requirements": "Final-year engineering/M2 in climate, energy, ML or applied maths; climate-data or data-science experience",
+   "paid": "not stated",
+   "duration": "6 months from January 2027",
+   "details": "R&D internship evaluating how the new CMIP7 climate-model generation represents historical wind conditions, extremes and climate-change signals relevant to wind-farm resource and risk assessment. French-language ad; English required for reports. It is a full-time end-of-studies internship needing an internship agreement (convention de stage). Strong fit for energy-forecasting and climate-energy modelling interests.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.totalenergies.com",
+   "url": "https://jobs.totalenergies.com/en_US/careers/JobDetail/STAGE-Climate-data-analyst-for-wind-energy-application-H-F/86583",
+   "tags": [
+    "wind resource",
+    "climate data",
+    "data science"
+   ],
+   "found": "2026-12-06T01:00:00Z",
+   "status": "open",
+   "statusNote": "Open. TotalEnergies job page live; start January 2027, no closing date stated (checked 2026-12-06)."
+  },
+  {
    "id": "train-fast-msca-dortmund",
    "title": "MSCA TRAIN-FAST: 3 PhD Positions in Ultra-Fast EV Charging Systems",
    "org": "TU Dortmund (TRAIN-FAST Doctoral Network)",
@@ -2143,6 +2288,37 @@
    "found": "2026-12-05T14:20:00Z",
    "status": "open",
    "statusNote": "Open. Last application date 11 Dec 2026 on TU/e's own Varbi page (checked 5 Dec 2026)."
+  },
+  {
+   "id": "uio-climate-risk-energy-systems-phd-2027",
+   "title": "PhD Research Fellow in Climate Risk and Energy Systems (two positions)",
+   "org": "University of Oslo — Department of Technology Systems",
+   "location": "Kjeller / Oslo, Norway",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "ml",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Climate-resilient energy system planning: pathway optimisation and stress events under climate change",
+   "requirements": "MSc engineering/physics/maths; Python or R; climate or energy-system data experience",
+   "paid": "NOK 550,800–595,000/year gross",
+   "duration": "3 years (4th year possible with 25% duties)",
+   "details": "Two PhDs in an SNSF/Research Council of Norway project with ETH Zurich: (1) iterative energy-system decarbonisation under evolving climate, (2) climate-change impacts on stressful European power-system events, using UiO tools Climate2Energy and highRES. Funded research visit to ETH Zurich possible; interviews January–February 2027, start about 1 April 2027. English required; master's must be completed by 1 July 2027. Fits energy-system modelling and Python automation; not an MSCA post.",
+   "deadline": "2026-12-15",
+   "source": "Jobbnorge public listing → UiO",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/311337/phd-research-fellow-position-in-climate-risk-and-energy-systems-two-positions",
+   "tags": [
+    "energy system modelling",
+    "climate risk",
+    "wind & solar",
+    "optimisation"
+   ],
+   "found": "2026-12-06T00:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Jobbnorge ad live; deadline 15 Dec 2026; contact Assoc. Prof. Jan Wohland (checked 2026-12-06)."
   },
   {
    "id": "vanderlande-pdm",
