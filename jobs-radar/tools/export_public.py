@@ -1,6 +1,7 @@
 """Build the public jobs.json for the GitHub Pages copy of jobs radar.
 
-Usage: python3 -I export_public.py <dump_dir>/jobs <output jobs.json>
+Usage: python3 -I export_public.py <dump_dir>/<collection> <output .json>
+(jobs -> jobs.json for the energy tab, proc -> jobs-proc.json for the process & HSE tab)
 
 <dump_dir>/jobs holds one JSON file per listing, as written by ArtifactData
 "list" with out_dir. Only public listing fields are kept: cover letters and
@@ -11,7 +12,7 @@ from datetime import datetime, timezone
 
 KEEP = ["title", "org", "location", "type", "cats", "mlFit", "role", "requirements",
         "paid", "duration", "details", "deadline", "source", "url", "tags", "found",
-        "status", "statusNote"]
+        "status", "statusNote", "seniority", "topFit", "language", "contract"]
 PERSONAL = re.compile(r"[^.]*\b(Italian hosts?|Italy since|lived in Italy|the user|my CV|your CV)\b[^.]*\.?\s*", re.I)
 
 def clean(v):

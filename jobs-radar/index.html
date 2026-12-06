@@ -176,6 +176,10 @@ html,.casc{overflow-x:clip}
 .ddl dt{color:var(--sub)}.ddl dd{margin:0;overflow-wrap:anywhere}
 @media(max-width:640px){.facts{grid-template-columns:1fr}.facts>div{min-height:0}.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.jtile{min-height:150px;padding:10px}.jt-title{font-size:15.5px}.dpanel{border-left-width:5px}}
 @media(prefers-reduced-motion:reduce){.jface{transition:none}.detail{animation:none}.knob{transition:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+.tabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:-16px 0 20px;white-space:nowrap}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;background:none;border:0;padding:0 0 2px;color:var(--sub);font-family:inherit;font-size:clamp(22px,4vw,30px);font-weight:300;letter-spacing:-.01em;text-transform:lowercase;cursor:pointer;opacity:.55;min-height:44px}
+.tabs button[aria-selected=true]{color:var(--ink);opacity:1}
 .empty{padding:40px 0;color:var(--sub);font-size:18px;font-weight:300}
 .note{color:var(--sub);font-size:13px;margin-top:28px;max-width:70ch}
 @media(max-width:640px){.three{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:calc((100vw - 2*max(5vw,16px) - 8px)/2)}.count{font-size:44px}.tile.wide .count{font-size:52px}}
@@ -189,6 +193,7 @@ html,.casc{overflow-x:clip}
     <nav class="apps" aria-label="switch page"><a aria-current="page">jobs radar</a><a href="directory/">directory</a></nav>
     <button class="theme" id="theme" aria-pressed="false" aria-label="Night mode"><span class="sw"><span class="knob"></span></span><span class="tl">light</span></button></div>
   <h1>jobs radar</h1>
+  <div class="tabs" role="tablist" id="tabs" aria-label="job areas"><button role="tab" data-tab="energy" aria-selected="true">energy &amp; ML</button><button role="tab" data-tab="proc" aria-selected="false">process &amp; HSE</button></div>
   <div class="tiles" id="tiles"></div>
   <h2 class="glbl" id="ctylbl">country</h2>
   <div class="picker" id="picker">
@@ -213,7 +218,7 @@ html,.casc{overflow-x:clip}
 
 <script>
 {
-const TYPES=[
+const TYPES_E=[
  {id:"all",name:"all",c:"var(--cobalt)",wide:true,ico:"radar"},
  {id:"intern",name:"internships",c:"var(--cyan)",ico:"case",types:["Internship","Working student"]},
  {id:"grad",name:"grad programmes",c:"var(--emerald)",ico:"case",types:["Graduate programme"]},
@@ -221,6 +226,18 @@ const TYPES=[
  {id:"new",name:"new today",c:"var(--green)",ico:"star"},
  {id:"saved",name:"saved",c:"#1e7145",wide:true,ico:"pin"}
 ];
+const TYPES_P=[
+ {id:"all",name:"all",c:"#d24726",wide:true,ico:"radar"},
+ {id:"process",name:"process engineering",c:"var(--teal)",ico:"flask",types:["Process engineering"]},
+ {id:"hse",name:"HSE & safety",c:"#b91d47",ico:"shield",types:["HSE / safety"]},
+ {id:"psafe",name:"process safety",c:"#2b5797",ico:"flame",types:["Process safety"]},
+ {id:"new",name:"new today",c:"var(--green)",ico:"star"},
+ {id:"saved",name:"saved",c:"#1e7145",wide:true,ico:"pin"}
+];
+let tab="energy";try{if(localStorage.getItem("jr-tab")==="proc")tab="proc"}catch(e){}
+let TYPES=tab==="proc"?TYPES_P:TYPES_E;
+const sk=k=>tab==="proc"?k+"-proc":k;
+const DATA={energy:[],proc:[]},LOADED={energy:false,proc:false};
 const COUNTRIES=[["UK",/\b(UK|United Kingdom|England|Scotland|Wales|London|Manchester|Aberdeen|Cranfield|Norwich)\b/i],["Germany",/German|Deutschland/i],["France",/France/i],["Netherlands",/Netherlands|Holland/i],["Belgium",/Belgi/i],["Switzerland",/Switzerland|Schweiz|Zurich/i],["Denmark",/Denmark/i],["Sweden",/Sweden/i],["Norway",/Norway/i],["Finland",/Finland/i],["Spain",/Spain|Madrid/i],["Portugal",/Portugal/i],["Italy",/Ital/i],["Ireland",/Ireland/i],["Austria",/Austria/i],["Poland",/Poland/i],["Czechia",/Czech/i],["Greece",/Greece/i],["Turkey",/Turk/i],["Estonia",/Estonia/i],["Iceland",/Iceland/i],["Luxembourg",/Luxembourg/i],["Hungary",/Hungary/i],["Slovenia",/Slovenia/i],["Croatia",/Croatia/i],["Romania",/Romania/i],["Lithuania",/Lithuania/i],["Latvia",/Latvia/i],["Slovakia",/Slovakia/i],["Cyprus",/Cyprus/i],["Malta",/Malta/i],["Israel",/Israel/i],["UAE",/UAE|Emirates|Dubai|Abu Dhabi/i],["Saudi Arabia",/Saudi/i],["Qatar",/Qatar/i]];
 const CPAL=["var(--teal)","var(--steel)","var(--navy)","var(--cyan)","var(--cobalt)","var(--green)","#2d4f9e","var(--emerald)"];
 const countriesOf=j=>{if(!j._cty){const L=String(j.location||"")+" "+String(j.country||"");j._cty=COUNTRIES.filter(([,r])=>r.test(L)).map(([n])=>n)}return j._cty};
@@ -235,12 +252,15 @@ const ICONS={
  cap:'<path d="M2 15 L20 7 L38 15 L20 23 Z" fill="#fff"/><path d="M10 19v8c0 3 20 3 20 0v-8M34 16v12" stroke="#fff" stroke-width="2.5" fill="none"/>',
  star:'<path d="M20 4 L24.5 15 L36 15.5 L27 23 L30 34.5 L20 28 L10 34.5 L13 23 L4 15.5 L15.5 15 Z" fill="#fff"/>',
  pinmap:'<path d="M20 37 C20 37 8 24 8 15 a12 12 0 0 1 24 0 C32 24 20 37 20 37Z" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="15" r="4.5" fill="#fff"/>',
+ flask:'<path d="M15 4h10M17 4v11L7 33a2 2 0 0 0 2 3h22a2 2 0 0 0 2-3L23 15V4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M11 27h18" stroke="#fff" stroke-width="2.5"/>',
+ shield:'<path d="M20 3 L34 8 V19 C34 28 27 34 20 37 C13 34 6 28 6 19 V8 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 20 L18.5 24.5 L27 15" fill="none" stroke="#fff" stroke-width="2.8"/>',
+ flame:'<path d="M20 37c-7 0-11-5-11-11 0-7 6-10 6-18 4 3 7 7 7 12 2-1 3-3 3-6 4 3 6 8 6 12 0 6-4 11-11 11z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>',
  pin:'<path d="M14 4h12l-2 12 6 6H10l6-6Z M20 22v14" fill="#fff" stroke="#fff" stroke-width="2"/>'
 };
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 let jobs=[],meta=null,cat="all",saved=new Set(),marksRef=null,marksVer=null,loaded=false;
-try{cat=localStorage.getItem("jr-cat")||"all"}catch(e){}
+try{cat=localStorage.getItem(sk("jr-cat"))||"all"}catch(e){}
 const today=new Date().toISOString().slice(0,10);
 const catColor=id=>(CATS.find(c=>c.id===id)||TYPES[0]).c;
 const typeColor=j=>(TYPES.find(t=>t.types&&t.types.includes(j.type))||TYPES[0]).c;
@@ -252,7 +272,7 @@ const closed=j=>j.status==="closed"||(j.deadline&&/^\d{4}-\d\d-\d\d$/.test(j.dea
 
 let sortBy="best";try{if(localStorage.getItem("jr-sort")==="new")sortBy="new"}catch(e){}
 let animNext=true,swipeDir=0,cty="",ctyList=[];
-try{cty=localStorage.getItem("jr-cty")||""}catch(e){}
+try{cty=localStorage.getItem(sk("jr-cty"))||""}catch(e){}
 const shown=j=>!$("hideold").checked||!closed(j);
 const inCty=j=>!cty||countriesOf(j).includes(cty);
 function buildCats(){
@@ -301,7 +321,7 @@ function openPicker(o){const P=$("picker"),W=P.querySelector(".pk-wrap"),cur=$("
     const h0=W.offsetHeight;
     W._a=W.animate([{height:h0+"px"},{height:"44px"}],{duration:130,easing:"cubic-bezier(.4,0,.9,.6)"});
     W._a.onfinish=()=>{W._a=null;P.classList.remove("open")}}}
-function setCty(v){if(v!==cty)animNext=true;cty=v;try{localStorage.setItem("jr-cty",v)}catch(e){}openPicker(false);render();$("pkcur").focus({preventScroll:true})}
+function setCty(v){if(v!==cty)animNext=true;cty=v;try{localStorage.setItem(sk("jr-cty"),v)}catch(e){}openPicker(false);render();$("pkcur").focus({preventScroll:true})}
 var painted=false;requestAnimationFrame(()=>requestAnimationFrame(()=>{painted=true;document.querySelectorAll(".hold").forEach(e=>{e.classList.remove("hold");clearTimeout(e._ct);e._ct=setTimeout(()=>e.classList.remove("casc"),1100)})}));
 function cascade(el){el.classList.add("casc");clearTimeout(el._ct);if(!painted){el.classList.add("hold");return}el._ct=setTimeout(()=>el.classList.remove("casc"),1100)}
 function drawList(){
@@ -309,7 +329,7 @@ function drawList(){
   let L=jobs.filter(j=>inCat(j,cat)&&inCty(j)&&(!ho||!closed(j)));
   const ct=TYPES.find(c=>c.id===cat);$("listlbl").textContent=(ct?ct.name:"all")+(cty?" · "+cty:"")+(loaded?" · "+L.length:"");
   if(q)L=L.filter(j=>[j.title,j.org,j.location,j.role,j.requirements,j.details,(j.tags||[]).join(" ")].join(" ").toLowerCase().includes(q));
-  L.sort(sortBy==="new"?(a,b)=>(closed(a)-closed(b))||String(b.found||"").localeCompare(String(a.found||"")):(a,b)=>(closed(a)-closed(b))||((b.mlFit?1:0)-(a.mlFit?1:0))||String(b.found||"").localeCompare(String(a.found||"")));
+  L.sort(sortBy==="new"?(a,b)=>(closed(a)-closed(b))||String(b.found||"").localeCompare(String(a.found||"")):(a,b)=>(closed(a)-closed(b))||((b.mlFit||b.topFit?1:0)-(a.mlFit||a.topFit?1:0))||String(b.found||"").localeCompare(String(a.found||"")));
   const LI=$("list");
   if(!loaded){LI._h=undefined;LI.innerHTML='<div class="empty">loading…</div>';return}
   if(!L.length){LI._h=undefined;LI.innerHTML=`<div class="empty">${jobs.length?"nothing here yet. the next sweep may add some.":"no listings yet. the first sweep fills this board."}</div>`;return}
@@ -322,7 +342,7 @@ function drawList(){
     const flags=[saved.has(j.id)?"saved":"",isNew(j)?"new":"",cl?"closed":ck?"verify":"",""].filter(Boolean);
     return `<button class="jtile${cl?" off":""}" data-j="${esc(j.id)}" style="--c:${typeColor(j)};--i:${Math.min(i,14)}" aria-label="${esc(j.title)}, ${esc(j.org)}">
       <span class="jface jf"><span class="jt-title">${esc(j.title)}</span></span>
-      <span class="jface jb"><span class="jt-type">${esc(j.type||"")}</span>
+      <span class="jface jb"><span class="jt-type">${esc(j.type||"")}${j.seniority?" · "+esc(j.seniority):""}</span>
         <span class="jt-bot"><span class="jt-org">${esc(j.org)}</span><span class="jt-meta">${esc(cty)}</span>${dl?`<span class="jt-meta">${esc(dl)}</span>`:""}${added(j)?`<span class="jt-meta">added ${esc(added(j))}</span>`:""}
         ${flags.length?`<span class="jt-flags">${flags.map(f=>`<span class="jt-pin">${esc(f)}</span>`).join("")}</span>`:""}</span></span>
     </button>`}).join(""),an);
@@ -333,13 +353,13 @@ function openJob(id){
   if(!wasOpen&&!detailPushed){try{history.pushState({jrDetail:1},"");detailPushed=true}catch(e){}}
   const cl=closed(j),ck=j.status==="check",url=/^https:\/\//.test(j.url||"")?j.url:"";
   const d=$("detail");d.style.setProperty("--c",typeColor(j));
-  $("dbody").innerHTML=`<p class="app">${esc(j.type||"")} · ${esc(j.org)}</p>
+  $("dbody").innerHTML=`<p class="app">${esc(j.type||"")}${j.seniority?" · "+esc(j.seniority):""} · ${esc(j.org)}</p>
     <h2 class="dt">${esc(j.title)}</h2>
     <p class="dloc">${esc(j.location)}${cl?" · <b>closed</b>":ck?" · <span class='flag'>verify: may be closed</span>":""}</p>
     ${j.statusNote?`<div class="snote ${cl?"closed":ck?"check":""}">${esc(j.statusNote)}</div>`:""}
     <div class="facts"><div style="--c:var(--cobalt)"><div class="k">the job</div><div class="v">${esc(j.role)}</div></div>
     <div style="--c:var(--teal)"><div class="k">requirements</div><div class="v">${esc(j.requirements)}</div></div>
-    <div style="--c:var(--emerald)"><div class="k">pay · length</div><div class="v">${esc(j.paid)} · ${esc(j.duration)}</div></div></div>
+    <div style="--c:var(--emerald)"><div class="k">pay · ${tab==="proc"?"contract":"length"}</div><div class="v">${esc(j.paid)} · ${esc(j.duration)}</div></div></div>
     <div class="dact">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">open posting →</a>`:""}<button class="btn ghost" data-s="${esc(j.id)}" aria-pressed="${saved.has(j.id)}">${saved.has(j.id)?"saved":"save"}</button></div>
     <h3 class="dh">more info</h3><p class="dp">${esc(j.details)}</p>
     <dl class="ddl"><dt>deadline</dt><dd>${esc(j.deadline||"not stated")}</dd><dt>source</dt><dd>${esc(j.source||"")}</dd><dt>tags</dt><dd>${esc((j.tags||[]).join(", "))}</dd><dt>found</dt><dd>${esc(j.found||"")}</dd></dl>
@@ -379,7 +399,12 @@ function goToList(){const el=$("listlbl");clearTimeout(goT);
       if(maxY()>2&&scrollY<maxY()-2)window.scrollTo({top:Math.min(maxY(),scrollY+off()),behavior:"auto"});
       if(Math.abs(off())>=30)el.scrollIntoView({block:"start"})},750)});
 }
-function setCat(c){if(c!==cat)animNext=true;cat=c;try{localStorage.setItem("jr-cat",c)}catch(e){}render()}
+function setTab(t,swipe){if(t===tab||!DATA[t])return;const dir=t==="proc"?1:-1;tab=t;try{localStorage.setItem("jr-tab",t)}catch(e){}
+  TYPES=t==="proc"?TYPES_P:TYPES_E;CATS=TYPES.slice();jobs=DATA[t];loaded=LOADED[t];
+  try{cat=localStorage.getItem(sk("jr-cat"))||"all"}catch(e){cat="all"}try{cty=localStorage.getItem(sk("jr-cty"))||""}catch(e){cty=""}
+  unflipAll();openPicker(false);$("tiles")._h=undefined;$("list")._h=undefined;animNext=true;swipeDir=dir;drawTabs();render()}
+function drawTabs(){document.querySelectorAll("#tabs [data-tab]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)))}
+function setCat(c){if(c!==cat)animNext=true;cat=c;try{localStorage.setItem(sk("jr-cat"),c)}catch(e){}render()}
 const FLIP=".tile,.jtile";
 let lastPT="mouse";
 document.addEventListener("pointerdown",e=>{lastPT=e.pointerType||"mouse"},true);
@@ -404,6 +429,11 @@ document.addEventListener("pointerdown",e=>{const t=e.target.closest(".tile,.jti
 const untilt=()=>{if(tilted){tilted.style.transform="";tilted=null}};
 ["pointerup","pointercancel","dragstart"].forEach(ev=>document.addEventListener(ev,untilt));
 document.addEventListener("pointerout",e=>{if(tilted&&e.target.closest(".tile,.jtile")===tilted&&!tilted.contains(e.relatedTarget))untilt()});
+/* swipe on the tiles switches between the two job areas */
+{let tx=0,ty=0,tt=0;const z=$("tiles");
+  z.addEventListener("touchstart",e=>{const p=e.touches[0];tx=p.clientX;ty=p.clientY;tt=Date.now()},{passive:true});
+  z.addEventListener("touchend",e=>{const p=e.changedTouches[0],dx=p.clientX-tx,dy=p.clientY-ty;
+    if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.8&&Date.now()-tt<800){untilt();setTab(dx<0?"proc":"energy")}},{passive:true})}
 /* swipe between type categories */
 let sx=0,sy=0,st=0;
 [$("list")].forEach(z=>{
@@ -412,6 +442,7 @@ let sx=0,sy=0,st=0;
     if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6&&Date.now()-st<800){untilt();unflipAll();
       const i=TYPES.findIndex(c=>c.id===cat),n=(i+(dx<0?1:-1)+TYPES.length)%TYPES.length;swipeDir=dx<0?1:-1;setCat(TYPES[n].id)}},{passive:true})});
 document.addEventListener("click",e=>{
+  const tb=e.target.closest("[data-tab]");if(tb){setTab(tb.dataset.tab);return}
   const so=e.target.closest("[data-sort]");if(so){sortBy=so.dataset.sort;try{localStorage.setItem("jr-sort",sortBy)}catch(err){}
     document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.sort===sortBy)));animNext=true;drawList();return}
   const ft=e.target.closest(FLIP);
@@ -439,12 +470,13 @@ async function toggleSave(id){
 try{JSON.parse(localStorage.getItem("jr-saved")||"[]").forEach(x=>saved.add(x))}catch(e){}
 
 document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.sort===sortBy)));
+drawTabs();
 render();
 (async()=>{
-  try{const r=await fetch("jobs.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();
-    jobs=(d.jobs||[]).filter(j=>j.type!=="Thesis");meta={lastRun:d.updated}}
-  catch(e){loaded=true;render();$("list").innerHTML='<div class="empty">could not load the listings. try again in a moment.</div>';return}
-  loaded=true;render();
+  const get=async(file,key)=>{try{const r=await fetch(file,{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();
+      DATA[key]=(d.jobs||[]).filter(j=>j.type!=="Thesis")}catch(e){DATA[key]=[];if(key===tab)$("list").dataset.err="1"}
+    LOADED[key]=true;if(key===tab){jobs=DATA[key];loaded=true;render()}};
+  await Promise.all([get("jobs.json","energy"),get("jobs-proc.json","proc")]);
 })();
 }
 </script>

@@ -119,6 +119,7 @@ html,.casc{overflow-x:clip}
   <div class="pivot" role="tablist" id="pivot">
     <button role="tab" data-p="unis" aria-selected="true">universities</button>
     <button role="tab" data-p="cos" aria-selected="false">companies</button>
+    <button role="tab" data-p="proc" aria-selected="false">process &amp; HSE</button>
     <button role="tab" data-p="src" aria-selected="false">sources</button>
   </div>
   <div class="tools" id="tools">
@@ -139,14 +140,15 @@ const ICONS={
   cap:'<g fill="#fff"><path d="M20 8 2 16l18 8 14-6.2V27h2.5V16.5z"/><path d="M10 21.5v6c0 2.5 4.5 4.5 10 4.5s10-2 10-4.5v-6l-10 4.4z"/></g>',
   bld:'<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><path d="M7 34V11l12-5v28M19 34V16l14 4v14M4 34h32"/><path d="M11 15h4M11 21h4M11 27h4M24 24h4M24 29h4" stroke-linecap="round"/></g>',
   ok:'<path d="M8 21l8 8L33 11" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>',
+  flask:'<path d="M15 4h10M17 4v11L7 33a2 2 0 0 0 2 3h22a2 2 0 0 0 2-3L23 15V4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M11 27h18" stroke="#fff" stroke-width="2.5"/>',
   globe:'<g fill="none" stroke="#fff" stroke-width="2.5"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c4.5 4 6.5 9 6.5 14S24.5 30 20 34M20 6c-4.5 4-6.5 9-6.5 14S15.5 30 20 34"/></g>'};
 let D=null,cc="",pv="unis",lim=50;
 try{cc=localStorage.getItem("sd-cc")||"";pv=localStorage.getItem("sd-pv")||"unis"}catch(e){}
 const C=()=>cc?{[cc]:D.countries[cc]}:D.countries;
-const all=k=>Object.entries(C()).flatMap(([c,v])=>v[k].map(x=>[...x,c]));
+const all=k=>Object.entries(C()).flatMap(([c,v])=>(v[k]||[]).map(x=>[...x,c]));
 function tiles(){
-  const U=D?all("unis"):[],K=D?all("cos"):[],ok=[...U,...K].filter(x=>x[3]).length,num=n=>D?n.toLocaleString("en"):"–";
-  const t=[["unis","universities",U.length,"var(--cobalt)","cap",1],["cos","companies",K.length,"var(--teal)","bld",1]];
+  const U=D?all("unis"):[],K=D?all("cos"):[],P=D?all("proc"):[],ok=new Set([...U,...K,...P].filter(x=>x[3]).map(x=>x[1])).size,num=n=>D?n.toLocaleString("en"):"–";
+  const t=[["unis","universities",U.length,"var(--cobalt)","cap",1],["cos","energy & engineering companies",K.length,"var(--teal)","bld",1],["proc","process & HSE companies",P.length,"#d24726","flask",1]];
   $("stats").innerHTML=`<b>${num(ok)}</b> jobs pages found · <b>${D?(cc?1:Object.keys(D.countries).length):"–"}</b> ${cc?"country":"countries"}`;
   const TL=$("tiles");
   if(TL._h!==undefined&&TL.children.length===t.length){t.forEach(([id,l,n],k)=>{const b=TL.children[k],c=b.querySelector(".count"),v=num(n);
@@ -164,9 +166,9 @@ function cascade(el){el.classList.add("casc");clearTimeout(el._ct);if(!painted){
 let animNext=true,swipeDir=0;
 function picker(){
   const L=Object.entries(D.countries).sort((a,b)=>a[1].name.localeCompare(b[1].name));
-  const opts=[["","all countries",D.nu,D.nc]].concat(L.map(([k,v])=>[k,v.name,v.unis.length,v.cos.length]));
+  const opts=[["","all countries",D.nu,D.nc,D.np||0]].concat(L.map(([k,v])=>[k,v.name,v.unis.length,v.cos.length,(v.proc||[]).length]));
   const cur=opts.find(o=>o[0]===cc)||opts[0];
-  const n=o=>`${o[2]} · ${o[3]}`;
+  const n=o=>`${o[2]} · ${o[3]} · ${o[4]}`;
   $("pkcur").innerHTML=`<span>${esc(cur[1])}</span><span class="pk-n">${n(cur)}</span>`;
   $("pklist").innerHTML=opts.map(o=>`<button class="pk-opt" role="option" data-cc="${esc(o[0])}" aria-selected="${o[0]===cc}" tabindex="-1"><span>${esc(o[1])}</span><span class="pk-n">${n(o)}</span></button>`).join("");
 }
@@ -202,8 +204,8 @@ function list(){
   LI.classList.remove("src");
   const q=$("q").value.trim().toLowerCase(),ok=$("onlyok").checked;
   const A=all(pv).filter(x=>(!q||(x[0]+" "+x[2]).toLowerCase().includes(q))&&(!ok||x[3])).sort((a,b)=>a[0].localeCompare(b[0]));
-  const col=pv==="unis"?"var(--cobalt)":"var(--teal)";
-  $("sum").textContent=`${A.length.toLocaleString("en")} ${pv==="unis"?"universities":"companies"}${cc?" in "+D.countries[cc].name:""}`;
+  const col=pv==="unis"?"var(--cobalt)":pv==="proc"?"#d24726":"var(--teal)";
+  $("sum").textContent=`${A.length.toLocaleString("en")} ${pv==="unis"?"universities":pv==="proc"?"process & HSE companies":"companies"}${cc?" in "+D.countries[cc].name:""}`;
   if(!A.length){put(LI,'<li class="empty">nothing matches.</li>',false);return}
   put(LI,A.slice(0,lim).map((x,i)=>{const u=safe(x[1]);
     return `<li class="it" style="--i:${Math.min(i,14)}"><div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x[0])}</a>`:`<span class="nm">${esc(x[0])}</span>`}
@@ -223,7 +225,7 @@ function goToList(){const el=$("pivot");clearTimeout(goT);
 }
 function render(){tiles();picker();list()}
 function setCc(v){if(v!==cc)animNext=true;cc=v;lim=50;try{localStorage.setItem("sd-cc",v)}catch(e){}openPicker(false);render()}
-const PV=["unis","cos","src"];
+const PV=["unis","cos","proc","src"];
 function setPv(v){if(v!==pv){animNext=true;if(!swipeDir)swipeDir=PV.indexOf(v)>PV.indexOf(pv)?1:-1}pv=v;lim=50;try{localStorage.setItem("sd-pv",v)}catch(e){}tiles();list()}
 /* live tiles: flip to show an example from the list */
 let lastPT="mouse";
@@ -272,9 +274,9 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>apply
 $("theme").addEventListener("click",()=>{const dark=$("theme").getAttribute("aria-pressed")==="true";theme=dark?"light":"dark";try{localStorage.setItem("jr-theme",theme)}catch(e){}
   if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&document.startViewTransition){try{document.startViewTransition(()=>applyTheme(theme));return}catch(e){}}
   applyTheme(theme)});
-if(!["unis","cos","src"].includes(pv))pv="unis";
+if(!["unis","cos","proc","src"].includes(pv))pv="unis";
 tiles();
-fetch("dir.json").then(r=>r.json()).then(d=>{D=d;if(cc&&!D.countries[cc])cc="";if(!["unis","cos","src"].includes(pv))pv="unis";
+fetch("dir.json").then(r=>r.json()).then(d=>{D=d;if(cc&&!D.countries[cc])cc="";if(!["unis","cos","proc","src"].includes(pv))pv="unis";
   $("note").textContent+=" Updated "+D.updated+".";render()}).catch(()=>{$("list").innerHTML='<li class="empty">the directory file could not be loaded.</li>'});
 }
 </script>
