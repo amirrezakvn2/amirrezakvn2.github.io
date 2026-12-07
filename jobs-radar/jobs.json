@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:50:50+00:00",
+ "updated": "2026-12-07T14:50:44+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -540,6 +540,66 @@
    "statusNote": "Open. Network deadline 31 Mar 2027, but individual projects close earlier (Aalto project: 15 Dec 2026). Contact aegis@compute.dtu.dk."
   },
   {
+   "id": "airbus-health-mgmt-predictive-analytics-intern-2027",
+   "title": "Discover I 2027-2028 Health Management and Predictive Analytics Engineer Internship",
+   "org": "Airbus Defence and Space SAU",
+   "location": "Getafe, Spain",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Analyse aircraft data for health monitoring, predictive maintenance, prognosis and condition-based maintenance.",
+   "requirements": "Engineering degree (recent graduate/master's student); data analytics/AI knowledge; English and Spanish.",
+   "paid": "Yes – study grant (amount not stated)",
+   "duration": "11 months, full-time (March 2027 – February 2028)",
+   "details": "Part of Airbus Spain's #Discover I graduate programme (70+ vacancies), which combines the internship with a Master's training programme run with Camilo José Cela University. It is open to recent graduates and master's students in aerospace, telecom, industrial, mechanical or chemical engineering, and asks for negotiation-level English and Spanish. The role is a direct fit for ML-for-engineering interests: predictive/prescriptive maintenance, prognosis and CBM on real fleet data.",
+   "deadline": "not stated",
+   "source": "Job board → flexa.careers",
+   "url": "https://flexa.careers/jobs/airbus-health-management-and-predictive-analytics-engineer-intern-6af69b416debf9f92ebd88f1",
+   "tags": [
+    "predictive maintenance",
+    "aircraft health monitoring",
+    "data analytics",
+    "Spanish required"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "check",
+   "statusNote": "Seen live on a job board (posted 12 Nov 2026, selection Nov 2026–Feb 2027); not yet confirmed on Airbus's own careers site (checked 2026-12-07)."
+  },
+  {
+   "id": "arcadis-graduate-electrical-energy-engineer-2027",
+   "title": "Graduate Electrical Energy Engineer (GROW Graduate Programme)",
+   "org": "Arcadis",
+   "location": "Glasgow, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "renew",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Transmission and distribution engineering on grid connections, HV upgrades, BESS, solar, wind and hydro.",
+   "requirements": "2027 or 2025/26 graduate, at least a 2:2 in electrical/energy-related MEng/MSc/BEng/BSc.",
+   "paid": "not stated",
+   "duration": "2-year graduate programme",
+   "details": "Two-year GROW programme in the Energy Networks & Renewables team (Glasgow; Higherin also lists Edinburgh), with no formal rotations and cohort-based training. Accepted degrees include MSc in Electrical Power Engineering and Renewable Energy Engineering, and the role requires willingness to travel. Right-to-work or sponsorship terms are not stated on the boards checked. It suits an energy-engineering MSc graduate aiming for grid and renewables engineering, though ML is not central.",
+   "deadline": "2026-12-18",
+   "source": "Job board → targetjobs.co.uk",
+   "url": "https://targetjobs.co.uk/jobs/graduate-electrical-energy-engineer-241157",
+   "tags": [
+    "power grid",
+    "renewables",
+    "graduate scheme",
+    "UK"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Targetjobs shows 'Apply by 18/12/2026, 11 days to apply' and Higherin shows the same deadline; Arcadis may close early (checked 2026-12-07)."
+  },
+  {
    "id": "arianegroup-thermal-mechanical-engineer-internship-2027",
    "title": "Internship - Thermal and Mechanical Engineer (development, evaluation and tuning of a force measurement on an aerothermal test facility for launcher qualification)",
    "org": "ArianeGroup",
@@ -568,6 +628,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Workday page JR-2026739 is live with an Apply button, 'Posted 2 Days Ago', and no closing date stated (checked 2026-12-06)"
+  },
+  {
+   "id": "aura-aero-internship-aerothermal-engineer-2027",
+   "title": "Aerothermal Engineer – Internship (M/F)",
+   "org": "AURA AERO",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Aerothermal sizing and simulation of the electric air-conditioning system (ECS)",
+   "requirements": "Aeronautics studies; heat transfer and thermodynamics; MATLAB Simscape a plus",
+   "paid": "Yes – stipend above legal minimum",
+   "duration": "6 months from February 2027",
+   "details": "Posting in French. End-of-studies internship in the Flight Physics department designing the electrified air-conditioning and pressurisation system of the ERA hybrid-electric regional aircraft. Strong thermodynamics/heat-transfer content suits an energy-engineering MSc student.",
+   "deadline": "not stated",
+   "source": "Directory crawl → aura-aero.com",
+   "url": "https://www.aura-aero.com/carriere-offres/ing%C3%A9nieur-a%C3%A9rothermique-hf-stage",
+   "tags": [
+    "heat transfer",
+    "thermal simulation",
+    "aircraft electrification"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 1 Dec 2026, listed on careers page (checked 2026-12-07)"
   },
   {
    "id": "avio-structural-optimization-intern-2027",
@@ -807,7 +896,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. DTU page live; closes today 7 Dec 2026 (checked 2026-12-07)."
+   "statusNote": "Open. DTU posting live; deadline is today, 7 Dec 2026, 23:59 Danish time (checked 2026-12-07)."
   },
   {
    "id": "dtu-multimam-dc3-cooling-am-phd-2027",
@@ -838,6 +927,66 @@
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
    "statusNote": "Open. Live on DTU portal (posted 2 Dec 2026); deadline 5 Feb 2027, 23:59 CET (checked 2026-12-05)."
+  },
+  {
+   "id": "dtu-phd-data-driven-circular-manufacturing-2027",
+   "title": "PhD Scholarship in Data-Driven Circular Manufacturing and Digital Product Passports",
+   "org": "Technical University of Denmark (DTU) – DTU Construct",
+   "location": "Kongens Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Build ML/AI pipelines and life-cycle data methods for circular product design with Grundfos",
+   "requirements": "MSc mechanical/industrial engineering, design, CS or maths; modelling; coding; fluent English",
+   "paid": "Yes – salary per Danish collective agreement (AC)",
+   "duration": "3 years (expected start 1 March 2027)",
+   "details": "Hosted by the Design for Sustainability section and the national reManuFactory centre, with a secondary affiliation at Grundfos' Advanced Manufacturing Engineering group. Fluent written and spoken English required; no Danish requirement stated. Applicants must hold a master's degree (or equivalent) by enrolment. A good fit for an engineering MSc student with ML interest: it applies operational and life-cycle data, digital twins and ML to remanufacturing decisions for industrial pumps.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → efzu.fa.em2.oraclecloud.com",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8681",
+   "tags": [
+    "circular manufacturing",
+    "ML pipelines",
+    "digital product passport",
+    "Grundfos"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 25 Nov 2026, deadline 15 Jan 2027 23:59 Danish time (checked 2026-12-07)"
+  },
+  {
+   "id": "dtu-phd-zintl-phosphides-solar-cells-2027",
+   "title": "PhD scholarship in Thin-Film Zintl Phosphides for Solar Cells",
+   "org": "Technical University of Denmark (DTU) – DTU Nanolab",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "renew",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Synthesize and characterize Zintl phosphide thin films for silicon tandem solar cells",
+   "requirements": "Two-year master's; thin-film deposition experience; semiconductor/solar device physics; Python",
+   "paid": "Yes – salary per collective agreement (Danish Confederation of Professional Associations)",
+   "duration": "3 years, start 1 April 2027",
+   "details": "Alliance project with TU/e including an extended research stay in Eindhoven. Application materials in English; no Danish requirement stated; a two-year (75 ECTS) master's degree is required before starting. Includes building high-throughput data infrastructure (NOMAD) for batch analysis, a data-oriented element for a renewable-energy MSc graduate, though the core is experimental materials work.",
+   "deadline": "2026-12-20",
+   "source": "Directory crawl → efzu.fa.em2.oraclecloud.com",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8748/",
+   "tags": [
+    "solar PV",
+    "tandem cells",
+    "thin films",
+    "high-throughput data"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 3 Dec 2026, apply before 20 Dec 2026; Apply Now button live (checked 2026-12-07)"
   },
   {
    "id": "dtu-trainfast-ev-battery-thermal-phd-2027",
@@ -989,6 +1138,94 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
    "statusNote": "Open. Still listed on freehire (aggregator); desired start 4 Jan 2027, Lyon; listing names Framatome as the company (checked 2026-12-05)."
+  },
+  {
+   "id": "eiffage-energie-systemes-electrical-engineering-intern-2027",
+   "title": "Electrical Engineering Internship (F/M)",
+   "org": "Eiffage Énergie Systèmes",
+   "location": "Mulhouse, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Electrical engineering internship on PV, battery storage and EV-charging infrastructure.",
+   "requirements": "Final-year engineering student (Bac+5) in electrical/renewable/energy systems; AC/DC sizing knowledge.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Final-year engineering-school internship (INSA, UTBM or equivalent) in electrical engineering, renewable energy or energy systems; posting in French, so French is expected. Profile asks for knowledge of AC/DC electrical sizing, photovoltaics, battery storage and EV charging infrastructure, plus interest in second-life batteries. Good practical fit for an energy-engineering MSc student focused on PV and storage, though not ML-centred.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → eiffage.wd3.myworkdayjobs.com",
+   "url": "https://eiffage.wd3.myworkdayjobs.com/Eiffage_Careers/job/Mulhouse/Stage-ingnieur-gnie-lectrique-F-H_JR2026-6183",
+   "tags": [
+    "photovoltaics",
+    "battery storage",
+    "EV charging",
+    "electrical"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live, posted 4 days ago, end date 2027-01-04 (checked 2026-12-07)"
+  },
+  {
+   "id": "eiffage-pfe-internship-pv-cost-estimator-2027",
+   "title": "End-of-studies internship – Photovoltaic cost estimator (F/M)",
+   "org": "Eiffage Énergie Systèmes",
+   "location": "Saint-Jean-de-Védas, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Cost estimating (chiffrage) for photovoltaic projects in the design office",
+   "requirements": "Final-year engineering school or university student; solid technical skills",
+   "paid": "Yes – pay according to profile, plus 13th month",
+   "duration": "not stated (full-time)",
+   "details": "Posting in French, so French is effectively required. End-of-studies (PFE) internship for final-year engineering/university students. Photovoltaic project costing at a large energy-systems contractor, relevant for renewables-focused energy engineers.",
+   "deadline": "not stated",
+   "source": "Directory crawl → eiffage.wd3.myworkdayjobs.com",
+   "url": "https://eiffage.wd3.myworkdayjobs.com/Eiffage_Careers/job/Saint-Jean-de-Vdas/Stage-PFE-chiffreur-photovoltaque-F-H_JR2026-5377",
+   "tags": [
+    "photovoltaics",
+    "cost estimation",
+    "PFE"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live with Apply button, posted 30+ days ago (checked 2026-12-07)"
+  },
+  {
+   "id": "eiffage-pfe-stage-ingenieur-efficacite-energetique-2027",
+   "title": "Final-Year Internship (PFE) – Energy Efficiency Engineer (m/f)",
+   "org": "Eiffage Énergie Systèmes – Clévia Centre Est",
+   "location": "Grenoble, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Assist energy project manager: building energy monitoring, consumption data analysis, savings studies",
+   "requirements": "Final-year engineering school student, generalist or energy engineering; Office tools",
+   "paid": "not stated",
+   "duration": "not stated (end-of-studies internship, full-time)",
+   "details": "Posting is in French, so French is likely needed. Aimed at final-year engineering students (PFE = end-of-studies internship), based at the CEA Grenoble site. Fits energy engineering with a data angle: MES energy reports, meter data analysis to find over-consumption, and virtual meters for HVAC supervision.",
+   "deadline": "2027-01-03",
+   "source": "Directory crawl → eiffage.wd3.myworkdayjobs.com",
+   "url": "https://eiffage.wd3.myworkdayjobs.com/Eiffage_Careers/job/Grenoble/PFE-Stage-Ingnieur-Efficacit-Energtique--H-F-_JR2026-5329",
+   "tags": [
+    "energy efficiency",
+    "building energy",
+    "data analysis",
+    "France"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday shows end date 3 Jan 2027, Apply live (checked 2026-12-07)"
   },
   {
    "id": "element61-pdm",
@@ -1320,6 +1557,36 @@
    "statusNote": "Open. Posting dated 19.11.2026 (ref. 6354) is live with an 'Online bewerben' apply button (checked 2026-12-07)."
   },
   {
+   "id": "fusion-cdt-phd-fusion-power-2027",
+   "title": "EPSRC Centre for Doctoral Training in Fusion Power – PhD Studentships (2027 entry)",
+   "org": "Fusion Power CDT (University of York with Durham, Liverpool, Manchester, Oxford and Sheffield)",
+   "location": "York, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "4-year cohort PhD in fusion materials science or plasma physics with taught programme",
+   "requirements": "Strong physics/engineering/materials degree; no prior fusion knowledge needed",
+   "paid": "Yes – stipend at least UKRI rate (£21,805 in 2026-27) for fully funded students",
+   "duration": "4 years (6-month taught phase, then research)",
+   "details": "Applications go to the partner university hosting the chosen project; potential projects for autumn 2027 entry are listed and being added. Overseas applicants are welcome but only a small number of studentships go to overseas students and these cover fees only at the home rate, so the remaining fee balance must be found elsewhere. Scope is materials science and plasma physics for fusion power (engineering-focused projects sit in the separate Fusion Engineering CDT). Relevant for an energy-engineering MSc interested in fusion energy; deadlines are set per university and not stated centrally.",
+   "deadline": "not stated",
+   "source": "Directory crawl → fusion-cdt.ac.uk",
+   "url": "https://fusion-cdt.ac.uk/apply/",
+   "tags": [
+    "fusion energy",
+    "CDT",
+    "plasma physics",
+    "materials",
+    "UK"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "check",
+   "statusNote": "CDT apply page lists 2027-entry projects; deadlines are set per partner university and overseas places cover fees only at the home rate — confirm project deadline (checked 2026-12-07)."
+  },
+  {
    "id": "fzj-power-gas-hydrogen-phd-2027",
    "title": "PhD Position: Analysis of Integrated Power, Gas and Hydrogen Systems",
    "org": "Forschungszentrum Jülich — Institute of Climate and Energy Research, Energy Systems Engineering (ICE-1)",
@@ -1588,6 +1855,65 @@
    "statusNote": "Closed: Hitachi Energy posting returns HTTP 410 (removed) (checked 2026-12-05)."
   },
   {
+   "id": "hoppecke-werkstudent-generative-ki-prozessanalyse-2027",
+   "title": "Working Student (m/f/d) Generative AI & Process Analysis",
+   "org": "HOPPECKE Batterien (Accumulatorenwerke HOPPECKE Carl Zoellner & Sohn GmbH)",
+   "location": "Zwickau, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Assess generative AI for engineering workflows; build AI proof-of-concepts at battery maker",
+   "requirements": "Studying CS, AI, EE, industrial engineering or similar; GenAI enthusiasm",
+   "paid": "Yes – 'attractive remuneration' (amount not stated)",
+   "duration": "6 months (described as a six-month internship)",
+   "details": "Posting is in German, so German is likely expected (not explicitly stated). Enrolled students in CS/AI/electrical/industrial engineering or comparable fields are targeted. Fits an energy-engineering student with ML interest: industrial battery/energy-storage manufacturer, analysing engineering development processes and prototyping AI workflows.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.hoppecke.com",
+   "url": "https://jobs.hoppecke.com/Werkstudent-mwd-Generative-KI-Prozessanalyse-de-j1298.html",
+   "tags": [
+    "generative AI",
+    "battery storage",
+    "process analysis",
+    "Germany"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Ad live with 'Jetzt bewerben!' button (checked 2026-12-07)"
+  },
+  {
+   "id": "horse-powertrain-intern-powertrain-electronics-2027",
+   "title": "Internship (scholarship) – Powertrain Electronics Processes",
+   "org": "Horse Powertrain",
+   "location": "Valladolid, Spain",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Develop and validate PC applications for ECU diagnosis and reprogramming",
+   "requirements": "Degree in industrial, mechanical, electronic, electrical, computer or aeronautical engineering; English",
+   "paid": "Yes – €600/month for students, €800/month for graduates",
+   "duration": "6 months, 40 h/week (30–35 h possible)",
+   "details": "Paid training internship in the process engineering department of a low-emission powertrain maker, covering CAN bus, UDS diagnostics and ECU reflashing. Posting is in Spanish and English is required. Open to students and recent graduates of engineering degrees; relevant to a mechanical/energy MSc student interested in hybrid and alternative-fuel powertrains, but ML is not central.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.horse-powertrain.com",
+   "url": "https://jobs.horse-powertrain.com/es/jobs/8747492-internship-beca-procesos-de-electronica-de-powertrain",
+   "tags": [
+    "automotive",
+    "powertrain",
+    "ECU diagnostics",
+    "CAN bus"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Ad live with Enviar solicitud button (checked 2026-12-07)"
+  },
+  {
    "id": "host-hybrid-heat-systems-intern-2027",
    "title": "Internship Thermal Combustion: Hybrid Heat (E-boilers, Heat Pumps, Storage, Biomass)",
    "org": "HoSt Group",
@@ -1615,8 +1941,8 @@
     "Netherlands"
    ],
    "found": "2026-12-05T17:45:00Z",
-   "status": "open",
-   "statusNote": "Open. HoSt careers page live (checked 2026-12-05); no closing date stated."
+   "status": "closed",
+   "statusNote": "Closed: HoSt posting now returns 404 (removed) (checked 2026-12-07)."
   },
   {
    "id": "host-internship-thermal-gasification",
@@ -1677,6 +2003,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Listed on Hutchinson careers search (requisition 9143), posted 2026-11-26, no deadline stated (checked 2026-12-06)"
+  },
+  {
+   "id": "hutchinson-stage-ingenieur-suspension-vibratoire-2027",
+   "title": "Internship – Engineering Intern, Vibration Suspension (m/f)",
+   "org": "Hutchinson SA",
+   "location": "Châlette-sur-Loing, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Review and pre-size alternative secondary suspension solutions for railway vehicles",
+   "requirements": "Engineering student: mechanical design, vibration theory, rail systems; CAD/computation tools",
+   "paid": "not stated",
+   "duration": "not stated (full-time)",
+   "details": "Posting is in French; English reading ability for technical literature is required. Based in the noise & vibration lab of the Research & Innovation Centre (Montargis area). Fits a mechanical-engineering student: comparative study of pneumatic, hydraulic and electromechanical suspension concepts.",
+   "deadline": "not stated",
+   "source": "Directory crawl → fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com",
+   "url": "https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/fr/sites/CX_1007/job/9172/",
+   "tags": [
+    "vibration",
+    "railway suspension",
+    "mechanical design",
+    "France"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 26/11/2026, 'Postuler maintenant' button live (checked 2026-12-07)"
   },
   {
    "id": "iberdrola-alumni-practicas-2027",
@@ -2013,6 +2368,37 @@
    "statusNote": "Open. Posting live on IPVF recruitment page (dated 23/10/2026), start March 2027, no deadline stated (checked 2026-12-06)"
   },
   {
+   "id": "ipvf-polytechnique-internship-perovskite-degradation-ml-2027",
+   "title": "Internship – Performance and Degradation Prediction of Perovskite Cells and Modules (M/F)",
+   "org": "École Polytechnique (LMD) with IPVF – Institut Photovoltaïque d'Île-de-France",
+   "location": "Palaiseau, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "renew",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build hybrid physics–ML models predicting real-world perovskite PV degradation",
+   "requirements": "M2 or final-year engineering in PV/physics/materials; Python, data analysis, ML",
+   "paid": "not stated",
+   "duration": "6 months, starting March 2027",
+   "details": "Internship agreement with École Polytechnique at LMD, using IPVF/E4C outdoor monitoring data from the SIRTA platform. The posting is in English; no language requirement is stated. It is a direct fit for an energy-engineering MSc student with ML interest: it compares physical, ML and hybrid models that predict device performance and degradation, with uncertainty, from the first weeks of exposure, and the results feed a publication. Apply by emailing a CV and cover letter to the listed contacts.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ipvf.fr",
+   "url": "https://www.ipvf.fr/en/emploi/ecole-polytechnique-stage-prediction-des-performances-et-de-la-degradation-des-cellules-et-modules-perovskites-en-conditions-reelles-h-f/",
+   "tags": [
+    "perovskite PV",
+    "hybrid ML",
+    "degradation forecasting",
+    "Python"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 30 Nov 2026 on IPVF recruitment page for a March 2027 start (checked 2026-12-07)"
+  },
+  {
    "id": "kth-ai-railway-monitoring-lic-2027",
    "title": "Doctoral Student (Licentiate) in AI and Multi-Sensor Railway Monitoring",
    "org": "KTH Royal Institute of Technology — Architecture and the Built Environment (Geodesy and Geoinformatics)",
@@ -2305,8 +2691,8 @@
     "flexibility"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "check",
-   "statusNote": "LEAG job page returns a server error (HTTP 500); could not confirm it is still open (checked 2026-12-07)."
+   "status": "open",
+   "statusNote": "Open. LEAG job page loads again with 'Jetzt bewerben' (apply) button live; no closing date stated (checked 2026-12-07)."
   },
   {
    "id": "liebherr-aerospace-pdm-data-analytics-intern-2027",
@@ -2339,6 +2725,67 @@
    "statusNote": "Open. Liebherr careers page live with \"Jetzt bewerben\"; start March 2027 (checked 2026-12-05)."
   },
   {
+   "id": "liverpool-phd-ml-heat-pumps-2027",
+   "title": "PhD: Machine Learning for Modelling and Optimising Heat Pumps",
+   "org": "University of Liverpool – Dept. of Mechanical and Aerospace Engineering",
+   "location": "Liverpool, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Develop physics-informed ML to model, optimise and control heat pumps with Isentra",
+   "requirements": "Master's in relevant subject; ML/AI-for-energy research experience with publications",
+   "paid": "Yes – UKRI studentship: fees + stipend at UKRI rate (£20,780 pa for 2025-26)",
+   "duration": "3.5 years",
+   "details": "UKRI-funded studentship (ref. ENGMAE004) open to home and international applicants; UKRI funding does not cover the international fee difference, but a limited number of scholarships cover it for outstanding international students. International applicants need English language certificates. Uses real operational heat-pump datasets from industrial partner Isentra Ltd, combining thermodynamics with AI/ML, a strong fit for an energy-engineering MSc student with ML interest. The page lists 2025-26 funding rates and 'year round' application, so confirm availability with the supervisor (Prof. Zhibin Yu).",
+   "deadline": "not stated",
+   "source": "Employer site → liverpool.ac.uk",
+   "url": "https://www.liverpool.ac.uk/courses/machine-learning-for-modelling-and-optimising-heat-pumps",
+   "tags": [
+    "heat pumps",
+    "machine learning",
+    "UKRI funded",
+    "industry partner"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "check",
+   "statusNote": "Page live, marked funded with year-round applications, but funding rates shown are for 2025-26; confirm with Prof. Zhibin Yu that it is still available (checked 2026-12-07)."
+  },
+  {
+   "id": "loughborough-phd-eco-mimetic-iot-energy-harvesting-2027",
+   "title": "PhD: Eco-Mimetic IoT – Nature-Inspired Microclimate Monitoring in Forests",
+   "org": "Loughborough University – Wolfson School of Mechanical, Electrical and Manufacturing Engineering (CENTA)",
+   "location": "Loughborough, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Design self-powered IoT sensor node with electromagnetic/piezoelectric energy harvester",
+   "requirements": "2:1 or Master's in mechanical/electrical engineering or physics",
+   "paid": "Yes – £21,805/yr tax-free stipend, UK-rate fees, £8,000 research grant",
+   "duration": "3.5 years, start October 2027",
+   "details": "CENTA NERC-funded studentship; international (including EU) students are eligible, with a fee waiver covering the Home/International fee difference for one successful candidate. Requires a CENTA application form plus online application; interviews 1–12 Feb 2027. Fits an energy/mechanical MSc student through energy-harvester design and autonomous sensor hardware, though ML is not central.",
+   "deadline": "2027-01-06",
+   "source": "Directory crawl → lboro.ac.uk",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/eco-metric-iot/",
+   "tags": [
+    "energy harvesting",
+    "IoT",
+    "piezoelectric",
+    "funded PhD"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Project page live, closing date 6 Jan 2027 23:59 UK time (ref. 2027-LU01) (checked 2026-12-07)"
+  },
+  {
    "id": "loughborough-univers-phd-fusing-ai-and-fluid-dynamics-for-a-multi-2027",
    "title": "PhD: Fusing AI and Fluid Dynamics for a Multi-Terawatt Offshore Wind Future",
    "org": "Loughborough University (EPSRC CDT in Offshore Wind Energy Sustainability and Resilience, with HR Wallingford)",
@@ -2369,6 +2816,65 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
    "statusNote": "Open. Application deadline 15 January 2027 shown on page, Apply online link live (checked 2026-12-07)."
+  },
+  {
+   "id": "luh-ifa-phd-data-science-production-management-2027",
+   "title": "Research Associate (PhD position) in Production Management – Data Science",
+   "org": "Leibniz University Hannover (Institute of Production Systems and Logistics, IFA)",
+   "location": "Hannover, Germany",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Data science and ML methods for planning and control of industrial and circular supply chains",
+   "requirements": "MSc in mechanical engineering or industrial engineering; Python; fluent German, very good English",
+   "paid": "Yes – TV-L E13, 100%",
+   "duration": "3 years (extension possible)",
+   "details": "Fully paid doctoral position at IFA, combining research, teaching and industry consulting with a focus on data science for production. Fluent German and very good English are required; experience applying AI/ML to large industrial datasets is desirable. Good fit for an engineering MSc with ML interest, though the application domain is production logistics, not energy.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → uni-hannover.de",
+   "url": "https://www.uni-hannover.de/jobs/id/8850",
+   "tags": [
+    "data science",
+    "machine learning",
+    "production",
+    "German required"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Applications by 31.12.2026 per ad (checked 2026-12-07)"
+  },
+  {
+   "id": "luminus-internship-energy-2027",
+   "title": "Intern (open internship call)",
+   "org": "Luminus",
+   "location": "Brussels, Belgium",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Internship project in areas incl. production, sustainability, IT & digital, strategy",
+   "requirements": "Current bachelor or master student; Dutch/French plus English",
+   "paid": "not stated",
+   "duration": "not stated (by availability)",
+   "details": "Open internship call at Seraing, Brussels, Ghent and other sites; Dutch or French plus English required. Candidates name preferred department and topics, and Luminus matches them to a project if available. Belgian energy producer active in the energy transition, relevant for an energy-engineering master's student.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.luminus.be",
+   "url": "https://jobs.luminus.be/o/stagiaire",
+   "tags": [
+    "energy utility",
+    "open application",
+    "Belgium"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Vacancy page live with apply button (checked 2026-12-07)"
   },
   {
    "id": "lund-phd-hybrid-propulsion-aircraft-2026",
@@ -2547,6 +3053,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. SmartRecruiters page: closing 4 Jan 2027 (checked 2026-12-07)."
+  },
+  {
+   "id": "neptune-energy-intern-new-energy-dle-2027",
+   "title": "Intern / Bachelor's or Master's Student (m/f/d) New Energy",
+   "org": "Neptune Energy Innovations GmbH",
+   "location": "Steinitz, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support direct lithium extraction (DLE) development: sorbent tests, adsorption modelling, mass/energy balances",
+   "requirements": "Enrolled BSc/MSc in chemical/process engineering, materials or similar; fluent German and English",
+   "paid": "not stated",
+   "duration": "not stated (full-time)",
+   "details": "Full-time hands-on internship in the Midstream Technology – New Energy team, with an optional bachelor's or master's thesis topic. Fluent German and English required; mostly on-site in Steinitz. Fits an energy-engineering MSc interested in energy-transition raw materials, process modelling and data analysis; ML is not central.",
+   "deadline": "not stated",
+   "source": "Directory crawl → neptuneenergy.de",
+   "url": "https://www.neptuneenergy.de/karriere/details/praktikant-bachelorand-oder-masterand-m-w-d-new-energy",
+   "tags": [
+    "lithium extraction",
+    "process modelling",
+    "energy transition",
+    "German required"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Ad live with 'jetzt bewerben' button, start 'ab sofort' (checked 2026-12-07)"
   },
   {
    "id": "nte-summer-internship-ai-power-market-2027",
@@ -3558,6 +4093,36 @@
    "statusNote": "Closed: deadline was 22 Nov 2026 (checked 2026-12-04)."
   },
   {
+   "id": "solar-materials-working-student-electrical-planning-2027",
+   "title": "Working Student (m/f/d) Electrical Engineering – Electrical Planning",
+   "org": "SOLAR MATERIALS GmbH",
+   "location": "Magdeburg, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Maintain EPLAN documentation and schematics of a solar-module recycling plant.",
+   "requirements": "Studying electrical engineering, mechatronics, automation or similar; can read schematics.",
+   "paid": "not stated",
+   "duration": "not stated (part-time working student)",
+   "details": "Part-time working-student role at a cleantech start-up that recycles solar modules with a thermo-mechanical process; posting is in German, so German is expected. Tasks: updating electrical plant documentation in EPLAN, revising circuit diagrams and checking plant-vs-documentation consistency alongside electricians. Relevant for an energy-engineering student interested in the PV circular economy, though the work is documentation-heavy and not ML-related.",
+   "deadline": "not stated",
+   "source": "Directory crawl → solar-materials-gmbh.jobs.personio.de",
+   "url": "https://solar-materials-gmbh.jobs.personio.de/job/2876459",
+   "tags": [
+    "solar recycling",
+    "EPLAN",
+    "electrical planning",
+    "start-up"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio posting live with apply button (checked 2026-12-07)"
+  },
+  {
    "id": "soli-pv-b2b-study-engineer-intern-2027",
    "title": "Photovoltaic B2B Study Engineer Intern (M/F)",
    "org": "Soli (Soli Énergie)",
@@ -3586,6 +4151,36 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Posting is live and listed on the Soli careers page with a February 2027 start and applications by email; no deadline stated (checked 2026-12-06)"
+  },
+  {
+   "id": "sunmind-vinci-intern-junior-project-engineer-pv-bess-2027",
+   "title": "Intern Junior Project Engineer – Solar PV and Battery Storage (F/M)",
+   "org": "SunMind (VINCI Concessions)",
+   "location": "Nanterre, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Technical development of PV and hybrid battery projects: tenders, feasibility, performance tools",
+   "requirements": "Final-year Master's-level (Bac+5) engineering student, ideally renewables specialisation",
+   "paid": "not stated",
+   "duration": "6 months",
+   "details": "End-of-studies internship (stage de fin d'études) at VINCI's solar/BESS/wind developer; the ad is in French. Includes automating internal tools for project costing and performance calculations. Direct fit for a renewables/energy MSc; note the ad states a start from October 2026, so availability should be confirmed.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.vinci.com",
+   "url": "https://jobs.vinci.com/nl/banen/nanterre/stagiaire-ingenieur-e-de-projets-junior-solaire-photovoltaique-et-batteries-de-stockage-f-h/1440/42050436800",
+   "tags": [
+    "solar PV",
+    "battery storage",
+    "project engineering",
+    "French"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "check",
+   "statusNote": "Ad still live with apply button, but it was posted 29 Jul 2026 for an October 2026 start; confirm it is still being filled (checked 2026-12-07)."
   },
   {
    "id": "tampere-composites-multiscale-phd-2027",
@@ -3830,6 +4425,38 @@
    "statusNote": "Open. TU/e Varbi ad live; last application date 11 Dec 2026 (checked 2026-12-06)."
   },
   {
+   "id": "tue-engd-probabilistic-ai-renewable-energy-2027",
+   "title": "EngD in Probabilistic AI for Multi-Asset Renewable Energy Management",
+   "org": "Eindhoven University of Technology (TU/e) – BIASlab, Dept. of Electrical Engineering",
+   "location": "Eindhoven, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Build Bayesian active-inference agents controlling batteries and PV on business parks",
+   "requirements": "MSc EE/control/maths/physics/AI; probabilistic modelling; energy-systems interest; English C1",
+   "paid": "Yes – €3,173 gross/month (CAO scale TOIO) + 8% holiday allowance + 8.3% year-end bonus",
+   "duration": "2 years (fixed-term, full-time)",
+   "details": "Engineering Doctorate (EngD, a 2-year post-master's professional doctorate, not a 4-year PhD), funded by the RVO EKOO subsidy scheme with industry partner Zympler (regular on-site time in Utrecht). Requires good written and spoken English (C1 or better); no Dutch requirement stated. Combines Bayesian ML/RxInfer with battery storage, solar PV and energy-market decisions, a direct fit for an energy-engineering MSc graduate with ML interest.",
+   "deadline": "2026-12-13",
+   "source": "Job board → academictransfer.com (confirmed on tue.nl)",
+   "url": "https://www.tue.nl/en/working-at-tue/vacancy-overview/engd-in-probabilistic-ai-for-multi-asset-renewable-energy-management",
+   "tags": [
+    "EngD",
+    "Bayesian ML",
+    "battery storage",
+    "solar PV",
+    "energy management"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply now button live, '6 days remaining', deadline 13 Dec 2026 (vacancy 2026/774, published 1 Dec 2026) (checked 2026-12-07)"
+  },
+  {
    "id": "uio-climate-risk-energy-systems-phd-2027",
    "title": "PhD Research Fellow in Climate Risk and Energy Systems (two positions)",
    "org": "University of Oslo — Department of Technology Systems",
@@ -3947,6 +4574,35 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 31 Dec 2026 shown on page, Apply now button live (checked 2026-12-07)."
+  },
+  {
+   "id": "utwente-phd-hv-power-conversion-spacecraft-2027",
+   "title": "PhD position: High-voltage power conversion for electric-propulsion spacecraft (MSCA BESCAPE joint doctorate)",
+   "org": "University of Twente – Faculty EEMCS (with Universidad Miguel Hernández and ESA)",
+   "location": "Enschede, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Design, optimise and build 48 V to 300 V DC/DC converters for spacecraft power buses",
+   "requirements": "MSc Electrical/Electronic Engineering; power electronics experience a plus; excellent English",
+   "paid": "Yes – €3,204–€4,051 gross/month (CAO-NU) + 8% holiday + 8.3% year-end bonus",
+   "duration": "4 years (fully funded)",
+   "details": "Horizon Europe MSCA Doctoral Network joint doctorate (BESCAPE) leading to a joint degree from UT and UMH, with secondments at ESA and UMH. MSCA mobility rule applies (no more than 12 months in the Netherlands in the 36 months before recruitment) and applicants must not hold a doctorate; excellent English required, no Dutch requirement stated. Power-electronics converter design with multi-objective optimisation fits an energy-engineering MSc student interested in power conversion, though ML is not central.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → utwentecareers.nl",
+   "url": "https://utwentecareers.nl/en/vacancies/2663/phd-position-high-voltage-power-conversion-for-electric-propulsion-spacecraft/",
+   "tags": [
+    "MSCA",
+    "power electronics",
+    "DC/DC converters",
+    "space"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply now button live; deadline 31 Dec 2026 (checked 2026-12-07)"
   },
   {
    "id": "vanderlande-pdm",
@@ -4118,7 +4774,7 @@
    "paid": "Yes - GBP 31,395 plus pension and benefits",
    "duration": "2-year graduate programme leading to a permanent role; start September 2027",
    "details": "The posting is in English, for the Mechanical & Engineering team at Kinmel Park, and internships are also considered. It is open to candidates on track to achieve, or already holding, a relevant degree by September 2027. The topics are electrical: LV/HV distribution, variable speed drives, PLCs and SCADA. That suits an energy-engineering MSc student with an interest in power systems, but it is less of a mechanical fit.",
-   "deadline": "not stated",
+   "deadline": "2026-11-20",
    "source": "Directory crawl → jobs.dwrcymru.com",
    "url": "https://jobs.dwrcymru.com/job/Rhyl-Electrical-Engineering-Graduate-Wale-LL18-5TQ/1378128457/",
    "tags": [
@@ -4128,8 +4784,8 @@
     "SCADA"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting live (posted 21 Nov 2026); online application closes December 2026, exact day not stated (checked 2026-12-07)."
+   "status": "closed",
+   "statusNote": "Closed: posting states a closing date of 20 November (checked 2026-12-07)."
   },
   {
    "id": "wsp-energy-advisory-grad-2027",
@@ -4159,6 +4815,35 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
    "statusNote": "Open. Rolling recruitment (Dec–May window); Gradcracker blocks automated access, confirmed via job boards (checked 2026-12-07)."
+  },
+  {
+   "id": "wur-phd-optimization-circular-cea-systems-2027",
+   "title": "PhD Optimization of Circular Controlled Environment Agricultural Systems",
+   "org": "Wageningen University & Research",
+   "location": "Wageningen, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Multi-objective optimization and decision-support models for energy- and resource-efficient greenhouse systems",
+   "requirements": "MSc in OR, (bio-systems) engineering or data analytics; English C1",
+   "paid": "Yes – €3,204–€4,051 gross/month (CAO-NU, scale P)",
+   "duration": "4 years (18-month initial contract, then extended)",
+   "details": "Fully funded PhD in the Dutch–US Greenhouses in Transition programme, tackling energy consumption, resource efficiency and circularity in greenhouses and vertical farms (Water-Energy-Food nexus). English at C1 level required; Python/R/MATLAB an advantage; intended start November 2026. Suits an energy-engineering MSc with interest in data-driven optimization, though the core method is mathematical optimization, not ML.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → wur.nl",
+   "url": "https://www.wur.nl/en/vacancy/phd-optimization-circular-controlled-environment-agricultural-systems",
+   "tags": [
+    "optimization",
+    "greenhouse energy",
+    "water-energy-food",
+    "decision support"
+   ],
+   "found": "2026-12-07T13:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply up to and including 31 December 2026; apply button live (checked 2026-12-07)"
   },
   {
    "id": "zest-msca-zinc-storage",
