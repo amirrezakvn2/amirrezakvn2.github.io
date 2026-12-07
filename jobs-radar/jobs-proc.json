@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-06T20:50:47+00:00",
+ "updated": "2026-12-07T08:51:06+00:00",
  "jobs": [
+  {
+   "id": "alleima-ehs-manager-sandviken",
+   "title": "EHS Manager, Production Unit Sandviken HOT",
+   "org": "Alleima",
+   "location": "Sandviken, Sweden",
+   "type": "HSE / safety",
+   "role": "Lead EHS team for seamless stainless tube extrusion unit; member of production management.",
+   "requirements": "Leadership and qualified EHS experience in industry; relevant degree; Swedish and English.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "EHS Manager (EHS-chef) for production unit Sandviken HOT, Tube Division, which extrudes seamless stainless/special-alloy tube hollows. Leads and prioritises the EHS team covering safety, work environment, environment and energy, supports management on investments and changes, ensures legal/management-system compliance. Reports to Production Manager Extrusion; Swedish and English required; drug/alcohol test on hire.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → www.alleima.com",
+   "url": "https://www.alleima.com/en/careers/open-jobs/vacancies/ehs/R0041036/",
+   "tags": [
+    "steel",
+    "tube extrusion",
+    "EHS leadership",
+    "Sweden"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply button live; datePosted 2026-12-04, validThrough/deadline 2026-12-31 (checked 2026-12-07)",
+   "seniority": "Manager",
+   "topFit": false,
+   "language": "Swedish and English"
+  },
   {
    "id": "alpitronic-occupational-health-safety-specialist-bolzano",
    "title": "Occupational Health & Safety Specialist (m/f/d)",
@@ -23,7 +50,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live JobPosting on employer's onboard.org careers page; posted 2026-12-03",
+   "statusNote": "Open. Live JobPosting on employer's onboard.org careers page; posted 2026-12-03 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German, Italian and English (very good knowledge required)"
@@ -49,7 +76,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on ALPLA careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on ALPLA careers (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -76,7 +103,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on SmartRecruiters (API active=true) with apply button; released 2026-06-18",
+   "statusNote": "Open. Live on SmartRecruiters (API active=true) with apply button; released 2026-06-18 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -103,7 +130,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday API: posted=true, canApply=true; posted 2026-10-20",
+   "statusNote": "Open. Workday posting still served by API; posted 2026-10-20 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (business fluent), good English; French a plus"
@@ -128,7 +155,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Attero vacancies (checked 2026-12-06)",
+   "statusNote": "Open. Live on Attero vacancies (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Dutch"
@@ -156,7 +183,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with 'Apply for this job' button; published 2026-11-16, modified 2026-12-06",
+   "statusNote": "Open. Live with 'Apply for this job' button; published 2026-11-16, modified 2026-12-06 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (posting in English; not explicitly stated)"
@@ -182,7 +209,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Bachem careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Bachem careers (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English (German an advantage)"
@@ -208,7 +235,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Bachem careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Bachem careers (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (German an advantage)"
@@ -235,7 +262,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Bachem careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Bachem careers (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (German an advantage)"
@@ -261,7 +288,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Bachem careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Bachem careers (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German"
@@ -288,7 +315,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Breezy posting with apply; posted 2026-11-12",
+   "statusNote": "Open. Live Breezy posting with apply; posted 2026-11-12 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -315,10 +342,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with active application form; JSON-LD datePosted 2025-07-14 (long-running vacancy, still accepting applications)",
+   "statusNote": "Open. Live with active application form; JSON-LD datePosted 2025-07-14 (long-running vacancy, still accepting applications) (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Dutch (B2 minimum)"
+  },
+  {
+   "id": "biomarin-senior-process-engineer-cork",
+   "title": "Senior Process Engineer",
+   "org": "BioMarin Pharmaceutical",
+   "location": "Cork, Ireland",
+   "type": "Process engineering",
+   "role": "Senior technical authority owning biologics processes across internal sites and CMOs/CDMOs.",
+   "requirements": "Chem/biochem engineering degree; 15+ years biopharma process engineering, tech transfer, CMO oversight.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Technical Development / Commercial Support role at BioMarin's Shanbally, Cork biologics site. Owns process knowledge, tech transfer, scale-up, PPQ and lifecycle for products made internally and at CMOs/CDMOs, and leads complex deviation investigations. Hybrid, 3 days on site; working language English.",
+   "deadline": "2026-12-11",
+   "source": "Job board → www.biomarin.com",
+   "url": "https://www.biomarin.com/job/senior-process-engineer/",
+   "tags": [
+    "biopharma",
+    "tech transfer",
+    "CMO",
+    "PPQ"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live posting with Apply button; closing date 11 December 2026; page modified 2026-12-04 (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "blykalla-nuclear-waste-system-engineer-stockholm",
@@ -342,7 +396,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply for This Job button; posted 2026-09-24",
+   "statusNote": "Open. Live with Apply for This Job button; posted 2026-09-24 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (Swedish a plus)"
@@ -368,7 +422,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Blykalla careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Blykalla careers (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (Swedish a plus)"
@@ -394,7 +448,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Boortmalt careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Boortmalt careers (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -422,7 +476,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with apply button; closes 07 Dec 2026 (closing very soon)",
+   "statusNote": "Open. Live with apply button; closes today, 07 Dec 2026 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -448,7 +502,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 15 Jan 2027; posted 04/12/2026",
+   "statusNote": "Open. Deadline 15 Jan 2027; posted 04/12/2026 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch"
@@ -475,7 +529,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Listed on bse Methanol careers page (checked 2026-12-06)",
+   "statusNote": "Open. Listed on bse Methanol careers page (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (C1)"
@@ -502,7 +556,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply now; datePosted 2026-12-03, validThrough 2026-12-18",
+   "statusNote": "Open. Live with Apply now; datePosted 2026-12-03, validThrough 2026-12-18 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -527,7 +581,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Teamtailor (checked 2026-12-06)",
+   "statusNote": "Open. Live on Teamtailor (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German (good English)"
@@ -554,7 +608,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply Now button; JSON-LD datePosted 2026-12-01, validThrough 2027-01-01",
+   "statusNote": "Open. Live with Apply Now button; JSON-LD datePosted 2026-12-01, validThrough 2027-01-01 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; good English"
@@ -581,10 +635,38 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Clarios careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Clarios careers (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German"
+  },
+  {
+   "id": "clarke-energy-process-safety-engineer-liverpool",
+   "title": "Process Safety Engineer",
+   "org": "Clarke Energy (Rehlko)",
+   "location": "Liverpool, United Kingdom",
+   "type": "Process safety",
+   "role": "Lead HAZOP/LOPA/SIL studies and process safety for gas, CHP, biogas, hydrogen, BESS projects",
+   "requirements": "Chem/process/mech degree; proven process safety experience; HAZOP, LOPA, SIL, COMAH, ATEX; UK right-to-work",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Clarke Energy (Rehlko group) is an EPC contractor for gas engine power plants, CHP, biogas, hydrogen and battery storage projects in the UK and internationally. The role leads and facilitates HAZOP, LOPA, FMEA and SIL reviews, produces safety cases and hazardous area classifications, and supports incident investigations through design, commissioning and operation. Role is graded P2; requires full UK/EU driving licence and eligibility to work in the UK.",
+   "deadline": "not stated",
+   "source": "Directory crawl → rehlko.wd12.myworkdayjobs.com",
+   "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/Liverpool/Process-Safety-Engineer_R04735",
+   "tags": [
+    "HAZOP",
+    "LOPA/SIL",
+    "energy",
+    "hydrogen",
+    "EPC"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday API: canApply=true, posted 2026-10-06, listed on clarke-energy.com current vacancies (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English"
   },
   {
    "id": "clarke-sheq-lead-construction-and-service-liverpool",
@@ -609,10 +691,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Found via Clarke Energy vacancies list; Workday API posted=true, canApply=true; posted 2026-10-26",
+   "statusNote": "Open. Found via Clarke Energy vacancies list; Workday API posted=true, canApply=true; posted 2026-10-26 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
+  },
+  {
+   "id": "croda-she-coordinator-goole",
+   "title": "SHE Coordinator",
+   "org": "Croda International",
+   "location": "Goole, United Kingdom",
+   "type": "HSE / safety",
+   "role": "SHE coordination at Cowick Hall head office site: ISO 45001/14001, audits, investigations.",
+   "requirements": "Experience in technical/operational/facilities environment; ISO 45001/14001 knowledge advantageous.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "SHE Coordinator for Croda's head office site Cowick Hall (near Goole, East Yorkshire). Maintains SHE management systems and ISO 14001/45001 compliance, coordinates audits, risk assessments, incident investigations, health surveillance and inductions, and supports facilities management. Site-based role; specialty chemicals group.",
+   "deadline": "not stated",
+   "source": "Directory crawl → croda.csod.com",
+   "url": "https://croda.csod.com/ux/ats/careersite/5/home/requisition/6738?c=croda",
+   "tags": [
+    "specialty chemicals",
+    "ISO 45001",
+    "ISO 14001",
+    "facilities"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply now button live; posted 27/11/2026 (req6738) (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "not stated (posting in English)"
   },
   {
    "id": "cylib-hse-manager-aachen",
@@ -635,10 +744,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Personio (checked 2026-12-06)",
+   "statusNote": "Open. Live on Personio (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (fluent)"
+  },
+  {
+   "id": "delo-process-engineer-flow-behaviour-windach",
+   "title": "Process Engineer Flow Behaviour (m/f/d)",
+   "org": "DELO Industrial Adhesives",
+   "location": "Windach, Germany",
+   "type": "Process engineering",
+   "role": "Measure, model and simulate adhesive flow behaviour; develop process solutions and test methods.",
+   "requirements": "Degree in ME/ChemE/materials/physics with experience; CFD, rheology or dispensing; German, English.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Process engineer for flow behaviour of industrial adhesives at DELO's Windach site. Plans experiments for parameter determination, validates measurement methods, models/simulates adhesive flow (CFD) and trains colleagues, within cross-department development projects. Hybrid, full-time; very good German and English required.",
+   "deadline": "not stated",
+   "source": "Directory crawl → delo.wd103.myworkdayjobs.com",
+   "url": "https://delo.wd103.myworkdayjobs.com/DELO-Jobs/job/Windach/Prozessingenieur-Flieverhalten--w-m-d-_JR1000551",
+   "tags": [
+    "adhesives",
+    "CFD",
+    "rheology",
+    "R&D"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live with Apply button; posted 13 days ago (~2026-11-24), JR1000551 (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German and English"
   },
   {
    "id": "deme-project-qhse-engineer-dredging-zwijndrecht",
@@ -663,7 +799,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply now button; published 2026-11-03",
+   "statusNote": "Open. Live with Apply now button; published 2026-11-03 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (additional languages an asset)"
@@ -690,10 +826,38 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply now button; page modified 2026-12-04",
+   "statusNote": "Open. Live with Apply now button; page modified 2026-12-04 (checked 2026-12-07)",
    "seniority": "Head",
    "topFit": false,
    "language": "German"
+  },
+  {
+   "id": "dioxycle-senior-process-development-engineer-paris",
+   "title": "Process Engineer (Senior Process Development Engineer)",
+   "org": "Dioxycle",
+   "location": "Paris, France",
+   "type": "Process engineering",
+   "role": "Process simulation/design and experimental work scaling CO2 electrolysis to first plant.",
+   "requirements": "MSc ChemE; 2+ yrs industrial process engineering; Aspen Plus/HYSYS; English.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Senior process development engineer at a carbon-electrolyzer startup moving from R&D to industrial piloting and first-of-a-kind plant. Splits time between Aspen Plus flowsheet simulation/design and hands-on testing, benchmarks technologies and steers supplier/engineering-partner studies. English is the daily working language; international team (17+ nationalities); 100% on-site in Paris.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.lever.co",
+   "url": "https://jobs.lever.co/Dioxycle/13264d46-04e7-41de-9385-6fb7ad94374c",
+   "tags": [
+    "CO2 utilisation",
+    "electrolysis",
+    "Aspen Plus",
+    "scale-up",
+    "startup"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Lever posting live (API returns it) with apply form; created 2026-11-19 (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "English"
   },
   {
    "id": "edf-group-process-engineer-la-defense",
@@ -717,10 +881,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Posted 13/11/2026; ad live with apply button (checked 2026-12-06)",
+   "statusNote": "Open. Posted 13/11/2026; ad live with apply button (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
+  },
+  {
+   "id": "eew-occupational-safety-specialist-neunkirchen",
+   "title": "Occupational Safety Specialist (Fachkraft für Arbeitssicherheit), Region South (m/f/d)",
+   "org": "EEW Energy from Waste",
+   "location": "Neunkirchen, Germany",
+   "type": "HSE / safety",
+   "role": "Occupational safety specialist advising and auditing several waste-to-energy plant sites in southern Germany.",
+   "requirements": "Safety engineer degree or DGUV V2 safety specialist; industrial experience; explosion protection; MS Office.",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Waste-to-energy (energy from waste) plants in Region South, based at Neunkirchen (66538). Duties: safety advice, site inspections, risk assessments, operating instructions, safety concepts, KPI tracking and authority liaison. High travel readiness across southern German sites required; full-time, unlimited contract, aimed at experienced professionals.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.eew-karriere.de",
+   "url": "https://www.eew-karriere.de/stellenangebote/detail/neunkirchen-fachkraft-fuer-arbeitssicherheit-mwd-region-sued/",
+   "tags": [
+    "waste-to-energy",
+    "occupational safety",
+    "explosion protection",
+    "multi-site"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed on EEW job board with 'Jetzt bewerben' apply option, 'zum nächstmöglichen Zeitpunkt' (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (implied; posting in German)"
   },
   {
    "id": "eew-occupational-safety-specialist-region-east-helmstedt",
@@ -743,10 +934,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on current EEW careers list (Berufserfahrene, unbefristet) with Jetzt bewerben; no date shown",
+   "statusNote": "Open. Live on current EEW careers list (Berufserfahrene, unbefristet) with Jetzt bewerben; no date shown (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in German)"
+  },
+  {
+   "id": "esb-safety-specialist-distributed-generation-dublin",
+   "title": "Safety Specialist, Distributed Generation",
+   "org": "ESB (Electricity Supply Board)",
+   "location": "Dublin, Ireland",
+   "type": "HSE / safety",
+   "role": "Safety management for ESB distributed generation assets: BESS, gas peakers, solar.",
+   "requirements": "5+ yrs H&S experience in utility/similar; Level 7 H&S qualification; driving licence.",
+   "paid": "€61,929 - €72,857 per annum",
+   "duration": "not stated",
+   "details": "Safety specialist in the Distributed Generation SHE team (ESB Generation and Trading) covering battery storage, synchronous condensers, flexible gas-fired plant and solar sites. Manages the safety management system and ISO 45001 compliance, leads incident investigations and safety training. Based in Dublin with hybrid working (min. 2 office days/week) and domestic site travel; right to work in Ireland required.",
+   "deadline": "2026-12-07",
+   "source": "Directory crawl → careers.esb.ie",
+   "url": "https://careers.esb.ie/job/ESB-Generation-and-Trading-Off-Safety-Specialist%2C-Distributed-Generation-D/1373792757/",
+   "tags": [
+    "power generation",
+    "BESS",
+    "ISO 45001",
+    "utility"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply now button live; posted 2026-11-21, closing date 7 Dec 2026 (closes today) (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "not stated (posting in English)"
   },
   {
    "id": "esseco-process-engineer-energy-production-trecate",
@@ -770,7 +988,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with application form; published 2026-08-28, modified 2026-10-12",
+   "statusNote": "Open. Live with application form; published 2026-08-28, modified 2026-10-12 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in Italian)"
@@ -797,7 +1015,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply now button; datePosted 2026-12-01",
+   "statusNote": "Open. Live with Apply now button; datePosted 2026-12-01 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -823,7 +1041,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Etex careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Etex careers (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -851,7 +1069,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Workday posting with apply; posted 2026-10-14",
+   "statusNote": "Open. Live Workday posting with apply; posted 2026-10-14 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Hungarian, English"
@@ -879,7 +1097,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Workday posting with apply; posted 2026-08-21",
+   "statusNote": "Open. Live Workday posting with apply; posted 2026-08-21 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "French, fluent English"
@@ -906,7 +1124,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Workday posting with JobPosting data; posted 2026-10-27",
+   "statusNote": "Open. Live Workday posting with JobPosting data; posted 2026-10-27 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Hungarian; English (intermediate, active)"
@@ -933,10 +1151,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Jetzt bewerben button; posted 2026-10-30",
+   "statusNote": "Open. Live with Jetzt bewerben button; posted 2026-10-30 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
+  },
+  {
+   "id": "flogas-health-safety-support-manager-united-kingdom",
+   "title": "Health & Safety Support Manager (Field Based)",
+   "org": "Flogas Britain (DCC Energy)",
+   "location": "Field-based, United Kingdom",
+   "type": "HSE / safety",
+   "role": "Regional HSE guidance, incident investigation and safety-culture leadership across LPG operations",
+   "requirements": "NEBOSH General or equivalent; HSE legislation, SMS knowledge; multi-site coaching experience; driving licence",
+   "paid": "£36,000 - £45,000 plus discretionary bonus",
+   "duration": "permanent",
+   "details": "Flogas Britain (part of DCC) is a major UK LPG supplier with distribution, production and manufacturing operations. The manager supports the Head of Occupational Health & Safety in implementing HSE management systems, advising regional management, leading monitoring of critical systems and incident root-cause investigations. Field-based with regular travel and overnight stays; years of experience not stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.dcc.ie",
+   "url": "https://careers.dcc.ie/flogasbritain/job/Field-Based-Health-&-Safety-Support-Manager/1436140233/",
+   "tags": [
+    "LPG",
+    "HSE management system",
+    "NEBOSH",
+    "multi-site"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Date posted 7 Dec 2026, 'Apply now' button live (checked 2026-12-07)",
+   "seniority": "Manager",
+   "topFit": false,
+   "language": "English"
   },
   {
    "id": "gas-safety-systems-engineer-cork",
@@ -961,9 +1206,36 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live page; closing date 4 January 2027; apply via recruit@gasnetworks.ie (ref GNI182)",
+   "statusNote": "Open. Live page; closing date 4 January 2027; apply via recruit@gasnetworks.ie (ref GNI182) (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
+   "language": "English"
+  },
+  {
+   "id": "gauss-fusion-nuclear-safety-engineer-munich",
+   "title": "Nuclear Safety Engineer",
+   "org": "Gauss Fusion GmbH",
+   "location": "Munich, Germany",
+   "type": "Process safety",
+   "role": "Coordinate nuclear safety and licensing for a stellarator fusion power plant design.",
+   "requirements": "Engineering degree; 10+ years nuclear safety; licensing, regulator interaction; accident/radiological analyses.",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Fusion power plant developer (stellarator, GIGA platform). Senior safety engineer defining nuclear safety activities, safety policy, site safety requirements, licensing documentation, accident and radiological studies and safety assessments; reports to Director of Engineering. Excellent English required.",
+   "deadline": "not stated",
+   "source": "Directory crawl → gauss.jobs.personio.com",
+   "url": "https://gauss.jobs.personio.com/job/2119881",
+   "tags": [
+    "fusion",
+    "nuclear safety",
+    "licensing",
+    "safety analysis"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live in Personio feed (created 2025-05-20) with 'Apply for this job' (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": true,
    "language": "English"
   },
   {
@@ -989,7 +1261,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Personio posting with apply button; published 2026-11-11",
+   "statusNote": "Open. Live Personio posting with apply button; published 2026-11-11 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English (professional working proficiency)"
@@ -1016,7 +1288,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live softgarden posting with online apply; posted 2026-11-14, validThrough 2028-11-14",
+   "statusNote": "Open. Live softgarden posting with online apply; posted 2026-11-14, validThrough 2028-11-14 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -1041,7 +1313,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "check",
-   "statusNote": "Listed on H2SITE site with no posting date or deadline; can't confirm it is current",
+   "statusNote": "Still listed on H2SITE site (published 2026-07-06, updated 2026-11-16) but no date/deadline or apply status; can't confirm open (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "not stated"
@@ -1069,7 +1341,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with 'Bewerbung starten' apply button; posted 2026-05-13, validThrough 2028-05-13 (older posting, still live)",
+   "statusNote": "Open. Live with 'Bewerbung starten' apply button; posted 2026-05-13, validThrough 2028-05-13 (older posting, still live) (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good), English (good)"
@@ -1096,7 +1368,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers, job ID 26104201 (checked 2026-12-06)",
+   "statusNote": "Open. Live on Henkel careers, job ID 26104201 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (Spanish an advantage)"
@@ -1122,7 +1394,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers, job ID 26096665 (checked 2026-12-06)",
+   "statusNote": "Open. Live on Henkel careers, job ID 26096665 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1150,7 +1422,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers, job ID 26100354 (checked 2026-12-06)",
+   "statusNote": "Open. Live on Henkel careers, job ID 26100354 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -1176,7 +1448,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers, job ID 26096833 (checked 2026-12-06)",
+   "statusNote": "Open. Live on Henkel careers, job ID 26096833 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Dutch and English"
@@ -1202,7 +1474,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Henkel careers (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "not stated (posting not in English)"
@@ -1229,10 +1501,64 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Henkel careers, job ID 26102447 (checked 2026-12-06); an aggregator copy said it expired 23.11, so apply soon",
+   "statusNote": "Open. Live on Henkel careers, job ID 26102447; an aggregator copy said it expired 23.11, so apply soon (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
+  },
+  {
+   "id": "hoganas-process-engineer-laufenburg",
+   "title": "Process Engineer (m/f/d)",
+   "org": "Höganäs",
+   "location": "Laufenburg, Germany",
+   "type": "Process engineering",
+   "role": "Develop and optimise metal-powder production processes; lead site energy team as energy manager.",
+   "requirements": "Process engineering degree/technician; several years' experience; spray drying, milling, particle measurement; Minitab, ERP.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Höganäs metal powder production site in Laufenburg. Duties: process development via value-stream and capacity analyses, mass balances, process projects from concept to commissioning, energy-efficiency improvements, leading the energy team and life cycle assessments. Very good German and good English required.",
+   "deadline": "2027-01-06",
+   "source": "Directory crawl → hoganas.wd3.myworkdayjobs.com",
+   "url": "https://hoganas.wd3.myworkdayjobs.com/Careers/job/Laufenburg/Process-Engineer--m-w-d-_JR1416",
+   "tags": [
+    "metal powder",
+    "spray drying",
+    "energy management",
+    "LCA"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page with Apply button, posted 30+ days ago, end date January 6, 2027 (29 days left) (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (very good), English (good)"
+  },
+  {
+   "id": "ikm-consultants-technical-safety-engineer-stavanger",
+   "title": "Technical Safety Engineer",
+   "org": "IKM Consultants",
+   "location": "Stavanger, Norway",
+   "type": "Process safety",
+   "role": "Technical safety on offshore projects: FSA/SIL, area classification, F&G/ESD, fire protection.",
+   "requirements": "BSc/MSc; solid NCS oil & gas experience; HAZOP/HAZID/LOPA/WHERA; NORSOK/PSA; Norwegian and English.",
+   "paid": "not stated",
+   "duration": "fixed-term (contract assignment 30/11/2026 to 31/01/2028)",
+   "details": "Consultancy assignment for an unnamed oil & gas client on the Norwegian Continental Shelf, FEED and early-study work preferred. Covers functional safety, SIL, area classification, F&G/ESD design, escape/evacuation, PFP/active fire protection, working- and external-environment assessments. Full-time; start 14.12.2026. The same client call-off is also advertised by Techconsult and Magnet.",
+   "deadline": "2026-12-10",
+   "source": "Job board → www.ikm.no",
+   "url": "https://www.ikm.no/ikm-consultants/stillinger/alle-ledige-stillinger/technical-safety-engineer-2",
+   "tags": [
+    "offshore",
+    "NCS",
+    "F&G/ESD",
+    "SIL"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 27.11.2026, application deadline 10.12.2026, 'Søk nå' button live (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Norwegian and English"
   },
   {
    "id": "ineratec-process-engineer-planning-and-design-of-chemi-karlsruhe",
@@ -1256,7 +1582,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Still listed on live INERATEC careers page and Personio page with apply button; datePosted 2026-02-20",
+   "statusNote": "Open. Still listed on live INERATEC careers page and Personio page with apply button; datePosted 2026-02-20 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (very good)"
@@ -1283,7 +1609,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Teamtailor page with apply form; originally posted 2026-01-13, updated 2026-10-19",
+   "statusNote": "Open. Live Teamtailor page with apply form; originally posted 2026-01-13, updated 2026-10-19 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Spanish; English medium/high; Basque valued"
@@ -1310,7 +1636,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-02",
+   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-02 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (fluent)"
@@ -1337,7 +1663,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-06-15, still accepting applications",
+   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-06-15, still accepting applications (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; negotiation-level English"
@@ -1364,7 +1690,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Workday posting with apply; posted ~2026-12-03; end date 2027-01-01",
+   "statusNote": "Open. Live Workday posting with apply; posted ~2026-12-03; end date 2027-01-01 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -1391,7 +1717,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Online bewerben button; datePosted 2026-11-23",
+   "statusNote": "Open. Live with Online bewerben button; datePosted 2026-11-23 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; business-fluent English (further language desirable)"
@@ -1418,7 +1744,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with apply button; posted 2026-11-17, apply by 2026-12-20",
+   "statusNote": "Open. Live with apply button; posted 2026-11-17, apply by 2026-12-20 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Swedish, English"
@@ -1445,7 +1771,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with apply form; posted 2026-11-17, apply by 2026-12-20",
+   "statusNote": "Open. Live with apply form; posted 2026-11-17, apply by 2026-12-20 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Swedish and English"
@@ -1471,7 +1797,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Softgarden (checked 2026-12-06)",
+   "statusNote": "Open. Live on Softgarden (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "German and English"
@@ -1498,7 +1824,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on SmartRecruiters (API active=true) with apply button; released 2026-11-26",
+   "statusNote": "Open. Live on SmartRecruiters (API active=true) with apply button; released 2026-11-26 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Polish, English (communicative)"
@@ -1525,7 +1851,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Listed on live LEAG Clean Power careers page with apply button; datePosted 2025-12-17, validThrough 2026-12-31",
+   "statusNote": "Open. Listed on live LEAG Clean Power careers page with apply button; datePosted 2025-12-17, validThrough 2026-12-31 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -1553,7 +1879,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live SmartRecruiters page with I'm interested/apply button; posted 2026-10-27",
+   "statusNote": "Open. Live SmartRecruiters page with I'm interested/apply button; posted 2026-10-27 (checked 2026-12-07)",
    "seniority": "Principal",
    "topFit": false,
    "language": "English"
@@ -1579,11 +1905,65 @@
     "Romania"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Live page with Apply now link (mingle.ro), Start date immediately; JSON-LD JobPosting present",
+   "status": "check",
+   "statusNote": "Marquardt careers page is behind a JavaScript bot check; could not confirm the ad is still live (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Romanian (local legislation/authorities), good English"
+  },
+  {
+   "id": "mcg-engineering-head-process-safety-seveso-lyon",
+   "title": "Head of Process Safety Department – Seveso Site (Lyon area)",
+   "org": "MCG Engineering (recruiting for an unnamed industrial client)",
+   "location": "Lyon, France",
+   "type": "Process safety",
+   "role": "Manage 10-person safety department; lead process safety and hazard studies at upper-tier Seveso site.",
+   "requirements": "Chemical/process engineering degree; 10+ years process safety at upper-tier Seveso site; leadership; ISO 9001/14001.",
+   "paid": "EUR 60k-70k/year + benefits",
+   "duration": "permanent",
+   "details": "Large upper-tier Seveso production site of a world-leading client, reporting to the HSEQ manager. Manages budget and team, oversees process safety and hazard studies, shutdown/worksite safety, prevention and emergency plans; interfaces with DREAL/UIC and the health and safety committee. French-language posting.",
+   "deadline": "not stated",
+   "source": "Job board → www.mcg-engineering.com",
+   "url": "https://www.mcg-engineering.com/offres-emploi/responsable-service-securite-des-procedes-site-seveso-lyonnais-f-h-104.html",
+   "tags": [
+    "Seveso",
+    "process safety",
+    "management",
+    "chemicals"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Still listed in MCG's current job listing (page 24) with Postuler button; no posting date shown (checked 2026-12-07)",
+   "seniority": "Head",
+   "topFit": false,
+   "language": "French"
+  },
+  {
+   "id": "mcg-engineering-process-safety-environment-engineer-bouches-du-rhone",
+   "title": "Process Safety and Environment Engineer – Seveso Site",
+   "org": "MCG Engineering (recruiting for an unnamed industrial client)",
+   "location": "Bouches-du-Rhône, France",
+   "type": "Process safety",
+   "role": "Process-risk prevention, hazard studies and environmental compliance at a Seveso site.",
+   "requirements": "Chemical/HSE engineering degree; 5+ years process or safety, ideally heavy industry ICPE/Seveso.",
+   "paid": "EUR 55k-65k/year",
+   "duration": "permanent",
+   "details": "Newly created position at a Seveso site (unnamed client), reporting to the HSE manager. Runs risk-analysis methods, ATEX zoning and safety-loop reliability calculations; maintains hazard studies (études de dangers) and permit files; handles ICPE regulatory monitoring, DREAL inspections and environmental reporting. French-language posting.",
+   "deadline": "not stated",
+   "source": "Job board → www.mcg-engineering.com",
+   "url": "https://www.mcg-engineering.com/offres-emploi/ingenieur-securite-des-procedes-et-environnement-site-seveso-f-h-66.html",
+   "tags": [
+    "Seveso",
+    "ATEX",
+    "hazard study",
+    "chemicals"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Still listed in MCG's current job listing (page 32) with Postuler button; no posting date shown (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "French"
   },
   {
    "id": "messer-sheq-specialist-milan",
@@ -1607,7 +1987,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Teamtailor page with apply form; published 2026-11-24, modified 2026-12-02",
+   "statusNote": "Open. Live Teamtailor page with apply form; published 2026-11-24, modified 2026-12-02 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Italian (implied by Italian regulations); professional English"
@@ -1634,7 +2014,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Listed in live Montanhydraulik job market with working application form; no posting date shown",
+   "statusNote": "Open. Listed in live Montanhydraulik job market with working application form; no posting date shown (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good); English (good)"
@@ -1662,7 +2042,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Teamtailor page live with apply form (closed Nel jobs return 410); datePosted 2026-04-24, no deadline",
+   "statusNote": "Open. Teamtailor page live with apply form (closed Nel jobs return 410); datePosted 2026-04-24, no deadline (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (Norwegian an advantage)"
@@ -1689,10 +2069,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Jetzt bewerben button; datePosted 2026-11-23",
+   "statusNote": "Open. Live with Jetzt bewerben button; datePosted 2026-11-23 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; good English (written and spoken)"
+  },
+  {
+   "id": "nscale-hse-site-coordinator-glomfjord",
+   "title": "HSE Site Coordinator, Glomfjord",
+   "org": "Nscale",
+   "location": "Glomfjord, Norway",
+   "type": "HSE / safety",
+   "role": "On-site HSE coordination for AI data centre: compliance, audits, investigations, training.",
+   "requirements": "5+ yrs HSE experience, ideally heavy industry; NEBOSH/IOSH; fluent Norwegian.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "HSE Coordinator at Nscale's Glomfjord AI data centre, a high-voltage mission-critical environment. Ensures compliance with Norwegian Working Environment Act, FSE and ISO 45001/14001, runs audits, LOTO governance, inductions and incident investigations in EcoOnline. On-site role in Glomfjord with occasional travel; fluent Norwegian required.",
+   "deadline": "not stated",
+   "source": "Directory crawl → job-boards.eu.greenhouse.io",
+   "url": "https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4979310101",
+   "tags": [
+    "data centre",
+    "ISO 45001",
+    "LOTO",
+    "Norway"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Greenhouse posting live with Apply form (API 200); published 2026-09-17 (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Norwegian (fluent) and English"
   },
   {
    "id": "ok-job-ingenieur-securite-industrielle-la-chaux-de-fonds",
@@ -1714,7 +2121,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Posted 04 Dec 2026 on jobup.ch",
+   "statusNote": "Open. Posted 04 Dec 2026 on jobup.ch (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -1739,10 +2146,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Perstorp careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Perstorp careers (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Dutch and English"
+  },
+  {
+   "id": "pm-group-senior-process-engineer-dublin",
+   "title": "Senior Process Engineer",
+   "org": "PM Group",
+   "location": "Dublin, Ireland",
+   "type": "Process engineering",
+   "role": "Lead process design for (bio)pharma projects from concept to detailed design; mentor team.",
+   "requirements": "Chemical/process degree; significant pharma design experience; 7+ years API design/operation an advantage.",
+   "paid": "not stated",
+   "duration": "permanent or contract",
+   "details": "Engineering/project-delivery firm working largely on biopharmaceutical and pharmaceutical facilities. Coordinates the process design team, PFDs/P&IDs, hydraulic and relief-device sizing, and leads technical and safety reviews. Hybrid; posting in English.",
+   "deadline": "not stated",
+   "source": "Job board → careers.pmgroup-global.com",
+   "url": "https://careers.pmgroup-global.com/careers/jobs/12894",
+   "tags": [
+    "pharma",
+    "EPCM",
+    "process design",
+    "relief sizing"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Req 12894 posted 2026-10-06, listed in live search with Apply button (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "primetals-process-engineer-technology-willstaett",
@@ -1765,7 +2199,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on MHI careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on MHI careers (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -1791,8 +2225,8 @@
     "contract"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 05 Dec 2026 on The Chemical Engineer job board",
+   "status": "check",
+   "statusNote": "jobs.thechemicalengineer.com blocks automated access (403); posted 1-5 Dec 2026 so likely still open, but not re-confirmed (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1818,8 +2252,8 @@
     "LOPA"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 05 Dec 2026 on The Chemical Engineer job board",
+   "status": "check",
+   "statusNote": "jobs.thechemicalengineer.com blocks automated access (403); posted 1-5 Dec 2026 so likely still open, but not re-confirmed (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -1845,8 +2279,8 @@
     "contract"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 01 Dec 2026 on The Chemical Engineer job board",
+   "status": "check",
+   "statusNote": "jobs.thechemicalengineer.com blocks automated access (403); posted 1-5 Dec 2026 so likely still open, but not re-confirmed (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1871,11 +2305,38 @@
     "process optimisation"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 05 Dec 2026 on The Chemical Engineer job board",
+   "status": "check",
+   "statusNote": "jobs.thechemicalengineer.com blocks automated access (403); posted 1-5 Dec 2026 so likely still open, but not re-confirmed (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
+  },
+  {
+   "id": "reverion-process-engineer-bop-eresing",
+   "title": "Process Engineer Balance of Plant (d/f/m)",
+   "org": "Reverion GmbH",
+   "location": "Eresing, Germany",
+   "type": "Process engineering",
+   "role": "Design BoP systems (compressed air, cooling water, chilling) for reversible fuel-cell power plants.",
+   "requirements": "MSc mechanical/process engineering; component design, cooling circuits, test-rig experience; German C1.",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Reversible solid-oxide power plants running on biogas/hydrogen. Duties: sizing compressed air, cooling and chilling systems, testing blowers/compressors/heat exchangers, scale-up, technical responsibility through commissioning, HAZOP and P&ID input, hands-on test-stand work. Full-time permanent.",
+   "deadline": "not stated",
+   "source": "Directory crawl → reverion.jobs.personio.de",
+   "url": "https://reverion.jobs.personio.de/job/1786070",
+   "tags": [
+    "fuel cells",
+    "balance of plant",
+    "HAZOP",
+    "hydrogen"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live in Personio feed (created 2024-10-21) with 'Auf diese Stelle bewerben' (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (C1), English (good)"
   },
   {
    "id": "reverion-prozessingenieur-inbetriebnahme-eresing",
@@ -1898,7 +2359,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Personio (checked 2026-12-06)",
+   "statusNote": "Open. Live on Personio (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -1924,7 +2385,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Personio (checked 2026-12-06)",
+   "statusNote": "Open. Live on Personio (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "German and English (C1)"
@@ -1951,7 +2412,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live posting with apply; datePosted 2026-12-06",
+   "statusNote": "Open. Live posting with apply; datePosted 2026-12-06 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "not stated (English posting)"
@@ -1977,7 +2438,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on RKW jobfinder (checked 2026-12-06)",
+   "statusNote": "Open. Live on RKW jobfinder (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (German/French an advantage)"
@@ -2004,7 +2465,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply online button; posted 2026-11-19; start date 2027-01-01",
+   "statusNote": "Open. Live with Apply online button; posted 2026-11-19; start date 2027-01-01 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (posting in German)"
@@ -2031,10 +2492,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with 'Apply online' button; posted 2026-08-20, start immediately",
+   "statusNote": "Open. Live with 'Apply online' button; posted 2026-08-20, start immediately (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German (posting in German; not explicitly stated)"
+  },
+  {
+   "id": "rowa-bd-ehs-environmental-specialist-kelberg",
+   "title": "EHS & Environmental Protection Specialist (m/f/d) – Focus ISO 14001 & Sustainability – Full/Part-time",
+   "org": "Rowa Automatisierungssysteme (BD)",
+   "location": "Kelberg, Germany",
+   "type": "HSE / safety",
+   "role": "Run site ISO 14001 environmental management and support safety and health programme.",
+   "requirements": "not stated (no qualification section in posting); ISO 14001, risk assessments, EHS audits.",
+   "paid": "€58,500–89,250 per year",
+   "duration": "not stated",
+   "details": "BD (Becton Dickinson) medtech site at Kelberg (Rowa pharmacy automation). Duties: ISO 14001 implementation, environmental aspects and KPIs, audits and inspections, incident investigation, risk assessments, BBS, EHS training and emergency drills, up to 10% facilities support. On-site; full- or part-time.",
+   "deadline": "not stated",
+   "source": "Directory crawl → bdx.wd1.myworkdayjobs.com",
+   "url": "https://bdx.wd1.myworkdayjobs.com/de-DE/EXTERNAL_CAREER_SITE_GERMANY/job/DEU-Kelberg---Rowastrasse/EHS-Specialist-mit-Schwerpunkt-Umweltmanagement_R-559702",
+   "tags": [
+    "medtech",
+    "ISO 14001",
+    "EHS",
+    "environmental"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page with 'Bewerben' button, posted 26 days ago (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (implied; posting in German)"
   },
   {
    "id": "saab-head-of-safety-health-and-environment-karlskoga",
@@ -2058,7 +2546,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button; closing date 9 December 2026",
+   "statusNote": "Open. Live with Apply button; closing date 9 December 2026 (checked 2026-12-07)",
    "seniority": "Head",
    "topFit": false,
    "language": "Swedish and English (very good)"
@@ -2085,7 +2573,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button; closing date 13 December 2026",
+   "statusNote": "Open. Live with Apply button; closing date 13 December 2026 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Swedish and English (good, spoken and written)"
@@ -2112,7 +2600,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with apply button; closing date 2 January 2027",
+   "statusNote": "Open. Live with apply button; closing date 2 January 2027 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English"
@@ -2139,7 +2627,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Online bewerben button; datePosted 2026-02-05, JSON-LD validThrough 2026-12-31",
+   "statusNote": "Open. Live with Online bewerben button; datePosted 2026-02-05, JSON-LD validThrough 2026-12-31 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -2165,7 +2653,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on cv.lv (checked 2026-12-06)",
+   "statusNote": "Open. Live on cv.lv (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -2192,7 +2680,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with 'Apply here'; posted 2026-11-23, closing 2026-12-07",
+   "statusNote": "Open. Live with 'Apply here'; posted 2026-11-23, closing 2026-12-07 (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
@@ -2218,7 +2706,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on SFC careers page (checked 2026-12-06)",
+   "statusNote": "Open. Live on SFC careers page (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (both C1)"
@@ -2245,7 +2733,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-27",
+   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-27 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -2272,7 +2760,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-27",
+   "statusNote": "Open. Workday API posted=true, canApply=true; posted 2026-11-27 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -2300,10 +2788,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Listed on SkyNRG's Ashby job board (isListed true, published 2026-11-06); arbeitnow apply link redirects there",
+   "statusNote": "Open. Listed on SkyNRG's Ashby job board (isListed true, published 2026-11-06); arbeitnow apply link redirects there (checked 2026-12-07)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
+  },
+  {
+   "id": "solarge-process-engineer-post-lamination-weert",
+   "title": "Process Engineer – Post-Lamination",
+   "org": "Solarge International BV",
+   "location": "Weert, Netherlands",
+   "type": "Process engineering",
+   "role": "Own post-lamination process for lightweight plastic PV modules; improve yield, OEE, quality.",
+   "requirements": "BSc/MSc engineering; 2-4 years process engineering in manufacturing; RCA, DOE, FMEA, SPC.",
+   "paid": "€3,750–5,000 gross per month",
+   "duration": "not stated",
+   "details": "Solar PV module factory producing full-plastic lightweight modules. Owns edge trimming/sealing, junction-box bonding, curing, EL inspection, testing and packaging processes; leads new equipment ramp-up and trains operators. Fluent English required; must be eligible to work in NL, no visa sponsorship. City not stated in the posting itself; Weert is the site given in Solarge's other vacancies.",
+   "deadline": "not stated",
+   "source": "Directory crawl → solarge.com",
+   "url": "https://solarge.com/nieuws/vacatures/process-engineer-post-lamination/",
+   "tags": [
+    "solar PV",
+    "manufacturing",
+    "OEE",
+    "FMEA"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 8 July 2026, still listed on Werken bij page with online application form (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English (fluent); Dutch an advantage"
   },
   {
    "id": "stegra-health-safety-manager-boden",
@@ -2326,7 +2841,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Stegra careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Stegra careers (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Swedish and English (both required)"
@@ -2353,7 +2868,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Teamtailor page with Apply button; published 2026-04-13, updated 2026-08-24",
+   "statusNote": "Open. Live Teamtailor page with Apply button; published 2026-04-13, updated 2026-08-24 (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in Swedish; Swedish legislation knowledge required)"
@@ -2379,7 +2894,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Stegra careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Stegra careers (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -2406,10 +2921,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Symbio careers (checked 2026-12-06)",
+   "statusNote": "Open. Live on Symbio careers (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
+  },
+  {
+   "id": "syngenta-hse-manager-muttenz",
+   "title": "HSE Manager",
+   "org": "Syngenta Crop Protection",
+   "location": "Muttenz, Switzerland",
+   "type": "HSE / safety",
+   "role": "Lead all HSE at a chemical production site, including process safety and emergency organisation.",
+   "requirements": "Chem/chem-eng degree plus safety specialist qualification; 5+ years chemical production; very good German and English.",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Lead HSE role at a Syngenta chemical production site (Seveso/Störfallverordnung). Owns the site HSE management system, compliance with Swiss EHS law and SUVA, environmental reporting, risk management (process safety, explosion and fire protection), leads a team of safety and training specialists, and runs site emergency organisation. Member of the site leadership team.",
+   "deadline": "not stated",
+   "source": "Job board → jobs.syngenta.com",
+   "url": "https://jobs.syngenta.com/job/744000145519334",
+   "tags": [
+    "agrochemicals",
+    "Seveso",
+    "process safety",
+    "HSE management"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. SmartRecruiters API shows active=true, released 2026-08-25, Apply link live (checked 2026-12-07)",
+   "seniority": "Manager",
+   "topFit": false,
+   "language": "German and English"
   },
   {
    "id": "tata-steel-process-safety-engineer-shotton",
@@ -2432,11 +2974,119 @@
     "UK"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 04-05 Dec 2026 on The Chemical Engineer job board",
+   "status": "check",
+   "statusNote": "jobs.thechemicalengineer.com blocks automated access (403); posted 1-5 Dec 2026 so likely still open, but not re-confirmed (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
+  },
+  {
+   "id": "techconsult-technical-safety-senior-principal-engineer-sandnes",
+   "title": "Technical Safety - Senior / Principal Engineer",
+   "org": "Techconsult AS",
+   "location": "Sandnes, Norway",
+   "type": "Process safety",
+   "role": "Senior/principal technical safety engineering for an oil & gas client (FSA, SIL, F&G/ESD).",
+   "requirements": "BSc/MSc; NCS oil & gas experience; HAZOP/HAZID/LOPA/WHERA; NORSOK/PSA standards; Norwegian and English.",
+   "paid": "not stated (competitive salary)",
+   "duration": "fixed-term (project, start 30.11.2026, end 31.01.2028)",
+   "details": "Project-based consultancy role (ref. 28602) for an unnamed client; listed location Sandnes, workplace Stavanger. Covers functional safety, SIL, area classification, F&G/ESD, escape routes, passive/active fire protection, working- and external-environment studies. The original Bergen lead URL is gone (404); this is Techconsult's current technical safety posting. It matches lead 11 (title and Sandnes location); the 'Energy AS' name in that lead could not be tied to an employer site.",
+   "deadline": "not stated",
+   "source": "Job board → techconsult.no",
+   "url": "https://techconsult.no/en/jobs/technical-safety-senior-principal-engineer/",
+   "tags": [
+    "offshore",
+    "NCS",
+    "technical safety",
+    "SIL"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed on Techconsult's current vacancies page; application deadline 'ASAP', candidates considered on a rolling basis; Apply button live (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "Norwegian and English"
+  },
+  {
+   "id": "technip-energies-process-engineer-lead-barcelona",
+   "title": "Process Engineer Lead",
+   "org": "Technip Energies",
+   "location": "Barcelona, Spain",
+   "type": "Process engineering",
+   "role": "Lead process engineering teams on domestic and international EPC/FEED projects.",
+   "requirements": "Chemical engineering degree; 10+ years industrial process engineering; team leadership; EPC/FEED/detailed engineering.",
+   "paid": "not stated (according to qualifications and experience)",
+   "duration": "not stated",
+   "details": "EPC/engineering centre serving oil & gas, chemicals, petrochemicals, hydrogen and biofuels. Leads/reviews PFDs, P&IDs, heat and mass balances, datasheets; participates in HAZID/HAZOP/SIL/LOPA; mentors junior engineers. Flexible hours, 2 days telework; applicants must be legally able to work in Spain. Note: the Tarragona 'Process Lead Engineer' lead was not found; this is T.EN Spain's current equivalent posting.",
+   "deadline": "2026-12-31",
+   "source": "Job board → careers.hr.technipenergies.com",
+   "url": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16486",
+   "tags": [
+    "EPC",
+    "FEED",
+    "HAZOP",
+    "energy transition"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-11-17, apply before 2026-12-31, Apply button live (checked 2026-12-07)",
+   "seniority": "Lead",
+   "topFit": true,
+   "language": "not stated"
+  },
+  {
+   "id": "teoxane-industrialization-process-engineer-geneva",
+   "title": "Industrialization and Process Engineer",
+   "org": "Teoxane SA",
+   "location": "Geneva, Switzerland",
+   "type": "Process engineering",
+   "role": "Process validation, continued process verification and industrialization for hyaluronic-acid dermal filler manufacturing.",
+   "requirements": "Advanced life-science/pharmacy degree (PhD/MD/PharmD); 5+ years similar role; CPV, validation, CAPA.",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Medical-device/pharma manufacturing of hyaluronic acid-based dermal fillers in Geneva. Duties: CPV programmes, process validation, root-cause investigations, CAPA/change control, technology transfer and regulatory content (MDR, PMA). Fluent French required, intermediate English. Note: the crawler labelled this URL as Metalor Technologies, but the posting is by Teoxane SA.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.jobup.ch",
+   "url": "https://teoxane-sa.contactrh.com/jobs/5040/44609083",
+   "tags": [
+    "medical device",
+    "pharma",
+    "process validation",
+    "CPV"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Employer posting dated Dec 2, 2026 with 'Apply now'; jobup.ch listing dated 05.12.2026, 100%, unlimited (checked 2026-12-07)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "French (C1-C2), English (B1-B2)"
+  },
+  {
+   "id": "thyssenkrupp-nucera-senior-process-engineer-milan",
+   "title": "Senior Process Engineer",
+   "org": "thyssenkrupp nucera Italy Srl",
+   "location": "Milan, Italy",
+   "type": "Process engineering",
+   "role": "Basic engineering, equipment procurement follow-up, and plant commissioning for electrochemical/hydrogen plants.",
+   "requirements": "Chemical engineering degree; 10+ years as process engineer in chemical-industry engineering companies; good English.",
+   "paid": "EUR 50k-55k gross/year (14 instalments, CCNL Metalmeccanico)",
+   "duration": "permanent",
+   "details": "Engineering and supply of green-hydrogen electrolysis and chlor-alkali plants. Duties: basic engineering documentation, technical procurement follow-up, commissioning/start-up at customer sites, sales and PM support. International, multinational teams; travel outside Europe required. Hybrid. Note: the original lead (job 972128) is closed; this is the current re-posting (job 975143).",
+   "deadline": "not stated",
+   "source": "Job board → jobs.thyssenkrupp.com",
+   "url": "https://jobs.thyssenkrupp.com/en/job/Senior-Process-Engineer-Milan/975143",
+   "tags": [
+    "green hydrogen",
+    "electrolysis",
+    "chlor-alkali",
+    "commissioning"
+   ],
+   "found": "2026-12-07T08:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-11-01, 'Ongoing recruitment', Apply now button live (checked 2026-12-07)",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English (good spoken and written)"
   },
   {
    "id": "timac-international-industrial-process-engineer-saint-malo",
@@ -2460,7 +3110,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on Roullier careers with apply button; published 2026-09-01, listed on current vacancies page",
+   "statusNote": "Open. Live on Roullier careers with apply button; published 2026-09-01, listed on current vacancies page (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "French, English (fluent required)"
@@ -2487,7 +3137,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on Roullier careers with apply button; published 2026-09-11, listed on current vacancies page",
+   "statusNote": "Open. Live on Roullier careers with apply button; published 2026-09-11, listed on current vacancies page (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -2514,7 +3164,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply to the offer button; published 2026-10-21",
+   "statusNote": "Open. Live with Apply to the offer button; published 2026-10-21 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French"
@@ -2541,7 +3191,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with 'I'm interested' apply; posted 2026-12-02, validThrough 2026-12-20",
+   "statusNote": "Open. Live with 'I'm interested' apply; posted 2026-12-02, validThrough 2026-12-20 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -2569,7 +3219,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live page with 'Apply for this job' button; posted 2026-09-17",
+   "statusNote": "Open. Live page with 'Apply for this job' button; posted 2026-09-17 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -2596,7 +3246,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workable API state 'published'; published 2026-10-28; apply page live",
+   "statusNote": "Open. Workable API state 'published'; published 2026-10-28; apply page live (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -2623,7 +3273,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on Verbio HRworks job portal with Bewerben button; no date shown",
+   "statusNote": "Open. Live on Verbio HRworks job portal with Bewerben button; no date shown (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": true,
    "language": "German and English (good to very good)"
@@ -2650,7 +3300,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live Teamtailor posting with Apply now; datePosted 2026-06-26, still listed on vianode.com",
+   "statusNote": "Open. Live Teamtailor posting with Apply now; datePosted 2026-06-26, still listed on vianode.com (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Norwegian (absolute requirement, written and spoken); good English"
@@ -2677,7 +3327,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live with apply button; posted 2026-12-04; application window at least 14 days from posting",
+   "statusNote": "Open. Live with apply button; posted 2026-12-04; application window at least 14 days from posting (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German, good English"
@@ -2703,7 +3353,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on VTTI site (checked 2026-12-06)",
+   "statusNote": "Open. Live on VTTI site (checked 2026-12-07)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English"
@@ -2730,7 +3380,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Personio (checked 2026-12-06)",
+   "statusNote": "Open. Live on Personio (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (posting in German)"
@@ -2757,7 +3407,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Closing date 2026-12-11",
+   "statusNote": "Open. Closing date 2026-12-11 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -2784,7 +3434,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live page with Apply button; closing date 22 December 2026; ref HOL00649",
+   "statusNote": "Open. Live page with Apply button; closing date 22 December 2026; ref HOL00649 (checked 2026-12-07)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -2811,7 +3461,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live page with Apply button; closing date 08 December 2026 (imminent); ref HOL00655",
+   "statusNote": "Open. Live page with Apply button; closing date 08 December 2026 (imminent); ref HOL00655 (checked 2026-12-07)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
