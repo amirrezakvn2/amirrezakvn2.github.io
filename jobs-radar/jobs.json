@@ -1,6 +1,215 @@
 {
- "updated": "2026-12-06T14:50:51+00:00",
+ "updated": "2026-12-07T02:50:50+00:00",
  "jobs": [
+  {
+   "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
+   "title": "Intern Project Coordination Heat Pumps (m/f/d) - Berlin / Remote",
+   "org": "1KOMMA5° GmbH",
+   "location": "Berlin, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Coordinate heat-pump installation scheduling, partner coordination and project data upkeep.",
+   "requirements": "Current university studies (e.g. industrial engineering, business); structured, organised; 3-6 months.",
+   "paid": "not stated",
+   "duration": "Min. 3 months, ideally 6 months, full-time (mandatory internship welcome)",
+   "details": "German-language posting at a cleantech company building a virtual power plant (Heartbeat AI) linking PV, storage, heat pumps and EV chargers. Open to current university students; Berlin office or remote. Operational coordination role rather than engineering design, but gives hands-on exposure to residential heat-pump rollout relevant to an energy-engineering MSc.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2743822",
+   "tags": [
+    "heat pumps",
+    "project coordination",
+    "Berlin/remote",
+    "German"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-m-f-d-energy-industry-grid-re-2027",
+   "title": "Working Student (m/f/d) - Energy Industry / Grid Registration - Remote",
+   "org": "1KOMMA5° GmbH",
+   "location": "Remote, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Handle grid-connection registrations with DSOs, data management and process optimisation.",
+   "requirements": "Enrolled at German university, any subject; analytical; German C1 required; 15-20 h/week.",
+   "paid": "not stated",
+   "duration": "not stated (15-20 h/week)",
+   "details": "German-language posting requiring at least C1 German; remote. Part of the Grid Registration team handling grid registrations of customer PV/energy systems with network operators, plus data and workflow automation. Gives insight into German energy-industry processes relevant to an energy-engineering MSc student.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/1762304",
+   "tags": [
+    "grid registration",
+    "energy industry",
+    "remote",
+    "German C1"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-m-f-d-project-management-for-2027",
+   "title": "Working Student (m/f/d) Project Management for Large New Energy Projects - Remote - 1KOMMA5° Commercial, Industrial & Public Solutions",
+   "org": "1KOMMA5° GmbH",
+   "location": "Remote (Berlin/Hamburg/Munich), Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support PM of commercial PV/storage/charging projects: documentation, BoM, delivery tracking.",
+   "requirements": "Enrolled at German university; industrial/electrical engineering, renewables or similar; 15-20 h/week.",
+   "paid": "not stated",
+   "duration": "not stated (15-20 h/week)",
+   "details": "German-language posting; fully remote employment (offices in Berlin, Hamburg, Munich). Supports project management of commercial, industrial and public New Energy infrastructure (PV, storage, charging, energy management). Renewable-energy and engineering students are explicitly targeted, a good fit for an energy-engineering MSc with mechanical background.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2658511",
+   "tags": [
+    "PV & storage",
+    "project management",
+    "remote",
+    "C&I"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-m-f-d-technical-field-service-2027",
+   "title": "Working Student (m/f/d) Technical Field Service for Photovoltaics & Energy Systems - 1KOMMA5° Munich",
+   "org": "1KOMMA5° GmbH",
+   "location": "Munich, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "On-site technical surveys of PV/energy systems, documentation and feasibility support.",
+   "requirements": "Enrolled student; 15-20 h/week for one year; driving licence B; very good German.",
+   "paid": "not stated",
+   "duration": "1 year, 15-20 h/week",
+   "details": "German-language posting requiring very good German and a class B driving licence; based in Munich. Supports sales with on-site technical assessment of PV, storage and heat-pump systems, building documentation and feasibility analyses. Practical, hands-on renewable-systems role suiting an energy-engineering student with mechanical background.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2391562",
+   "tags": [
+    "photovoltaics",
+    "field service",
+    "Munich",
+    "German"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-m-f-d-technical-planning-phot-2027",
+   "title": "Working Student (m/f/d) Technical Planning Photovoltaics - 1KOMMA5° Handwerk - Remote",
+   "org": "1KOMMA5° GmbH",
+   "location": "Remote, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Plan and visualise PV systems in design software; prepare customer offers.",
+   "requirements": "Enrolled at German university; renewables/engineering studies; Office skills; fluent German (C-level).",
+   "paid": "not stated",
+   "duration": "not stated (15-20 h/week)",
+   "details": "German-language posting requiring fluent (C-level) German; remote. Technical PV system planning with design software and offer preparation within 1KOMMA5°'s installation network. Directly relevant to renewable-energy engineering, suiting an energy-engineering MSc student with mechanical BSc.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/1624993",
+   "tags": [
+    "photovoltaics",
+    "technical planning",
+    "remote",
+    "German"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-process-operations-energy-m-f-2027",
+   "title": "Working Student Process & Operations - Energy (m/f/d)",
+   "org": "1KOMMA5° GmbH",
+   "location": "Berlin, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Market-communication clearing for dynamic electricity tariff; process optimisation toward automation.",
+   "requirements": "Enrolled at German university for 2+ semesters; fluent German; 15-20 h/week.",
+   "paid": "not stated",
+   "duration": "At least two more semesters, 15-20 h/week (up to 40 in breaks)",
+   "details": "German-language posting requiring fluent German; Berlin preferred, also Hamburg, Munich or remote. Energy Team within 1KOMMA5° Heartbeat tech unit, working on the dynamic tariff Dynamic Pulse and German energy-market communication with DSOs and suppliers. Gives an energy-engineering MSc student exposure to electricity-market operations and process automation.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2376808",
+   "tags": [
+    "energy market",
+    "dynamic tariff",
+    "process automation",
+    "German"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "1komma5-gmbh-working-student-project-coordination-heat-pum-2027",
+   "title": "Working Student Project Coordination Heat Pumps (m/f/d) - Berlin / Remote",
+   "org": "1KOMMA5° GmbH",
+   "location": "Berlin, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support heat-pump project coordination: site scheduling, partner liaison, data quality.",
+   "requirements": "Enrolled student (e.g. industrial engineering, business, logistics); organised; min. 3 months.",
+   "paid": "not stated",
+   "duration": "Min. 3 months, ideally 6 months (full- or part-time)",
+   "details": "German-language posting; Berlin office or remote. Working-student version of the heat-pump project coordination role at 1KOMMA5°, a cleantech firm running an AI-based virtual power plant. Coordination-focused rather than technical design, but offers practical insight into heat-pump deployment for an energy-engineering MSc student.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2761994",
+   "tags": [
+    "heat pumps",
+    "project coordination",
+    "working student",
+    "German"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio job page live with 'Auf diese Stelle bewerben' apply button; no deadline stated (checked 2026-12-07)."
+  },
   {
    "id": "1komma5-intern-technical-planning-heat-pumps",
    "title": "Intern (m/f/d) Technical Planning Heat Pumps - Remote, Munich, Berlin, Hamburg",
@@ -299,7 +508,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. AAU vacancy page live with Apply; deadline 11 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. AAU page: deadline 11 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "aegis-msca-dn-2027",
@@ -475,7 +684,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. Cambridge jobs page live; closing date 15 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. Cambridge page: closing date 15 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "cambridge-msca-thermoacoustic-data-assimilation-2027",
@@ -507,7 +716,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Cambridge jobs page live, published 18 Nov 2026, closing date 31 December 2026 (checked 2026-12-06)"
+   "statusNote": "Open. Cambridge page: closing date 31 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "clarios-intern-ai-digital-transformation-2026",
@@ -539,6 +748,36 @@
    "statusNote": "Open. Page live with 'Apply Now' button, no deadline given (checked 2026-12-06)"
   },
   {
+   "id": "cnrs-at-institut-pho-cnrs-internship-in-situ-optoelectronic-charac-2027",
+   "title": "CNRS Internship - In-Situ Optoelectronic Characterization of Aging in Thin Film Solar Cells (M/F)",
+   "org": "CNRS at Institut Photovoltaïque d'Île-de-France (IPVF)",
+   "location": "Palaiseau, France",
+   "type": "Internship",
+   "cats": [
+    "renew",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Run climate-chamber aging tests on thin-film solar cells with PL/IV monitoring; model degradation.",
+   "requirements": "Master 1 in physics/engineering/chemistry; semiconductor physics, materials, Python; advanced English.",
+   "paid": "not stated",
+   "duration": "4 months from March 2027",
+   "details": "English-language posting for a Master 1-level internship under a CNRS internship agreement at IPVF. Focus on photovoltaic degradation (reliability/condition tracking of solar cells) with Python-based data analysis of time-series PL and IV measurements. Fits a renewable-energy MSc student, though it leans towards semiconductor physics and lab work.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.ipvf.fr",
+   "url": "https://www.ipvf.fr/en/emploi/cnrs-stage-in-situ-optoelectronic-characterization-of-aging-in-thin-film-solar-cells-h-f/",
+   "tags": [
+    "photovoltaics",
+    "degradation",
+    "lab internship",
+    "France"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 18/11/2026 and listed on IPVF recruitment page; apply by email to contacts given (checked 2026-12-07)."
+  },
+  {
    "id": "dtu-corfat-phase-field-corrosion-fatigue-phd-2027",
    "title": "PhD Scholarship: Phase-Field Modelling of Corrosion Fatigue (CorFat)",
    "org": "DTU Construct — Section of Solid Mechanics",
@@ -568,7 +807,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. Live on DTU portal (posted 23 Nov 2026); deadline 7 Dec 2026, 23:59 CET (checked 2026-12-05)."
+   "statusNote": "Open. DTU page live; closes today 7 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "dtu-multimam-dc3-cooling-am-phd-2027",
@@ -719,7 +958,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "check",
-   "statusNote": "Could not confirm: Welcome to the Jungle blocked the automated check; no deadline shown (checked 2026-12-05)."
+   "statusNote": "Welcome to the Jungle blocks automated access; could not confirm (checked 2026-12-07)."
   },
   {
    "id": "edf-stage-pdm-nuclear-instrum",
@@ -778,7 +1017,7 @@
    ],
    "found": "2026-12-03T21:00:00Z",
    "status": "check",
-   "statusNote": "Could not confirm it's still open: element61 site blocks automated access (403) (checked 2026-12-06)."
+   "statusNote": "element61 vacancy page now returns 403 \"no access\"; possibly removed (checked 2026-12-07)."
   },
   {
    "id": "epfl-imos-trustworthy-ai-plant-phd",
@@ -1050,6 +1289,37 @@
    "statusNote": "Open. Deadline 3 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
   },
   {
+   "id": "ewe-trading-gmbh-working-student-f-d-m-in-energy-trading-2027",
+   "title": "Working Student (f/d/m) in Energy Trading",
+   "org": "EWE TRADING GmbH (EWE AG)",
+   "location": "Bremen, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Supports energy trading operations: data, risk metrics, reporting and Python automation.",
+   "requirements": "Enrolled in business, CS, maths or similar; Python; interest in AI/data.",
+   "paid": "Yes, over EUR 16 per hour",
+   "duration": "6 months (extension option), flexible hours alongside studies",
+   "details": "Posting is written in German; a separate language requirement is not stated. Open to enrolled students in business, computer science, mathematics or comparable fields, so an energy-engineering MSc student may qualify under 'comparable'. The work covers Python-based data processing, cloud data and AI-heavy processes, and renewable energy trading and valuation, which suits an energy-engineering student interested in ML and forecasting.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.ewe.com",
+   "url": "https://www.ewe.com/de/karriere/aktuelle-stellenangebote/stelle?referenceCode=WD-6354&searchType=classic",
+   "tags": [
+    "energy trading",
+    "Python",
+    "data analytics",
+    "renewables",
+    "working student"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting dated 19.11.2026 (ref. 6354) is live with an 'Online bewerben' apply button (checked 2026-12-07)."
+  },
+  {
    "id": "fzj-power-gas-hydrogen-phd-2027",
    "title": "PhD Position: Analysis of Integrated Power, Gas and Hydrogen Systems",
    "org": "Forschungszentrum Jülich — Institute of Climate and Energy Research, Energy Systems Engineering (ICE-1)",
@@ -1078,6 +1348,36 @@
    "found": "2026-12-05T14:15:00Z",
    "status": "open",
    "statusNote": "Open. FZ Jülich portal live; published until successfully filled (checked 2026-12-06)."
+  },
+  {
+   "id": "grenzebach-bsh-working-student-in-data-science-m-f-d-2027",
+   "title": "Working Student in Data Science (m/f/d)",
+   "org": "Grenzebach BSH",
+   "location": "Asbach-Bäumenheim, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Data analysis, processing and model development in data science/simulation research projects.",
+   "requirements": "Data science, EE, CS or similar study; Python, SQL; simulation/digital twin experience.",
+   "paid": "Yes (salary not stated)",
+   "duration": "not stated (part-time)",
+   "details": "German-language posting at a production-machinery manufacturer; part-time working student role. Asks for first experience in data science/simulation or a digital twin plus Python and SQL. Strong fit for an engineering MSc student with ML interest wanting digital-twin work in industrial machinery.",
+   "deadline": "not stated",
+   "source": "Directory crawl → grenzebach.softgarden.io",
+   "url": "https://grenzebach.softgarden.io/job/68251021/Werkstudent-im-Bereich-Data-Science-m-w-d-?jobDbPVId=291280676&l=de",
+   "tags": [
+    "working student",
+    "data science",
+    "digital twin",
+    "simulation"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 21.11.26, 'Online bewerben' button live (checked 2026-12-07)."
   },
   {
    "id": "grenzebach-data-science-digital-twin-intern-2027",
@@ -1165,8 +1465,8 @@
     "summer internship"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Page live with 'Apply now' button; deadline 6 December 2026 (closes today) (checked 2026-12-06)"
+   "status": "closed",
+   "statusNote": "Closed: application deadline 6 Dec 2026 has passed (checked 2026-12-07)."
   },
   {
    "id": "heidelberg-internship-condition-monitoring-2027",
@@ -1195,8 +1495,8 @@
     "German"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "check",
-   "statusNote": "Workday posting live until 31 Mar 2027, but the ad text still says the topic starts September 2023 — may be an evergreen/stale ad; confirm with employer (checked 2026-12-06)."
+   "status": "open",
+   "statusNote": "Open. Workday page live, end date 31 Mar 2027 (checked 2026-12-07)."
   },
   {
    "id": "heidelberg-working-student-mechanical-ludwigsburg-2027",
@@ -1395,7 +1695,7 @@
    "paid": "Paid (rate not stated)",
    "duration": "6 months (Feb–Jul 2027, mornings 09:00–13:00)",
    "details": "Apply via Iberdrola's Workday job channel to the 'Programa Iberdrola Alumni' vacancy. Requires current university enrolment, so suitable only while still a master's student. Areas include Renovables, Proyectos de Redes and Smart Grids. Spanish-language programme.",
-   "deadline": "check site",
+   "deadline": "2027-06-30",
    "source": "Iberdrola Workday",
    "url": "https://iberdrola.wd3.myworkdayjobs.com/es/Iberdrola/job/Espaa-Madrid/XMLNAME------Programa-Prcticas-Alumni-2027_R-35158",
    "tags": [
@@ -1404,8 +1704,8 @@
     "Spain"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "2027 call not confirmed; Spain-based, Feb–Jul, must be enrolled."
+   "status": "open",
+   "statusNote": "Open. Workday page live, end date 30 Jun 2027 (checked 2026-12-07)."
   },
   {
    "id": "imperial-ae0091-wind-wake-entrainment-phd-2027",
@@ -1437,7 +1737,7 @@
    ],
    "found": "2026-12-06T12:30:00Z",
    "status": "open",
-   "statusNote": "Open. Imperial page lists application deadline 23:59 UK time, 4 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "Open. Imperial page: deadline 4 Jan 2027 23:59 UK (checked 2026-12-07)."
   },
   {
    "id": "imperial-ae0092-ml-control-reacting-flows-phd-2027",
@@ -1469,7 +1769,7 @@
    ],
    "found": "2026-12-06T12:30:00Z",
    "status": "open",
-   "statusNote": "Open. Imperial page lists application deadline 23:59 UK time, 4 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "Open. Imperial page: deadline 4 Jan 2027 23:59 UK (checked 2026-12-07)."
   },
   {
    "id": "imperial-ae0094-neural-operator-surrogates-phd-2027",
@@ -1500,7 +1800,7 @@
    ],
    "found": "2026-12-06T12:30:00Z",
    "status": "open",
-   "statusNote": "Open. Imperial page lists application deadline 23:59 UK time, 4 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "Open. Imperial page: deadline 4 Jan 2027 23:59 UK (checked 2026-12-07)."
   },
   {
    "id": "imperial-ae0095-realtime-data-assimilation-phd-2027",
@@ -1532,7 +1832,7 @@
    ],
    "found": "2026-12-06T12:30:00Z",
    "status": "open",
-   "statusNote": "Open. Imperial page lists application deadline 23:59 UK time, 4 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "Open. Imperial page: deadline 4 Jan 2027 23:59 UK (checked 2026-12-07)."
   },
   {
    "id": "imperial-msca-ibr-dt",
@@ -1563,7 +1863,7 @@
    ],
    "found": "2026-12-03T21:30:00Z",
    "status": "open",
-   "statusNote": "Open. jobs.ac.uk ad ENG04111 live; closes midnight 3 Jan 2027; start Apr–Sep 2027 (checked 2026-12-05)."
+   "statusNote": "Open. jobs.ac.uk: closing 3 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "innio-jenbacher-controls-engineering-intern-budapest",
@@ -1919,6 +2219,35 @@
    "statusNote": "Open. KTH Varbi ad live; last application date 7 Jan 2027 (checked 2026-12-06)."
   },
   {
+   "id": "laing-o-rourke-2027-ai-engineering-graduate-2027",
+   "title": "2027 AI Engineering Graduate",
+   "org": "Laing O'Rourke",
+   "location": "Dartford, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "ml",
+    "grad"
+   ],
+   "mlFit": true,
+   "role": "Prototype and engineer production-ready AI agents, copilots and workflows in AI, Data & Analytics team.",
+   "requirements": "Degree in CS, maths, AI/data science, software, robotics or electrical engineering.",
+   "paid": "Yes (salary not stated)",
+   "duration": "Permanent role within Graduate Development Programme (programme length not stated)",
+   "details": "English-language graduate programme in the UK in Laing O'Rourke's AI, Data & Analytics team, with use cases such as crane usage visibility and manufacturing throughput. Listed degree subjects are CS, maths, AI/data science, software engineering and robotics/electrical engineering, so a mechanical/energy background would need strong ML evidence. Fits the ML interest in an engineering/construction context; applications may close early.",
+   "deadline": "2027-03-04",
+   "source": "Directory crawl → careers.laingorourke.com",
+   "url": "https://careers.laingorourke.com/jobs/2027-ai-engineering-graduate-dartford-united-kingdom",
+   "tags": [
+    "graduate",
+    "AI engineering",
+    "UK",
+    "construction"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-11-30, 'Apply now' live; validThrough 2027-03-04 in posting metadata, may close early (checked 2026-12-07)."
+  },
+  {
    "id": "lcp-energy-modelling-grad-2027",
    "title": "Energy Modelling & Technology Development Graduate Programme 2027",
    "org": "Lane Clark & Peacock (LCP Delta)",
@@ -1945,8 +2274,8 @@
     "UK"
    ],
    "found": "2026-12-04T12:35:00Z",
-   "status": "check",
-   "statusNote": "Probably closed: sibling LCP programmes closed 16 Oct 2026."
+   "status": "closed",
+   "statusNote": "Closed: job boards list a 16 Oct 2026 deadline for this programme (checked 2026-12-07)."
   },
   {
    "id": "leag-working-student-portfolio-renewables-flexibility-2026",
@@ -1976,8 +2305,8 @@
     "flexibility"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Page live with 'Jetzt bewerben!' button, advertised 'ab sofort', no deadline given (checked 2026-12-06)"
+   "status": "check",
+   "statusNote": "LEAG job page returns a server error (HTTP 500); could not confirm it is still open (checked 2026-12-07)."
   },
   {
    "id": "liebherr-aerospace-pdm-data-analytics-intern-2027",
@@ -2008,6 +2337,38 @@
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
    "statusNote": "Open. Liebherr careers page live with \"Jetzt bewerben\"; start March 2027 (checked 2026-12-05)."
+  },
+  {
+   "id": "loughborough-univers-phd-fusing-ai-and-fluid-dynamics-for-a-multi-2027",
+   "title": "PhD: Fusing AI and Fluid Dynamics for a Multi-Terawatt Offshore Wind Future",
+   "org": "Loughborough University (EPSRC CDT in Offshore Wind Energy Sustainability and Resilience, with HR Wallingford)",
+   "location": "Loughborough, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Develop AI-driven CFD to predict wave loading on offshore wind foundations.",
+   "requirements": "First-class degree, or 2:1 plus Master's, or Master's distinction; fluid mechanics background.",
+   "paid": "Yes: tax-free stipend £21,805/yr (2026/27 rate) plus UK-rate fees; international fee gap may be covered for strong candidates",
+   "duration": "4 years full-time (8 years part-time), start October 2027",
+   "details": "Industry-funded EPSRC CDT studentship (ref AURA27-RD) with placements at HR Wallingford, combining machine learning with CFD, big sea-state datasets and OpenFAST fatigue workflows. The page states international students are welcome to apply and a strong candidate may get a fee award covering the gap between UK and international fees (international funding listed as 'Part funded'). Taught in English. Strong fit for an energy-engineering MSc with a mechanical BSc and ML interest: fluid mechanics, offshore wind and physics-informed ML.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → www.lboro.ac.uk",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/fusing-ai-fluid-dynamics/",
+   "tags": [
+    "offshore wind",
+    "AI-CFD",
+    "physics-informed ML",
+    "CDT"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Application deadline 15 January 2027 shown on page, Apply online link live (checked 2026-12-07)."
   },
   {
    "id": "lund-phd-hybrid-propulsion-aircraft-2026",
@@ -2156,7 +2517,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. SmartRecruiters page live with I'm interested button, closing date 4/1/27 (checked 2026-12-06)"
+   "statusNote": "Open. SmartRecruiters page: closing 4 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "navantia-uk-graduate-electrical-power-systems-2027",
@@ -2185,7 +2546,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. SmartRecruiters page live with I'm interested button, closing date 4/1/27 (checked 2026-12-06)"
+   "statusNote": "Open. SmartRecruiters page: closing 4 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "nte-summer-internship-ai-power-market-2027",
@@ -2216,7 +2577,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Page live with 'Søk på denne stillingen' apply button, application deadline 3 January 2027, rolling assessment (checked 2026-12-06)"
+   "statusNote": "Open. Teamtailor page: søknadsfrist 3 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-ai-battery-ships-ports-phd-2027",
@@ -2246,7 +2607,7 @@
    ],
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 15 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+   "statusNote": "Open. Jobbnorge: deadline 15 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-balancing-market-design-phd-2027",
@@ -2275,7 +2636,7 @@
    ],
    "found": "2026-12-06T00:30:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge ad live; deadline 6 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "Open. Jobbnorge: deadline 6 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-compact-steam-cycles-phd",
@@ -2304,7 +2665,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+   "statusNote": "Open. Jobbnorge: deadline 15 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-dist-grid-flexibility-phd-2027",
@@ -2333,7 +2694,7 @@
    ],
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 15 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+   "statusNote": "Open. Jobbnorge: deadline 15 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-flexibuild-predictive-control-phd",
@@ -2362,7 +2723,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+   "statusNote": "Open. Jobbnorge: deadline 15 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-hydrogen-decarb-pathways-phd-2027",
@@ -2390,7 +2751,7 @@
    ],
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 11 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+   "statusNote": "Open. Jobbnorge: deadline 11 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-hynoise-dns-combustion-noise-phd-2027",
@@ -2421,7 +2782,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge ad live; application deadline 31 Dec 2026 (checked 2026-12-05)."
+   "statusNote": "Open. Jobbnorge: deadline 31 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-hynoise-msca-hydrogen-flames-phd-2027",
@@ -2451,7 +2812,7 @@
    ],
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 31 Dec 2026 (checked on Jobbnorge, 5 Dec 2026)."
+   "statusNote": "Open. Jobbnorge: deadline 31 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-phd-aluminium-powder-cracking-2026",
@@ -2480,7 +2841,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge page live with Apply button, application deadline 13.12.2026 (checked 2026-12-06)"
+   "statusNote": "Open. Jobbnorge: deadline 13 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-phd-impedance-converter-control-2027",
@@ -2510,7 +2871,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge page live with 'Apply for this job' button, application deadline 06.01.2027 (checked 2026-12-06)"
+   "statusNote": "Open. Jobbnorge: deadline 6 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-power-state-estimation-phd",
@@ -2539,7 +2900,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 6 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
+   "statusNote": "Open. Jobbnorge: deadline 6 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "ntnu-reliability-ai-systems-phd",
@@ -2568,7 +2929,37 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. Deadline 10 Jan 2027 (checked on the employer's own job page, 4 Dec 2026)"
+   "statusNote": "Open. Jobbnorge: deadline 10 Jan 2027 (checked 2026-12-07)."
+  },
+  {
+   "id": "oceans-of-energy-b-v-internship-offshore-solar-synergies-2027",
+   "title": "Internship - Offshore Solar Synergies",
+   "org": "Oceans of Energy B.V.",
+   "location": "Sassenheim, Netherlands",
+   "type": "Internship",
+   "cats": [
+    "renew",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Techno-economic study of offshore solar combined with aquaculture and desalination.",
+   "requirements": "MSc student (mandatory) in energy/engineering/offshore/business; strong English.",
+   "paid": "Yes (monthly intern allowance; amount not stated)",
+   "duration": "Minimum 4 months; start stated as Fall 2026",
+   "details": "English-language MSc-only internship at an offshore floating-solar company, hybrid in Sassenheim. Technical track covers PV system sizing, storage, energy yield/demand matching and techno-economic modelling. Strong renewable-energy fit; note the stated start window (Sept-Nov 2026) has largely passed, so start flexibility should be confirmed.",
+   "deadline": "not stated",
+   "source": "Directory crawl → oceansofenergy.recruitee.com",
+   "url": "https://oceansofenergy.recruitee.com/o/internship-offshore-solar-synergies",
+   "tags": [
+    "offshore solar",
+    "techno-economics",
+    "MSc internship",
+    "Netherlands"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "check",
+   "statusNote": "Apply form live, but the stated start window (Fall 2026) has largely passed — confirm a 2027 start is possible (checked 2026-12-07)."
   },
   {
    "id": "ontras-working-student-data-it-hydrogen-2026",
@@ -2659,6 +3050,65 @@
    "statusNote": "Open. Posted 30 Nov 2026; apply via PEAK Wind's website by 15 Jan 2027; start Sep 2027 (checked 2026-12-05)."
   },
   {
+   "id": "poly-clip-system-gmb-working-student-digitalization-and-ai-m-f-d-2027",
+   "title": "Working Student Digitalization and AI (m/f/d)",
+   "org": "Poly-clip System GmbH & Co. KG",
+   "location": "Hattersheim am Main, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Automate processes with scripts/tools, data preparation and analysis, technology research, project support.",
+   "requirements": "Student of (business) informatics, IT, electrical engineering or similar; Python; AI interest.",
+   "paid": "Yes (collectively agreed company; amount not stated)",
+   "duration": "Up to 24 months; up to 20 h/week in semester",
+   "details": "German-language posting at a machinery manufacturer's Digitalization and AI department; working student status requires university enrolment. Listed fields are informatics/IT/electrical engineering 'or similar'; Python, Power Platform and Azure are pluses. Relevant for ML interest in a mechanical-engineering company, though focus is digital automation rather than energy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → polyclip.softgarden.io",
+   "url": "https://polyclip.softgarden.io/job/67430862?l=de",
+   "tags": [
+    "working student",
+    "AI",
+    "automation",
+    "machine building"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 15.11.26, 'Online bewerben' button live (checked 2026-12-07)."
+  },
+  {
+   "id": "proxima-fusion-working-student-intern-heating-system-2027",
+   "title": "Working Student/Intern, Heating System",
+   "org": "Proxima Fusion",
+   "location": "Munich, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Test, model and validate microwave heating components for the Alpha stellarator.",
+   "requirements": "Enrolled BSc/MSc in EE/physics; microwave design (COMSOL/CST/HFSS), VNA, Python.",
+   "paid": "not stated",
+   "duration": "3-12 months full-time (part-time possible); start Jan-Mar 2027",
+   "details": "English-language posting at a fusion-energy startup; must stay enrolled for the whole contract, open to master's students. Requires RF/microwave component experience, which is more electrical than mechanical. Fits an energy-engineering student interested in fusion power plant technology.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.proximafusion.com",
+   "url": "https://www.proximafusion.com/careers/open-position/working-student-intern-heating-system-d3baea8a",
+   "tags": [
+    "fusion",
+    "internship",
+    "RF heating",
+    "startup"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted Nov 23, 2026, Apply button live (checked 2026-12-07)."
+  },
+  {
    "id": "pvatepla-working-student-machine-learning-2026",
    "title": "Working Student - Machine Learning (m/f/d)",
    "org": "PVA TePla (PVA TePla Analytical Systems GmbH)",
@@ -2715,7 +3165,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. QUB page lists deadline 11 Dec 2026, ref MAE27-28TR (checked 2026-12-06)."
+   "statusNote": "Open. QUB page: deadline 11 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "repsol-talent-energy-2027",
@@ -2775,8 +3225,8 @@
     "Spain/UK"
    ],
    "found": "2026-12-06T12:30:00Z",
-   "status": "open",
-   "statusNote": "Open. RES 2027 Graduate Intake page live with 'Apply now'; applications opened 8 Sep, no closing date stated (checked 2026-12-06)."
+   "status": "closed",
+   "statusNote": "Closed: RES page states the 2027 graduate intake closing date was 2 October (checked 2026-12-07)."
   },
   {
    "id": "rwe-gen-eng-grad-2027",
@@ -2926,7 +3376,7 @@
    ],
    "found": "2026-12-03T21:00:00Z",
    "status": "check",
-   "statusNote": "Could not re-confirm: ScottishPower site blocks automated access (403); earlier check said closes 3 Jan 2027 (checked 2026-12-06)."
+   "statusNote": "ScottishPower site blocks automated access; graduate search lists a 3 Jan 2027 closing date for engineering roles — confirm on site (checked 2026-12-07)."
   },
   {
    "id": "sefe-global-graduate-programme-2027",
@@ -2955,7 +3405,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. SEFE page: applications open until 16 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. SEFE page: applications open until 16 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "siemens-dl-energy-systems",
@@ -3164,7 +3614,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. Tampere recruitment page live; closes 21 Dec 2026, 23:59 EET (checked 2026-12-06)."
+   "statusNote": "Open. TUNI page: closes 21 Dec 2026 23:59 EET (checked 2026-12-07)."
   },
   {
    "id": "technip-energies-genesis-flow-assurance-intern-2027",
@@ -3184,7 +3634,7 @@
    "paid": "Yes - internship stipend per company policy",
    "duration": "6 months, desired start March 2027",
    "details": "The ad is in French and English. Most deliverables are written in English, but fluent French and good English are both required. The work is at Genesis, a Technip Energies business unit, on oil and gas, CCS, hydrogen, ammonia and new-energy projects. It covers fluid mechanics and thermodynamics, steady-state and transient simulation, and AI tooling, so it fits an energy-engineering MSc student with a mechanical background and an interest in ML. The batch entry pointed only to the general Technip job list with a generic sentence, so this is the best-matching current engineering internship in Nanterre.",
-   "deadline": "not stated",
+   "deadline": "2027-01-31",
    "source": "Directory crawl → hcxg.fa.em2.oraclecloud.com",
    "url": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16596",
    "tags": [
@@ -3196,7 +3646,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Requisition 16596 was posted 2026-12-03 and is live on the Technip Energies career site; the posting is listed until 2027-01-31 (checked 2026-12-06)"
+   "statusNote": "Open. Oracle page live, apply before 31 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "totalenergies-climate-data-wind-intern-2027",
@@ -3255,7 +3705,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Open. Deadline 10 Jan 2027, 23:59 CET via TU Dortmund form (checked 2026-12-06)."
+   "statusNote": "Open. deadline 10 Jan 2027 23:59 CET (checked 2026-12-07)."
   },
   {
    "id": "tudelft-ml-microstructure-descriptors-phd-2027",
@@ -3317,7 +3767,7 @@
    ],
    "found": "2026-12-04T12:35:00Z",
    "status": "open",
-   "statusNote": "Open. AcademicTransfer ad live; deadline 13 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. AcademicTransfer: deadline 13 Dec 2026 (checked 2026-12-07)."
   },
   {
    "id": "tue-co2urage-renewable-capture-phd",
@@ -3408,7 +3858,95 @@
    ],
    "found": "2026-12-06T00:30:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge ad live; deadline 15 Dec 2026; contact Assoc. Prof. Jan Wohland (checked 2026-12-06)."
+   "statusNote": "Open. Jobbnorge: deadline 15 Dec 2026 (checked 2026-12-07)."
+  },
+  {
+   "id": "uniper-working-student-in-power-plant-dispatch-and-g-2027",
+   "title": "Working Student in Power Plant Dispatch and Grid Operation (m/f/d)",
+   "org": "Uniper",
+   "location": "Gelsenkirchen, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support power plant scheduling, generation planning, EEG forecasts data exchange and KPI dashboards.",
+   "requirements": "Enrolled engineering student; very good Excel/PowerPoint; good German and English.",
+   "paid": "Yes (salary not stated)",
+   "duration": "Fixed-term (length not stated); start immediately",
+   "details": "German-language posting requiring good German and English; open to enrolled engineering students. Hybrid working in Uniper's power plant dispatch and grid operations team. Fits an energy-engineering MSc student through exposure to plant dispatch, balancing energy and generation forecasting data, with some KPI/data work.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.uniper.energy",
+   "url": "https://careers.uniper.energy/en/job/Werkstudent-im-Kraftwerkseinsatz-und-Netzbetrieb-w_m_d-Gelsenkirchen/89678",
+   "tags": [
+    "working student",
+    "power plants",
+    "grid operation",
+    "forecasting data"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Job ID 89678 live with 'Register and apply' button, start immediately (checked 2026-12-07)."
+  },
+  {
+   "id": "university-of-twente-phd-position-smart-latching-current-limiters-2027",
+   "title": "PhD position: Smart latching current limiters with AI-based anomaly detection for spacecraft",
+   "org": "University of Twente (MSCA Doctoral Network BESCAPE, joint doctorate with Universidad de Oviedo)",
+   "location": "Enschede, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Develop switching current limiters with AI health monitoring and fault detection.",
+   "requirements": "Master's in electrical/electronic engineering or closely related; excellent English; MSCA eligibility.",
+   "paid": "€3,204–€4,051 gross/month plus 8% holiday allowance and 8.3% year-end bonus",
+   "duration": "4 years",
+   "details": "Horizon Europe MSCA joint doctorate (BESCAPE) covering spacecraft power distribution, with anomaly detection, health monitoring and predictive maintenance, plus secondments at OHB and Universidad de Oviedo. Open to all nationalities; MSCA mobility rule: you must not have lived or had your main activity in the Netherlands for more than 12 months in the 36 months before recruitment, and you must not hold a PhD. Working language is English. Fits the student's interest in condition monitoring and predictive maintenance for power and energy systems, although the hardware side is electrical engineering.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → utwentecareers.nl",
+   "url": "https://utwentecareers.nl/en/vacancies/2661/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/",
+   "tags": [
+    "MSCA",
+    "predictive maintenance",
+    "anomaly detection",
+    "power electronics"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 31 Dec 2026 shown on page, Apply now button live (checked 2026-12-07)."
+  },
+  {
+   "id": "university-of-twente-phd-position-ultra-high-current-power-supplie-2027",
+   "title": "PhD position: Ultra-high-current power supplies for AI processors in satellites",
+   "org": "University of Twente (MSCA Doctoral Network BESCAPE, joint doctorate with KU Leuven)",
+   "location": "Enschede, Netherlands",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Design high-efficiency 48 V to 1 V/100 A GaN converters, including digital-twin models.",
+   "requirements": "Master's in electrical/electronic engineering or closely related; excellent English; MSCA eligibility.",
+   "paid": "€3,204–€4,051 gross/month plus 8% holiday allowance and 8.3% year-end bonus",
+   "duration": "4 years",
+   "details": "Horizon Europe MSCA joint doctorate (BESCAPE) on power conversion for satellites, including digital-twin models, magnetics and thermal design, with secondments at Leonardo and KU Leuven. Open to all nationalities; MSCA mobility rule: you must not have lived or had your main activity in the Netherlands for more than 12 months in the 36 months before recruitment, and you must not hold a PhD. Working language is English. Partial fit: it covers energy conversion efficiency and thermal and digital-twin work, but the core is electrical power electronics.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → utwentecareers.nl",
+   "url": "https://utwentecareers.nl/en/vacancies/2662/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/",
+   "tags": [
+    "MSCA",
+    "power electronics",
+    "digital twin",
+    "space"
+   ],
+   "found": "2026-12-07T01:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 31 Dec 2026 shown on page, Apply now button live (checked 2026-12-07)."
   },
   {
    "id": "vanderlande-pdm",
@@ -3469,7 +4007,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Page live with Apply now button, application deadline 05.01.2027 (checked 2026-12-06)"
+   "statusNote": "Open. Vår Energi page: deadline 5 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "varenergi-summer-intern-structural-marine-2027",
@@ -3500,7 +4038,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. Page live with Apply now button, application deadline 05.01.2027 (checked 2026-12-06)"
+   "statusNote": "Open. Vår Energi page: deadline 5 Jan 2027 (checked 2026-12-07)."
   },
   {
    "id": "vestas-grad-eng-2027",
@@ -3590,8 +4128,8 @@
     "SCADA"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "check",
-   "statusNote": "Page live with Apply button, but it shows \"Closing date 20th November\" while also saying applications close December 2026; confirm before applying (checked 2026-12-06)."
+   "status": "open",
+   "statusNote": "Open. Posting live (posted 21 Nov 2026); online application closes December 2026, exact day not stated (checked 2026-12-07)."
   },
   {
    "id": "wsp-energy-advisory-grad-2027",
@@ -3620,7 +4158,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Open per earlier check; rolling review, apply early. Gradcracker blocked the automated re-check on 2026-12-05."
+   "statusNote": "Open. Rolling recruitment (Dec–May window); Gradcracker blocks automated access, confirmed via job boards (checked 2026-12-07)."
   },
   {
    "id": "zest-msca-zinc-storage",
@@ -3648,7 +4186,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
-   "statusNote": "Open until 15 Dec 2026 (registration may have closed 27 Nov — check dn-zest.eu)."
+   "statusNote": "Open per aggregators; deadline 15 Dec 2026 not confirmed on an official ZEST page (checked 2026-12-07)."
   },
   {
    "id": "zhaw-phd-local-electricity-communities-2027",
@@ -3678,7 +4216,7 @@
    ],
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
-   "statusNote": "Open. ZHAW job page live with 'Bewerben' (Apply) button; no deadline stated, start 1.1.2027 or by agreement (checked 2026-12-06)"
+   "statusNote": "Open. ZHAW posting live with apply button; no deadline stated (checked 2026-12-07)."
   }
  ]
 }
