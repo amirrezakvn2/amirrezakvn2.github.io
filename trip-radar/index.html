@@ -11,7 +11,7 @@
 /* VOICE everyday tool, a personal holiday hunt, sibling of jobs radar
    IDEA a Windows Phone pivot app: three swipeable steps (fly, sleep, go), flat tiles, plain words
    PICTURE the December calendar and the destination tiles, one colour per city
-   COLOUR black / white ground; cyan accent; city tiles from the metro palette
+   COLOUR black / white ground; cyan accent; city tiles in the cold jobs radar energy palette
    TYPE Segoe UI / Segoe WP where installed, Open Sans fallback, light 300 for headers
    LAYOUT title bar with start over + night switch, pivot headers, calendar, list; detail turns in from the right */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--sub:light-dark(#5a5a5a,#a6a6a6);--line:light-dark(#d6d6d6,#333);--acc:#1ba1e2;--emerald:#008a00}
@@ -141,7 +141,7 @@ html{touch-action:pan-y pinch-zoom}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const PAL=["#0050ef","#00aba9","#d80073","#008a00","#c9510c","#6a00ff","#647687","#1ba1e2","#a20025","#2d89ef","#603cba","#1e7145"];
+const PAL=["#00aba9","#647687","#00427a","#1ba1e2","#0050ef","#3f8f1a","#2d4f9e","#008a00"]; /* jobs radar energy palette */
 const col=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return PAL[h%PAL.length]};
 const eur=n=>n==null?"–":"€"+Math.round(n).toLocaleString("en");
 const WD=["sun","mon","tue","wed","thu","fri","sat"];
@@ -265,9 +265,9 @@ function render(animate=true){
     const T=trips().slice(0,10),mine=pickF&&pickS;
     const sameCity=mine&&pickS.city===pickF.city;
     h=`<div class="sum">`+
-      (pickF?`<div style="--c:#d80073"><span class="l2">flights for 2 · round trip</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen yet</span></div>`)+
-      (pickS?`<div style="--c:#008a00"><span class="l2">stay for 2 · ${nightsOf(pickS.k)} nights</span><div class="big">${eur(pickS.total)}</div><span class="l1">${esc(pickS.name)}</span></div>`:`<div class="ph"><span>stay</span><span>not chosen yet</span></div>`)+
-      (mine?`<div style="--c:#6a00ff"><span class="l2">total · ${eur((pickF.price*2+pickS.total)/2)} each</span><div class="big">${eur(pickF.price*2+pickS.total)}</div><span class="l1">for 2 people</span></div>`:`<div class="ph"><span>total</span><span>choose both</span></div>`)+`</div>`+
+      (pickF?`<div style="--c:#0050ef"><span class="l2">flights for 2 · round trip</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen yet</span></div>`)+
+      (pickS?`<div style="--c:#00aba9"><span class="l2">stay for 2 · ${nightsOf(pickS.k)} nights</span><div class="big">${eur(pickS.total)}</div><span class="l1">${esc(pickS.name)}</span></div>`:`<div class="ph"><span>stay</span><span>not chosen yet</span></div>`)+
+      (mine?`<div style="--c:#00427a"><span class="l2">total · ${eur((pickF.price*2+pickS.total)/2)} each</span><div class="big">${eur(pickF.price*2+pickS.total)}</div><span class="l1">for 2 people</span></div>`:`<div class="ph"><span>total</span><span>choose both</span></div>`)+`</div>`+
       (mine&&!sameCity?`<p class="hint">Your stay is in ${esc(pickS.city)} but your flight goes to ${esc(pickF.city)}.</p>`:"")+
       (mine&&sameCity&&pickS.k!==pickF.k?`<p class="hint">Your stay dates differ from your flight dates.</p>`:"")+
       (mine?`<div class="acts" style="margin-bottom:24px">${A(gf(pickF.iata,pickF.k),"book flights")}${A(bk(pickS.name+", "+pickS.city,pickS.k),"book stay")}${A(ab(pickS.city,pickS.k),"airbnb")}</div>`:"")+
