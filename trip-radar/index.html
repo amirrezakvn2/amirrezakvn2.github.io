@@ -61,7 +61,8 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .cal button,.cal .x{min-height:58px;border:2px solid var(--line);background:none;color:var(--ink);font:inherit;display:flex;flex-direction:column;justify-content:space-between;padding:4px 6px;text-align:left;cursor:pointer}
 .cal .x{border-color:transparent;color:var(--sub);opacity:.4;cursor:default}
 .cal .d{font-size:21px;font-weight:300;line-height:1}
-.cal .p{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cal .p{font-size:12px;line-height:1.15;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cal button.ret .p{color:var(--ink)}
 .cal button:disabled{opacity:.35;cursor:default}
 .cal button.rng{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:transparent}
 .cal button.ret{border-color:var(--acc)}
@@ -112,7 +113,7 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
 @keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
 @media(prefers-reduced-motion:reduce){.casc>*,.sl,.sr,.dpanel,.detail.leaving .dpanel{animation:none}.lt .f,.lt .b{transition:none}}
-@media(max-width:640px){.cal button,.cal .x{min-height:52px;padding:3px 4px}.cal .d{font-size:18px}.cal .p{font-size:11px}.big{font-size:36px}.lt.wide .big{font-size:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .lt{min-height:140px}.nm{font-size:17px}.sum{grid-template-columns:1fr}.sum>div{min-height:96px}.rp b{font-size:26px}.row{grid-template-columns:6px minmax(0,1fr) auto;gap:10px}}
+@media(max-width:640px){.cal button,.cal .x{min-height:60px;padding:3px 4px}.cal .d{font-size:18px}.cal .p{font-size:11px}.big{font-size:36px}.lt.wide .big{font-size:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .lt{min-height:140px}.nm{font-size:17px}.sum{grid-template-columns:1fr}.sum>div{min-height:96px}.rp b{font-size:26px}.row{grid-template-columns:6px minmax(0,1fr) auto;gap:10px}}
 </style>
 </head>
 <body>
@@ -178,22 +179,24 @@ function calendar(){
   let h=["mon","tue","wed","thu","fri","sat","sun"].map(w=>`<span class="wd">${w}</span>`).join("");
   for(let d=21;d<=34;d++){
     if(d>31){h+=`<span class="x"><span class="d">${d-31}</span><span class="p">jan</span></span>`;continue}
-    const day=iso(d);let p=null,cls="",can=false,lab="";
-    if(fDep&&!fRet&&day>fDep){const k=fDep+"_"+day;p=min(r=>r.k===k);can=p!=null;cls=can?"ret":"";lab=can?"come back "+fd(day):""}
-    else{p=min(r=>r.dep===day);can=p!=null;lab=can?"leave "+fd(day):""}
-    if(day===fDep||day===fRet){cls="sel";can=true}
-    else if(fDep&&fRet&&day>fDep&&day<fRet)cls="rng";
-    h+=`<button data-cal="${day}" class="${cls}"${can?"":" disabled"} aria-label="${esc(lab||fd(day))}"><span class="d">${d}</span><span class="p">${p!=null?eur(p):""}</span></button>`;
+    const day=iso(d);let txt="",cls="",can=false,lab=fd(day);
+    if(!fDep){const p=min(r=>r.dep===day);can=p!=null;txt=can?eur(p):"";lab="leave "+fd(day)}
+    else if(day===fDep){cls="sel";can=true;txt="leave";lab="leave "+fd(day)+", tap to clear"}
+    else if(day===fRet){cls="sel";can=true;txt="back"}
+    else if(!fRet&&day>fDep){const p=min(r=>r.k===fDep+"_"+day);can=p!=null;cls=can?"ret":"";txt=can?"back<br>"+eur(p):"";lab="come back "+fd(day)}
+    else if(fRet&&day>fDep&&day<fRet)cls="rng";
+    h+=`<button data-cal="${day}" class="${cls}"${can?"":" disabled"} aria-label="${esc(lab)}"><span class="d">${d}</span><span class="p">${txt}</span></button>`;
   }
-  const bar=!fDep?`<span>Tap the day you <b>leave</b>. Each day shows the cheapest round trip (there and back) per person.</span>`
-    :!fRet?`<span>Leave <b>${fd(fDep)} dec</b>. Now tap the day you <b>come back</b> (2 or 3 nights).</span><button class="btn" data-cal="clear">clear</button>`
-    :`<span>Leave <b>${fd(fDep)}</b>, back <b>${fd(fRet)} dec</b> · ${nightsOf(fDep+"_"+fRet)} nights</span><button class="btn" data-cal="clear">change dates</button>`;
+  const best=fDep&&fRet?min(r=>r.k===fDep+"_"+fRet):null;
+  const bar=!fDep?`<span><b>Step 1:</b> tap the day you <b>leave</b>. The price under each day is the cheapest round trip (there and back, per person) starting that day.</span>`
+    :!fRet?`<span><b>Step 2:</b> tap the day you <b>come back</b>. Under each possible day: the cheapest round trip for that whole trip, per person.</span><button class="btn" data-cal="clear">start over</button>`
+    :`<span>Leave <b>${fd(fDep)}</b>, back <b>${fd(fRet)} dec</b> · ${nightsOf(fDep+"_"+fRet)} nights · round trips from <b>${eur(best)}</b> per person</span><button class="btn" data-cal="clear">change dates</button>`;
   return `<div class="cal" role="group" aria-label="December dates">${h}</div><div class="calbar">${bar}</div>`;
 }
 function pickDay(day){
-  if(day==="clear"){fDep=fRet=null}
-  else if(!fDep||fRet||day<=fDep||!S.flights[fDep+"_"+day]){if(day===fDep&&!fRet)fDep=null;else{fDep=day;fRet=null}}
-  else fRet=day;
+  if(day==="clear"||day===fDep){fDep=fRet=null}
+  else if(!fDep||fRet){fDep=day;fRet=null}
+  else if(S.flights[fDep+"_"+day])fRet=day;
   store.set("dep",fDep);store.set("ret",fRet);render(false);
 }
 /* panes */
