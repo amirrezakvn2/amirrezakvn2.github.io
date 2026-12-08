@@ -7,7 +7,7 @@ Data: SerpApi (Google Travel Explore for flights, Google Hotels for stays).
 The key is read from the SERPAPI_KEY environment variable and is never written
 to disk. Results are merged into state.json, which the page reads.
 
-Usage: python3 refresh.py STATE_JSON [--budget N] [--dry]
+Usage: python3 refresh.py STATE_JSON [--budget N] [--dry] [--stays-only]
 """
 import datetime as dt
 import json
@@ -30,6 +30,7 @@ SCHENGEN = {
 }
 MILAN_CODES = {"MXP", "LIN", "BGY"}
 STAY_STALE_DAYS = 3
+TOP_CITIES = 10
 API = "https://serpapi.com/search.json"
 
 
@@ -101,20 +102,18 @@ def fetch_flights(a, b, key):
     return out
 
 
-def fetch_stays(city, country, a, b, key):
-    data = call({
-        "engine": "google_hotels", "q": f"{city}, {country}",
-        "check_in_date": a.isoformat(), "check_out_date": b.isoformat(),
-        "adults": 2, "sort_by": 3, "rating": 7,
-    }, key)
+HOSTEL_WORDS = ("hostel", "ho (s) tel", "dorm", "backpack", "st christopher", "safestay", "generator ")
+
+
+def parse_props(data, nights, kind):
     out = []
     for p in data.get("properties", []):
         name = p.get("name") or ""
         total = num((p.get("total_rate") or {}).get("extracted_lowest"))
         night = num((p.get("rate_per_night") or {}).get("extracted_lowest"))
         if total is None and night is not None:
-            total = night * (b - a).days
-        if total is None or "hostel" in name.lower() or "dorm" in name.lower():
+            total = night * nights
+        if total is None or any(w in name.lower() for w in HOSTEL_WORDS):
             continue
         srcs = []
         for pr in p.get("prices") or []:
@@ -123,16 +122,35 @@ def fetch_stays(city, country, a, b, key):
             if s:
                 srcs.append({"s": s, "n": v})
         out.append({
-            "name": name, "type": p.get("type") or "hotel",
-            "total": round(total), "night": round(night) if night else None,
+            "name": name, "type": "holiday rental" if kind == "rental" else (p.get("type") or "hotel"),
+            "kind": kind, "total": round(total), "night": round(night) if night else None,
             "rating": p.get("overall_rating"), "reviews": p.get("reviews"),
             "stars": p.get("extracted_hotel_class"),
             "loc": p.get("location_rating"), "src": srcs[:4],
             "lat": (p.get("gps_coordinates") or {}).get("latitude"),
             "lng": (p.get("gps_coordinates") or {}).get("longitude"),
         })
+    return out
+
+
+def fetch_stays(city, country, a, b, key):
+    """Two searches: 2-5 star hotels (hostels have no class) and holiday rentals."""
+    n = (b - a).days
+    base = {"engine": "google_hotels", "q": f"{city}, {country}",
+            "check_in_date": a.isoformat(), "check_out_date": b.isoformat(),
+            "adults": 2, "sort_by": 3}
+    out, used = [], 0
+    for kind, extra in (("hotel", {"hotel_class": "2,3,4,5", "rating": 7}),
+                        ("rental", {"vacation_rentals": "true", "rating": 7})):
+        try:
+            out += parse_props(call(dict(base, **extra), key), n, kind)
+            used += 1
+        except Exception as e:  # noqa: BLE001
+            print("stays part failed", city, kind, e, file=sys.stderr)
     out.sort(key=lambda x: x["total"])
-    return out[:12]
+    hotels = [x for x in out if x["kind"] == "hotel"][:8]
+    rentals = [x for x in out if x["kind"] == "rental"][:8]
+    return sorted(hotels + rentals, key=lambda x: x["total"]), used
 
 
 def main():
@@ -141,6 +159,7 @@ def main():
         sys.exit(__doc__)
     path = args[0]
     dry = "--dry" in args
+    force_stays = "--stays-only" in args
     budget = None
     if "--budget" in args:
         budget = int(args[args.index("--budget") + 1])
@@ -155,6 +174,8 @@ def main():
         st = {}
     st.setdefault("flights", {})
     st.setdefault("stays", {})
+    # stays saved before the hotel/rental split could include hostels: drop them
+    st["stays"] = {k: v for k, v in st["stays"].items() if v.get("v") == 2}
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
 
@@ -184,7 +205,7 @@ def main():
         return st["flights"].get(k, {}).get("checked", "")
     order = sorted((pkey(a, b) for a, b in live), key=age)
     fl_budget = min(len(order), max(3, round(budget * 0.6)) if any(st["flights"].values()) else budget - 8)
-    fl_budget = max(0, min(fl_budget, budget))
+    fl_budget = 0 if force_stays else max(0, min(fl_budget, budget))
     for k in order[:fl_budget]:
         a, b = (dt.date.fromisoformat(x) for x in k.split("_"))
         if dry:
@@ -206,24 +227,26 @@ def main():
                 best[c] = (k, d)
     ranked = sorted(best.items(), key=lambda x: x[1][1]["price"])
     queue = []
-    for (city, country), (k, d) in ranked:
+    for (city, country), (k, d) in ranked[:TOP_CITIES]:
         sk = f"{city}|{k}"
         old = st["stays"].get(sk)
-        fresh = old and (now - dt.datetime.fromisoformat(old["checked"])).days < STAY_STALE_DAYS
+        fresh = (not force_stays) and old and old.get("v") == 2 and (now - dt.datetime.fromisoformat(old["checked"])).days < STAY_STALE_DAYS
         if not fresh:
             queue.append((sk, city, country, k))
-    for sk, city, country, k in queue[: max(0, budget - used)]:
+    for sk, city, country, k in queue:
+        if budget - used < 2:
+            break
         a, b = (dt.date.fromisoformat(x) for x in k.split("_"))
         if dry:
             print("would fetch stays", sk)
+            used += 2
             continue
-        try:
-            st["stays"][sk] = {"checked": now.isoformat(timespec="minutes"), "city": city,
-                               "country": country, "pair": k, "items": fetch_stays(city, country, a, b, key)}
-            used += 1
-            print("stays", sk, len(st["stays"][sk]["items"]))
-        except Exception as e:  # noqa: BLE001
-            print("stays failed", sk, e, file=sys.stderr)
+        items, u = fetch_stays(city, country, a, b, key)
+        used += u
+        if u:
+            st["stays"][sk] = {"checked": now.isoformat(timespec="minutes"), "city": city, "v": 2,
+                               "country": country, "pair": k, "items": items}
+            print("stays", sk, len(items))
 
     st["stays"] = {k: v for k, v in st["stays"].items() if v.get("pair") in st["flights"]}
     st["updated"] = now.isoformat(timespec="minutes")
