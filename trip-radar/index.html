@@ -307,10 +307,14 @@ function openCity(city){
     pickF={city,country:r.country,iata:r.iata,k:r.k,price:r.price};
     sCity=city;sIn=r.k.slice(0,10);sOut=r.k.slice(11);
     if(pickS&&(pickS.city!==city||pickS.k!==r.k))pickS=null;
-    save();close();setTab("stays")});
+    save();pushed=false;hideDetail();setTab("stays")});
   $("detail").hidden=false;$("detail").classList.remove("leaving");document.body.style.overflow="hidden";$("dclose").focus();
+  if(!pushed){try{history.pushState({detail:1},"")}catch(err){}pushed=true}
 }
-function close(){if($("detail").hidden)return;const d=$("detail");d.classList.add("leaving");document.body.style.overflow="";setTimeout(()=>{d.hidden=true;d.classList.remove("leaving")},RM.matches?0:230)}
+let pushed=false;
+function close(){if($("detail").hidden)return;if(pushed){pushed=false;history.back();return}hideDetail()}
+addEventListener("popstate",()=>{pushed=false;hideDetail()});
+function hideDetail(){if($("detail").hidden)return;const d=$("detail");d.classList.add("leaving");document.body.style.overflow="";setTimeout(()=>{d.hidden=true;d.classList.remove("leaving")},RM.matches?0:230)}
 $("dclose").onclick=close;$("detail").addEventListener("click",e=>{if(e.target.id==="detail")close()});
 
 /* start over */
