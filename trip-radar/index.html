@@ -51,7 +51,15 @@ h1{font-weight:300;font-size:clamp(40px,8vw,64px);line-height:1;letter-spacing:-
 .tabs button:focus-visible{outline:2px solid var(--acc)}
 .tabs .n{font-size:.45em;font-weight:600;vertical-align:super;margin-right:4px;color:var(--acc)}
 .pane{min-height:50vh}
-html{touch-action:pan-y pinch-zoom}
+html{touch-action:pan-y pinch-zoom;overscroll-behavior-y:contain}
+/* pull to refresh: metro loading dots */
+#ptr{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;z-index:4;color:var(--sub);font-size:15px;letter-spacing:.02em}
+#ptr.go .pl{color:var(--ink)}
+#ptr .dots{position:absolute;top:0;left:0;right:0;height:5px;overflow:hidden;display:none}
+#ptr.busy .dots{display:block}
+#ptr .dots i{position:absolute;top:0;left:0;width:5px;height:5px;background:var(--acc);opacity:0;animation:dot 2.2s infinite}
+#ptr .dots i:nth-child(2){animation-delay:.14s}#ptr .dots i:nth-child(3){animation-delay:.28s}#ptr .dots i:nth-child(4){animation-delay:.42s}#ptr .dots i:nth-child(5){animation-delay:.56s}
+@keyframes dot{0%{left:0;opacity:0;animation-timing-function:cubic-bezier(.1,.9,.2,1)}10%{opacity:1}35%{left:46%;animation-timing-function:linear}65%{left:54%;animation-timing-function:cubic-bezier(.8,0,.9,.1)}90%{opacity:1}100%{left:100%;opacity:0}}
 .hint{color:var(--sub);font-size:15px;margin:0 0 12px;max-width:70ch}
 .hint b{color:var(--ink);font-weight:600}
 .glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:4px 0 8px;color:var(--sub)}
@@ -127,6 +135,7 @@ html{touch-action:pan-y pinch-zoom}
 </style>
 </head>
 <body>
+<div id="ptr" aria-hidden="true"><span class="dots"><i></i><i></i><i></i><i></i><i></i></span><span class="pl">pull to refresh</span></div>
 <div class="wrap">
   <div class="bar">
     <h1>Shah Adventure</h1>
@@ -353,11 +362,28 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){close();return}if(!$("detail
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const i=TABS.indexOf(tab)+(e.key==="ArrowRight"?1:-1);if(i>=0&&i<TABS.length)setTab(TABS[i])}});
 addEventListener("hashchange",()=>setTab(location.hash.slice(1)));
 
-fetch("state.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
-  S={flights:d.flights||{},stays:d.stays||{}};
+function load(){return fetch("state.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
+  if(!d&&Object.keys(S.flights).length)return; /* offline refresh: keep what we have */
+  d=d||{};S={flights:d.flights||{},stays:d.stays||{}};
   if(fDep&&!Object.keys(S.flights).some(k=>k.startsWith(fDep))){fDep=fRet=null}
-  render();
-});
+})}
+load().then(()=>render());
+/* pull down at the top to refresh: fetch the latest prices, then the tiles land again */
+{const ptr=$("ptr"),pl=ptr.querySelector(".pl"),W=document.querySelector(".wrap"),TH=70;let y0=null,x0=0,on=false,pull=0,busy=false;
+  const reset=()=>{y0=null;on=false;pull=0};
+  addEventListener("touchstart",e=>{reset();if(busy||e.touches.length>1||scrollY>0||!$("detail").hidden)return;y0=e.touches[0].clientY;x0=e.touches[0].clientX},{passive:true});
+  addEventListener("touchmove",e=>{if(y0===null)return;const t=e.touches[0],dy=t.clientY-y0,dx=t.clientX-x0;
+    if(!on){if(dy<8&&Math.abs(dx)<8)return;if(dy<=0||Math.abs(dx)>dy||scrollY>0){y0=null;return}on=true;untilt()}
+    e.preventDefault();pull=Math.max(0,Math.min(dy*.5,110));
+    W.style.transition="none";W.style.transform=`translateY(${pull}px)`;
+    ptr.style.opacity=Math.min(1,pull/TH);ptr.classList.toggle("go",pull>=TH);pl.textContent=pull>=TH?"release to refresh":"pull to refresh"},{passive:false});
+  const end=()=>{if(!on){reset();return}const go=pull>=TH;reset();
+    W.style.transition="transform .35s cubic-bezier(.1,.9,.2,1)";
+    if(!go){W.style.transform="";ptr.style.opacity=0;ptr.classList.remove("go");return}
+    busy=true;W.style.transform="translateY(56px)";ptr.classList.add("busy");ptr.classList.remove("go");pl.textContent="refreshing";
+    Promise.all([load(),new Promise(r=>setTimeout(r,900))]).then(()=>{
+      ptr.classList.remove("busy");ptr.style.opacity=0;W.style.transform="";render();busy=false})};
+  addEventListener("touchend",end);addEventListener("touchcancel",end)}
 }
 </script>
 <script>if("serviceWorker"in navigator&&location.hostname.endsWith("github.io"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
