@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:50:46+00:00",
+ "updated": "2026-12-08T14:50:48+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -302,6 +302,36 @@
    "statusNote": "Open. Personio page live with apply button, no deadline stated (checked 2026-12-06)"
   },
   {
+   "id": "1komma5-internship-product-management-energy-products-tariff-2027",
+   "title": "Internship Product Management Energy Products & Tariffs (m/f/d)",
+   "org": "1KOMMA5° GmbH",
+   "location": "Berlin, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Own initiatives on dynamic electricity tariffs, regulatory product launches and market-communication processes.",
+   "requirements": "Bachelor's/Master's student or graduate; prior internship; Sheets; SQL/Python plus; English and German.",
+   "paid": "not stated",
+   "duration": "At least 6 months, ideally full-time",
+   "details": "Full-time internship in the Global Product Management team for energy tariffs; can be remote or in Berlin, Hamburg or Munich. Requires excellent English and German and at least one prior internship or working-student role. No nationality restrictions stated. Fits an energy-engineering student interested in electricity markets, virtual power plants and the company's Heartbeat AI platform, though the role is product/commercial rather than ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2715958",
+   "tags": [
+    "energy tariffs",
+    "virtual power plant",
+    "product management",
+    "German required"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio posting live with 'Auf diese Stelle bewerben' (apply) button (checked 2026-12-08)"
+  },
+  {
    "id": "1komma5-working-student-data-energy-operations-2027",
    "title": "Working Student: Data Engineering & Analytics – Energy Operations",
    "org": "1KOMMA5°",
@@ -331,6 +361,36 @@
    "found": "2026-12-06T12:30:00Z",
    "status": "open",
    "statusNote": "Open. JOIN posting live with 'Apply now' (checked 2026-12-06); no closing date stated."
+  },
+  {
+   "id": "1komma5-working-student-product-management-energy-products-t-2027",
+   "title": "Working Student Product Management Energy Products & Tariffs (m/f/d)",
+   "org": "1KOMMA5° GmbH",
+   "location": "Berlin, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support dynamic electricity tariff products, regulatory launches and market-communication process improvements.",
+   "requirements": "Enrolled ≥2 more semesters; business/engineering/energy studies; Sheets/Excel; English and German.",
+   "paid": "not stated",
+   "duration": "Ongoing while enrolled (at least two more semesters); 15-20 h/week in semester, up to 40 h in breaks",
+   "details": "Part-time working-student role based in Berlin, Hamburg or Munich; requires excellent English and German and enrolment at a university for at least two more semesters. No nationality restrictions stated. Suits a master's student in energy engineering interested in electricity markets and energy-transition products alongside studies; SQL or Python are a plus, but it is not an ML role.",
+   "deadline": "not stated",
+   "source": "Directory crawl → 1komma5grad.jobs.personio.de",
+   "url": "https://1komma5grad.jobs.personio.de/job/2731209",
+   "tags": [
+    "working student",
+    "energy tariffs",
+    "electricity markets",
+    "German required"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Personio posting live with 'Apply for this job' button (checked 2026-12-08)"
   },
   {
    "id": "1komma5-working-student-technical-planning-heat-pumps",
@@ -480,6 +540,36 @@
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "aau-phd-data-driven-paradigm-for-hygrothermal-m-2027",
+   "title": "PhD Position: Data-Driven Paradigm for Hygrothermal Material Characterization",
+   "org": "Aalborg University (Department of the Built Environment)",
+   "location": "Copenhagen, Denmark",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Build data-driven models linking hygrothermal properties of biobased materials to moisture risk.",
+   "requirements": "Master's; hygrothermal building physics and materials background; statistics, ML/AI experience an advantage.",
+   "paid": "Yes - salaried PhD fellow under the Danish AC collective agreement",
+   "duration": "3 years, starting 1 March 2027 or soon after",
+   "details": "Villum Foundation-funded PhD stipend in the Building Physics research group, part of a large sustainable built environment initiative. Requires background in hygrothermal building physics and material science plus experimental characterisation and statistical analysis of large datasets; experience applying machine learning and AI models is an advantage. No nationality or fee restrictions are stated; application language not explicitly stated (posting in English). Fits an energy-engineering MSc student with ML interests who has building-physics or heat-and-mass-transfer knowledge.",
+   "deadline": "2027-01-06",
+   "source": "Directory crawl → stillinger.aau.dk",
+   "url": "https://www.stillinger.aau.dk/phd-stillinger/vis-stilling/vacancyId/998685",
+   "tags": [
+    "building physics",
+    "machine learning",
+    "biobased materials",
+    "moisture transfer"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with 'Ansøg' (apply) button and application deadline 06.01.2027, ref. 2026/1387 (checked 2026-12-08)"
   },
   {
    "id": "aau-windconnect-wtg-msca-phd",
@@ -1019,6 +1109,36 @@
    "statusNote": "Open. Posted 25 Nov 2026, deadline 15 Jan 2027 23:59 Danish time (checked 2026-12-07)"
   },
   {
+   "id": "dtu-phd-scholarship-in-continuous-fibre-3d-printing-of-2027",
+   "title": "PhD scholarship in Continuous-Fibre 3D Printing of Battery Packs for EVs",
+   "org": "Technical University of Denmark (DTU Construct)",
+   "location": "Kongens Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Experimental PhD on continuous-fibre composite 3D printing for lightweight EV battery packs",
+   "requirements": "Two-year master's in mechanical/manufacturing engineering; AM/composites, G-code, mechanical testing experience",
+   "paid": "Yes - salary per Danish collective agreement (amount not stated)",
+   "duration": "3 years, start 1 March 2027 (or by agreement)",
+   "details": "Full-time salaried PhD in the EU-funded ASPIRE project, applications in English. Requires a two-year master's (may apply before obtaining it but cannot start without it); open-source background checks may be conducted due to export-control rules; no nationality restriction stated. Fits an energy/mechanical MSc via EV battery-pack manufacturing and thermal characterisation (anisotropic thermal conductivity), with links to the group's numerical modelling and AI/digital-twin research.",
+   "deadline": "2026-12-22",
+   "source": "Directory crawl → efzu.fa.em2.oraclecloud.com",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8781",
+   "tags": [
+    "EV batteries",
+    "Composites",
+    "3D printing",
+    "Thermal characterisation"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-12-08, 'Apply Before 12/22/2026', Apply Now button live (checked 2026-12-08)"
+  },
+  {
    "id": "dtu-phd-zintl-phosphides-solar-cells-2027",
    "title": "PhD scholarship in Thin-Film Zintl Phosphides for Solar Cells",
    "org": "Technical University of Denmark (DTU) – DTU Nanolab",
@@ -1138,6 +1258,36 @@
    "found": "2026-12-08T00:00:00Z",
    "status": "open",
    "statusNote": "Open. Listed on ECW's vacancies page with 'Solliciteer direct'; notes advanced stage with candidates but still accepting applications (checked 2026-12-08)"
+  },
+  {
+   "id": "edf-ps-intern-asset-management-wind-north-2027",
+   "title": "Internship - Asset Management Officer, Wind North (F/M)",
+   "org": "EDF power solutions",
+   "location": "Nanterre, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Monitor wind-farm performance, analyse KPIs and power curves, follow up maintenance contractors",
+   "requirements": "Final-year engineering student (electrical/mechanical/automation); English B2/C1; Excel",
+   "paid": "Yes: SMIC plus transport, meal vouchers, conditional housing aid",
+   "duration": "6 months from Jan/Feb 2027",
+   "details": "Ad in French; good English (B2/C1) required, French level not stated. Targets final-year engineering students (Bac+4/5). Data-driven O&M of onshore wind farms (availability, power curves, production gaps, Power BI), a good fit for an energy-engineering MSc though ML content is limited.",
+   "deadline": "not stated",
+   "source": "Job boards → edf.fr",
+   "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-187597",
+   "tags": [
+    "wind",
+    "asset management",
+    "O&M",
+    "performance analysis"
+   ],
+   "found": "2026-12-08T13:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 19 Nov 2026, 'Je postule' button live, start Jan/Feb 2027 (checked 2026-12-08)."
   },
   {
    "id": "edf-stage-fm-renew-forecast",
@@ -1767,6 +1917,35 @@
    "statusNote": "Open. Softgarden posting live, published 21 Nov 2026 (checked 2026-12-05)."
   },
   {
+   "id": "grenzebach-internship-in-automation-technology-robotics-m-f-2027",
+   "title": "Internship in Automation Technology/Robotics (m/f/d)",
+   "org": "Grenzebach Group",
+   "location": "Asbach-Bäumenheim, Germany",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "PLC, robot and AGV/AMR programming; drive technology; participation in test runs.",
+   "requirements": "Studies in electrical engineering, mechatronics, computer engineering or similar; automation interest.",
+   "paid": "not stated",
+   "duration": "not stated (full-time)",
+   "details": "German-language posting for a full-time internship, published 21.11.26, at Grenzebach, a maker of production plants and automation systems. Applicants must be university students in electrical engineering, mechatronics, computer engineering or a comparable field. The degree level and nationality rules are not stated, and German is implied by the posting language. It gives practical automation, robotics and drive-technology experience that suits a mechanically oriented engineering student, but it is not energy-specific and has no ML content.",
+   "deadline": "not stated",
+   "source": "Directory crawl → grenzebach.softgarden.io",
+   "url": "https://grenzebach.softgarden.io/job/66857310/Praktikum-im-Bereich-Automatisierungstechnik-Robotik-m-w-d-?jobDbPVId=291280806&l=de",
+   "tags": [
+    "automation",
+    "robotics",
+    "PLC",
+    "Germany"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Softgarden posting dated 21.11.26 with a live 'Online bewerben' (apply online) button (checked 2026-12-08)"
+  },
+  {
    "id": "groningen-phd-energy-based-learning-2027",
    "title": "PhD Position in Systems and Control Theory for Energy-based Learning",
    "org": "University of Groningen",
@@ -1943,6 +2122,36 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "closed",
    "statusNote": "Closed: Hitachi Energy posting returns HTTP 410 (removed) (checked 2026-12-05)."
+  },
+  {
+   "id": "hitachi-internship-in-cfd-simulations-for-high-voltage-circu-2027",
+   "title": "Internship in CFD Simulations for High Voltage Circuit Breakers 80-100% (f/m/d)",
+   "org": "Hitachi Energy",
+   "location": "Zurich, Switzerland",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "CFD and in-house simulations for SF6-free circuit breakers; Python/Matlab data post-processing.",
+   "requirements": "Engineering or physics student; Python, Matlab and MS Office an advantage.",
+   "paid": "not stated",
+   "duration": "12 months",
+   "details": "On-site 80-100% internship in high-voltage circuit-breaker R&D; posting is in English. Non-EU/EFTA citizens must provide an official university certificate showing the internship is a mandatory part of their studies. Good fit for an energy-engineering MSc student with CFD/thermofluids background; the Python data analysis to improve simulation accuracy is a useful skill, but the role is not ML-focused.",
+   "deadline": "not stated",
+   "source": "Directory crawl → hitachienergy.com",
+   "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-230955",
+   "tags": [
+    "CFD",
+    "high voltage",
+    "SF6-free",
+    "Python"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 2026-12-08 (ref. R0153910) with live 'Apply now' button (checked 2026-12-08)"
   },
   {
    "id": "hoppecke-werkstudent-generative-ki-prozessanalyse-2027",
@@ -2487,6 +2696,65 @@
    "found": "2026-12-07T13:45:00Z",
    "status": "open",
    "statusNote": "Open. Posted 30 Nov 2026 on IPVF recruitment page for a March 2027 start (checked 2026-12-07)"
+  },
+  {
+   "id": "jm-electrical-controls-graduate-engineer-graduate-engin-2027",
+   "title": "Electrical Controls Graduate Engineer (Graduate Engineering Programme)",
+   "org": "Johnson Matthey plc",
+   "location": "Royston, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Rotational graduate engineer: controls, instrumentation, power systems, commissioning and energy/emissions monitoring.",
+   "requirements": "Bachelor's in process controls engineering or similar (min. 2.1); relocation flexibility.",
+   "paid": "Yes (salary not stated; benefits, bonus opportunity, pension)",
+   "duration": "Three placements across JM sites, then a first role; starts September 2027",
+   "details": "English-language posting for Johnson Matthey's Graduate Engineering Programme, starting September 2027 with a global induction in the UK. The posting lists an in-person assessment centre in November 2026 but was posted about 6 days ago and still accepts applications. Nationality or right-to-work rules are not stated, and graduates must relocate to any JM site. The controls, instrumentation and energy/emission monitoring work fits an energy-engineering graduate interested in process control, but there is no explicit ML element.",
+   "deadline": "not stated",
+   "source": "Directory crawl → matthey.wd3.myworkdayjobs.com",
+   "url": "https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site/job/Royston---UK/Electrical-Controls-Graduate-Engineer_R-015592-1",
+   "tags": [
+    "graduate scheme",
+    "controls",
+    "instrumentation",
+    "UK"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting R-015592 shows 'Posted 6 Days Ago' with a live Apply button (checked 2026-12-08)"
+  },
+  {
+   "id": "jm-electrical-graduate-engineer-graduate-engineering-pr-2027",
+   "title": "Electrical Graduate Engineer (Graduate Engineering Programme)",
+   "org": "Johnson Matthey plc",
+   "location": "Royston, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Rotational graduate engineer: plant power systems, drives, commissioning, energy and emissions monitoring.",
+   "requirements": "Bachelor's in electrical engineering (min. 2.1); willing to relocate between JM sites.",
+   "paid": "Yes (salary not stated; benefits, bonus opportunity, pension)",
+   "duration": "Three placements across JM sites, then a first role; total length not stated",
+   "details": "English-language posting for Johnson Matthey's Graduate Engineering Programme in Group Engineering, with mentoring toward Chartered Engineer status. Graduates must be geographically flexible and relocate to any JM site for three placements; nationality or right-to-work rules are not stated. The work covers AC power systems, motors and drives, and energy, water, waste and emission monitoring for sustainability, which suits an energy-engineering MSc graduate with an electrical background. There is no ML content.",
+   "deadline": "not stated",
+   "source": "Directory crawl → matthey.wd3.myworkdayjobs.com",
+   "url": "https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site/job/Royston---UK/Electrical-Graduate-Engineer_R-015593-1",
+   "tags": [
+    "graduate scheme",
+    "power systems",
+    "sustainability",
+    "UK",
+    "chartership"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting R-015593 shows 'Posted 6 Days Ago' with a live Apply button; advert runs for at least 2 weeks (checked 2026-12-08)"
   },
   {
    "id": "kit-aifb-phd-data-driven-simulation-digital-twins-2027",
@@ -3203,6 +3471,66 @@
    "statusNote": "Open. Live on Mott MacDonald careers with 'Apply now'; TargetJobs shows apply-by 31/12/2026, may close earlier (checked 2026-12-08)"
   },
   {
+   "id": "mvv-working-student-climate-protection-and-heat-solutions-m-2027",
+   "title": "Working Student Climate Protection and Heat Solutions (m/f/d)",
+   "org": "MVV Regioplan GmbH (MVV Energie group)",
+   "location": "Mannheim, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Work packages in municipal heat planning, sustainable heat supply and feasibility studies",
+   "requirements": "Advanced studies in energy/mechanical/process engineering; Excel, ideally simulation tools",
+   "paid": "not stated",
+   "duration": "Part-time, fixed-term (length not stated); start immediately",
+   "details": "German-language posting for a part-time, partly remote working-student role at MVV's planning and engineering subsidiary; application by email to bewerbung@mvv-regioplan.de. No explicit nationality restriction stated; German working-student status implies enrolment as a student. Strong fit for an energy-engineering MSc: heat-transition concepts, energy-system calculations and simulation for municipalities and utilities, though no explicit ML element.",
+   "deadline": "not stated",
+   "source": "Directory crawl → mvv.de",
+   "url": "https://www.mvv.de/karriere/jobportal/job/werkstudent-klimaschutz-und-waermeloesungen-m-w-d",
+   "tags": [
+    "Working student",
+    "Heat planning",
+    "Energy transition",
+    "District heating"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed in MVV job portal (ref. 2026-0324), start 'ab sofort', email application active (checked 2026-12-08)"
+  },
+  {
+   "id": "nadara-junior-energy-specialist-intern-2027",
+   "title": "Junior Energy Specialist - Intern",
+   "org": "Nadara (formerly Renantis)",
+   "location": "Trezzano sul Naviglio, Italy",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Feasibility studies, demand-response and ancillary-services market analysis using a microgrid simulator.",
+   "requirements": "Master's in energy/electrical engineering; data analytics; Python/MATLAB a plus; fluent English and Italian.",
+   "paid": "Yes: EUR 800 internship allowance plus daily meal vouchers",
+   "duration": "not stated",
+   "details": "Full-time internship in the Business Development and Regulatory Affairs unit near Milan, with 50% smart working. Requires fluent Italian and English and asks for a Master's degree in energy or electrical engineering, so it suits recent graduates or students finishing their MSc. No nationality restrictions stated. Close fit to an energy-engineering profile (BESS, smart grids, ancillary services) with data-analytics work, though not explicitly ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → nadara.wd3.myworkdayjobs.com",
+   "url": "https://nadara.wd3.myworkdayjobs.com/External/job/Trezzano-sul-Naviglio/Junior-Energy-Specialist---Intern_R0001581",
+   "tags": [
+    "ancillary services",
+    "demand response",
+    "microgrid",
+    "Italian required"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday requisition R0001581 marked '(Open)' with live 'Apply' button, posted 30+ days ago (checked 2026-12-08)"
+  },
+  {
    "id": "nationalgas-design-coordinator-engineering-graduate-2027",
    "title": "Design Coordinator - Engineering Graduate (UK Wide)",
    "org": "National Gas Transmission plc",
@@ -3219,7 +3547,7 @@
    "paid": "Yes - starting salary GBP 34,646 plus pension and benefits",
    "duration": "18-month fixed-term graduate programme",
    "details": "English-language posting in National Gas's Major Programmes Control Systems team, with regular travel to project sites across the UK. Candidates need the right to work in the UK for the whole programme, eligibility for National Security Vetting/SC clearance, and a full UK driving licence by the start date. Mechanical engineering is listed explicitly as a suitable degree, and the work is engineering design on energy-transmission infrastructure, so it suits an energy-engineering MSc graduate with a mechanical BSc.",
-   "deadline": "not stated",
+   "deadline": "2026-11-08",
    "source": "Directory crawl → jobs.nationalgas.com",
    "url": "https://jobs.nationalgas.com/job/Sherwood-Park-Design-Coordinator-Engineering-Graduate-%28UK-Wide%29-NG15-0ED/1371299055/",
    "tags": [
@@ -3229,8 +3557,94 @@
     "UK"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "check",
-   "statusNote": "Posting text says 'Applications close on Sunday 8th November 2026' although the page still shows an Apply button and a 24 Nov 2026 date; likely closed — confirm before applying (checked 2026-12-08)."
+   "status": "closed",
+   "statusNote": "Closed: posting states applications closed on 8 Nov 2026 (checked 2026-12-08)."
+  },
+  {
+   "id": "navantia-graduate-marine-engineer-2027",
+   "title": "Graduate Marine Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Bristol, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Support ship concept design, marine systems integration, calculations and technical documentation",
+   "requirements": "Bachelor's or master's (or expected) in marine/mechanical engineering; UK work eligibility",
+   "paid": "Yes - competitive base pay (amount not stated), company pension",
+   "duration": "Fixed term (length not stated); start approx. 16 August 2027",
+   "details": "Graduate role in English in Bristol for naval, government and commercial ship design projects, with support towards Chartered Engineer status. Candidates must be eligible to work in the UK, be willing to travel and complete BPSS security clearance. Explicitly open to master's graduates; fits a mechanical/energy MSc through marine machinery and systems engineering, though without an ML focus.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164746905-graduate-marine-engineer-",
+   "tags": [
+    "Graduate",
+    "Marine engineering",
+    "Ship design"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting lists 'Closing date - 4/1/27' and 'I'm interested' apply button is live (checked 2026-12-08)"
+  },
+  {
+   "id": "navantia-graduate-marine-systems-engineer-2027",
+   "title": "Graduate Marine Systems Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Belfast, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Design and integration of shipboard piping, HVAC, fuel, hydraulic and machinery systems",
+   "requirements": "MEng (or expected) in marine/mechanical engineering or related; UK work eligibility; security clearance",
+   "paid": "Yes - competitive base pay (amount not stated), company pension",
+   "duration": "Fixed term (length not stated); start approx. 16 August 2027",
+   "details": "Graduate role in English at the Belfast new-build site, with assessment centres 18-29 January 2027 and support towards Chartered Engineer status. Candidates must be eligible to work in the UK and complete BPSS security clearance (defence programmes). Fits an energy/mechanical MSc through fluid flow, heat transfer, pumping and system-performance analysis on naval and offshore-energy vessels; no ML component.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164739760-graduate-marine-systems-engineer",
+   "tags": [
+    "Graduate",
+    "Marine systems",
+    "Heat transfer",
+    "Defence"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting lists 'Closing date - 4/1/27' and 'I'm interested' apply button is live (checked 2026-12-08)"
+  },
+  {
+   "id": "navantia-graduate-testing-and-commissioning-engineer-2027",
+   "title": "Graduate Testing and Commissioning Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Belfast, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Testing, inspection and commissioning of shipboard mechanical, electrical and control systems",
+   "requirements": "MEng (or expected) in mechanical/electrical/marine/systems engineering; UK work eligibility; clearance",
+   "paid": "Yes - competitive base pay (amount not stated), company pension",
+   "duration": "Fixed term (length not stated); start approx. 16 August 2027",
+   "details": "Graduate role in English at the Belfast new-build site, assessment centres 18-29 January 2027, with a path to CEng registration. Candidates must be eligible to live and work in the UK and obtain BPSS/security clearance for defence programmes. Fits a mechanical/energy MSc via hands-on commissioning, fault finding and integrated systems testing; data analysis is limited to reporting and there is no ML component.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164738029-graduate-testing-and-commissioning-engineer",
+   "tags": [
+    "Graduate",
+    "Commissioning",
+    "Marine",
+    "Defence"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting lists 'Closing date - 4/1/27' and 'I'm interested' apply button is live (checked 2026-12-08)"
   },
   {
    "id": "navantia-uk-graduate-automation-controls-2027",
@@ -3787,8 +4201,8 @@
     "gas grid"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Page live with 'Jetzt bewerben!' button; applications accepted as long as the ad is online (checked 2026-12-06)"
+   "status": "closed",
+   "statusNote": "Closed: posting removed (HTTP 410, 'Stellenausschreibung konnte nicht gefunden werden') (checked 2026-12-08)."
   },
   {
    "id": "orsted-grad-2027",
@@ -3964,6 +4378,37 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Job page live with 'Jetzt bewerben' (Apply) button; structured data validThrough 2026-12-24 (checked 2026-12-06)"
+  },
+  {
+   "id": "qmul-phd-intelligent-control-future-power-systems-2027",
+   "title": "PhD Studentship: Intelligent Optimisation and Control for Future Power Systems",
+   "org": "Queen Mary University of London",
+   "location": "London, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "ML/optimisation-driven control of distribution networks, microgrids and distributed energy resources",
+   "requirements": "Power/electrical engineering or CS/AI background; strong Python; machine learning knowledge",
+   "paid": "Home-rate fees plus London stipend (£22,618/yr in 2026/27)",
+   "duration": "3 years",
+   "details": "Taught in English; non-native speakers need an English certificate. International applicants may apply but must cover the difference between home and international fees themselves. Covers renewable integration, network-constrained DER optimisation and ML-based grid control, a strong fit for an energy-engineering MSc with ML interests. Needs CV, cover letter, 3-page proposal and 2 references.",
+   "deadline": "2027-02-28",
+   "source": "Job boards → qmul.ac.uk",
+   "url": "https://www.qmul.ac.uk/eecs/phd/phd-studentships/intelligent-optimisation-and-control-for-future-power-systems/",
+   "tags": [
+    "power systems",
+    "machine learning",
+    "DER",
+    "smart grid"
+   ],
+   "found": "2026-12-08T13:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 28 Feb 2027, rolling review from Dec 2026 so may fill early; international fee gap not covered (checked 2026-12-08)."
   },
   {
    "id": "qub-rolls-royce-geometry-ai-design-phd-2027",
@@ -4412,8 +4857,8 @@
     "start-up"
    ],
    "found": "2026-12-07T13:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Personio posting live with apply button (checked 2026-12-07)"
+   "status": "closed",
+   "statusNote": "Closed: Personio posting now returns 404 (removed) (checked 2026-12-08)."
   },
   {
    "id": "soli-pv-b2b-study-engineer-intern-2027",
@@ -4500,8 +4945,8 @@
     "French"
    ],
    "found": "2026-12-07T13:45:00Z",
-   "status": "check",
-   "statusNote": "Ad still live with apply button, but it was posted 29 Jul 2026 for an October 2026 start; confirm it is still being filled (checked 2026-12-07)."
+   "status": "closed",
+   "statusNote": "Closed: VINCI posting now returns 404 / vacancy error (removed) (checked 2026-12-08)."
   },
   {
    "id": "tampere-composites-multiscale-phd-2027",
@@ -4563,6 +5008,37 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Oracle page live, apply before 31 Jan 2027 (checked 2026-12-07)."
+  },
+  {
+   "id": "thyssenkrupp-intern-working-student-data-engineer-microsoft-2027",
+   "title": "Intern / Working Student Data Engineer – Microsoft Fabric & AI (all genders welcome)",
+   "org": "thyssenkrupp nucera AG & Co. KGaA",
+   "location": "Dortmund, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build Microsoft Fabric data pipelines and prepare enterprise/plant data for AI use cases.",
+   "requirements": "Enrolled student in computer science, data engineering, IT or comparable; Python; very good English.",
+   "paid": "Yes - 'competitive remuneration' stated; amount not stated",
+   "duration": "not stated (part-time, fixed-term; start date flexible)",
+   "details": "Part-time, fixed-term, hybrid student role in the Information, Digitalization & AI function of thyssenkrupp nucera, an electrolysis technology company for chlor-alkali and green hydrogen. Very good English required; German not listed as a requirement; no nationality restrictions stated. Field of study is listed as computer science or comparable, so an energy-engineering student would need to show programming and data skills. Fits ML interests (RAG, ML data preparation, plant/operational data) within a green-hydrogen company.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.thyssenkrupp.com",
+   "url": "https://jobs.thyssenkrupp.com/de/job/Intern-_-Working-Student-Data-Engineer-–-Microsoft-Fabric-AI-all-genders-welcome-Dortmund/978914",
+   "tags": [
+    "green hydrogen",
+    "data engineering",
+    "AI",
+    "Microsoft Fabric",
+    "hybrid"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 06.12.2026, status 'Laufende Rekrutierung, Eintrittsdatum flexibel' (ongoing recruitment) with live 'Jetzt bewerben' button (checked 2026-12-08)"
   },
   {
    "id": "totalenergies-climate-data-wind-intern-2027",
@@ -5047,6 +5523,35 @@
    "statusNote": "Open. Last application date 15 Jan 2027, apply button live (checked 2026-12-08)"
   },
   {
+   "id": "uppsala-phd-student-in-chemistry-with-a-specialisation-in-an-2027",
+   "title": "PhD student in Chemistry with a specialisation in Anodeless Sodium-ion Batteries",
+   "org": "Uppsala University (Department of Chemistry - Ångström Laboratory)",
+   "location": "Uppsala, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Develop electrolytes and electrochemical techniques for anodeless sodium-ion batteries",
+   "requirements": "Master's in chemistry/engineering/materials; lab and battery-materials experience; very good English",
+   "paid": "Yes - salaried employment on fixed salary ladder",
+   "duration": "not stated (temporary doctoral employment, start as agreed)",
+   "details": "Full-time salaried PhD in English with industrial collaboration (Altris AB, Polestar) and a 6-month placement at Humboldt University of Berlin. No nationality restriction stated; the position may be subject to security vetting, and up to 20% teaching may be included. Fits an energy-engineering MSc interested in grid and EV storage, but it is lab-heavy electrochemistry requiring prior battery-materials experience and has no ML component.",
+   "deadline": "2026-12-23",
+   "source": "Directory crawl → uu.se",
+   "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=989218",
+   "tags": [
+    "Batteries",
+    "Sodium-ion",
+    "Energy storage",
+    "Electrochemistry"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 2026-11-12, applications by 23 December 2026, 'Apply for position' link live (checked 2026-12-08)"
+  },
+  {
    "id": "utwente-phd-hv-power-conversion-spacecraft-2027",
    "title": "PhD position: High-voltage power conversion for electric-propulsion spacecraft (MSCA BESCAPE joint doctorate)",
    "org": "University of Twente – Faculty EEMCS (with Universidad Miguel Hernández and ESA)",
@@ -5460,6 +5965,37 @@
    "found": "2026-12-08T02:00:00Z",
    "status": "open",
    "statusNote": "Open. Page live with Apply button; no deadline stated (checked 2026-12-08)"
+  },
+  {
+   "id": "zhaw-phd-student-in-high-throughput-solar-cell-characterizat-2027",
+   "title": "PhD Student in High-Throughput Solar Cell Characterization (100%)",
+   "org": "ZHAW Zurich University of Applied Sciences",
+   "location": "Winterthur, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "phd",
+    "renew",
+    "energy",
+    "mech"
+   ],
+   "mlFit": false,
+   "role": "Build robotic/automated platforms for high-throughput perovskite solar-cell characterization and stability testing.",
+   "requirements": "Master's in mechatronics, EE, ME, robotics, physics; automation/instrumentation experience; good English.",
+   "paid": "Yes (salaried temporary employment; ZHAW salary classes, amount not stated)",
+   "duration": "not stated (temporary employment; start as soon as possible or by agreement)",
+   "details": "Employed PhD position in the Novel Semiconductor Devices team, School of Engineering; posting is in English and requires good English. No nationality or fee restrictions are stated. Fits an energy-engineering MSc student through photovoltaics, degradation analysis and data acquisition; machine vision is listed as a plus, but the role is mainly hardware/automation rather than ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → zhaw.ch",
+   "url": "https://www.zhaw.ch/en/jobs/job-offers/job-detail/3a552a89-b1a8-4305-b36b-44bf621c8a65",
+   "tags": [
+    "photovoltaics",
+    "perovskite",
+    "automation",
+    "robotics"
+   ],
+   "found": "2026-12-08T14:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with active 'Apply' link to the online application system (posted 2026-06-19, no closing date given) (checked 2026-12-08)"
   }
  ]
 }
