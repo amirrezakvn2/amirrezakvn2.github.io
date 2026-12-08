@@ -4,68 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trip Radar</title>
-<meta name="claude:search" content="A Windows Phone style planner for a short winter city break from Milan: three swipeable pivot tabs to pick dates on a small calendar and a destination flight, pick a stay for two, and see the total trip price. Metro design, flat colour city tiles, refreshed daily.">
+<meta name="claude:search" content="A Windows Phone style planner for a short winter city break from Milan: three swipeable pivot tabs to pick dates on a small calendar and a destination flight, pick a stay for two with its own check-in calendar, and see the total trip price. Metro design, flat colour city tiles, night mode switch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday tool, a personal holiday hunt, sibling of jobs radar
-   IDEA a Windows Phone start screen: live tiles on top, a swipeable pivot below (fly, sleep, go)
-   PICTURE three live tiles flipping through the cheapest offers, then the destination tiles
-   COLOUR black / white ground; cobalt, magenta, emerald tiles, city tiles from the metro palette
+   IDEA a Windows Phone pivot app: three swipeable steps (fly, sleep, go), flat tiles, plain words
+   PICTURE the December calendar and the destination tiles, one colour per city
+   COLOUR black / white ground; cyan accent; city tiles from the metro palette
    TYPE Segoe UI / Segoe WP where installed, Open Sans fallback, light 300 for headers
-   LAYOUT live tiles, pivot headers, one hint line, the list; detail turns in from the right */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--sub:light-dark(#5a5a5a,#a6a6a6);--line:light-dark(#d6d6d6,#2b2b2b);--acc:#1ba1e2;--cobalt:#0050ef;--teal:#00aba9;--emerald:#008a00;--magenta:#d80073;--orange:#c9510c;--steel:#647687;--indigo:#6a00ff;--crimson:#a20025}
+   LAYOUT title bar with start over + night switch, pivot headers, calendar, list; detail turns in from the right */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--sub:light-dark(#5a5a5a,#a6a6a6);--line:light-dark(#d6d6d6,#333);--acc:#1ba1e2;--emerald:#008a00}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif}
-.wrap{max-width:1100px;margin:0 auto;padding:28px max(5vw,16px) 64px}
-.app{font-size:15px;font-weight:600;text-transform:uppercase;margin:0 0 2px}
-h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-.03em;margin:0 0 8px;text-transform:lowercase}
-.status{color:var(--sub);font-size:14px;margin:0 0 22px}
-.status b{color:var(--ink);font-weight:600}
-.key{margin:-12px 0 22px;padding:8px 12px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 9%,transparent);font-size:15px;max-width:70ch}
+.wrap{max-width:1100px;margin:0 auto;padding:20px max(5vw,16px) 64px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-weight:300;font-size:clamp(40px,8vw,64px);line-height:1;letter-spacing:-.03em;margin:0;text-transform:lowercase}
+.tools{display:flex;gap:16px;align-items:center}
+.reset{background:none;border:0;color:var(--sub);font-family:inherit;font-weight:600;font-size:13px;text-transform:lowercase;cursor:pointer;min-height:44px;padding:0}
+.reset:hover{color:var(--acc)}
+.theme{display:flex;align-items:center;gap:8px;background:none;border:0;color:var(--ink);font-family:inherit;font-weight:600;font-size:13px;cursor:pointer;padding:0;text-transform:lowercase;min-height:44px}
+.sw{width:46px;height:22px;border:2px solid var(--ink);position:relative;display:inline-block}
+.knob{position:absolute;top:2px;left:2px;width:14px;height:14px;background:var(--ink);transition:transform .12s}
+.theme[aria-pressed=true] .sw{background:var(--acc);border-color:var(--acc)}
+.theme[aria-pressed=true] .knob{transform:translateX(24px);background:#fff}
+.reset:focus-visible,.theme:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.key{margin:16px 0 18px;padding:8px 12px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);font-size:15px;max-width:70ch}
 .key b{font-weight:600}
-.pp{font-size:12px;font-weight:600;opacity:.9}
-/* live tiles */
-.lt{position:relative;border:0;padding:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer;perspective:600px;transition:transform .15s;-webkit-tap-highlight-color:transparent}
-.lt.wide{grid-column:span 2}
-.lt .f,.lt .b{position:absolute;inset:0;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .7s cubic-bezier(.4,0,.2,1)}
-.lt .b{transform:rotateX(-180deg);background:color-mix(in srgb,var(--c) 80%,#000)}
-.lt.flip .f{transform:rotateX(180deg)}.lt.flip .b{transform:rotateX(0)}
-.lt:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.big{font-weight:300;font-size:46px;line-height:1;letter-spacing:-.03em;white-space:nowrap}
-.lt.wide .big{font-size:54px}
-.l1{font-size:15px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.l2{font-size:13px;opacity:.88;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.lbl{font-size:14px}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
 /* pivot */
-.tabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:0 0 6px;white-space:nowrap}
+.tabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:0 0 10px;white-space:nowrap}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;background:none;border:0;padding:0;color:var(--sub);font-family:inherit;font-weight:300;font-size:clamp(28px,5vw,40px);text-transform:lowercase;cursor:pointer;opacity:.5;min-height:48px}
 .tabs button[aria-selected=true]{color:var(--ink);opacity:1}
 .tabs button:focus-visible{outline:2px solid var(--acc)}
 .tabs .n{font-size:.45em;font-weight:600;vertical-align:super;margin-right:4px;color:var(--acc)}
-.hint{color:var(--sub);font-size:15px;margin:0 0 14px;max-width:70ch}
-.hint b{color:var(--ink);font-weight:600}
 .pane{min-height:50vh;touch-action:pan-y}
-.chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}
-.chips button,.btn{background:none;border:2px solid var(--line);color:var(--ink);font:600 13px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;padding:4px 10px;min-height:38px;cursor:pointer;text-transform:lowercase;font-variant-numeric:tabular-nums;text-decoration:none;display:inline-flex;align-items:center}
+.hint{color:var(--sub);font-size:15px;margin:0 0 12px;max-width:70ch}
+.hint b{color:var(--ink);font-weight:600}
+.glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:4px 0 8px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
+.chips button,.btn{background:none;border:2px solid var(--line);color:var(--ink);font:600 13px "Segoe UI","Segoe WP","Open Sans",system-ui,sans-serif;padding:4px 10px;min-height:40px;cursor:pointer;text-transform:lowercase;text-decoration:none;display:inline-flex;align-items:center;font-variant-numeric:tabular-nums}
 .chips button[aria-pressed=true],.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
 .chips button:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.filters{margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:6px}
 /* calendar */
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:540px;margin:0 0 10px}
-.cal .wd{font-size:12px;font-weight:600;color:var(--sub);text-transform:lowercase;padding-left:2px}
-.cal button,.cal .x{min-height:58px;border:2px solid var(--line);background:none;color:var(--ink);font:inherit;display:flex;flex-direction:column;justify-content:space-between;padding:4px 6px;text-align:left;cursor:pointer}
+.cal .wd{font-size:12px;font-weight:600;color:var(--sub);padding-left:2px}
+.cal button,.cal .x{min-height:60px;border:2px solid var(--line);background:none;color:var(--ink);font:inherit;display:flex;flex-direction:column;justify-content:space-between;padding:4px 6px;text-align:left;cursor:pointer}
 .cal .x{border-color:transparent;color:var(--sub);opacity:.4;cursor:default}
 .cal .d{font-size:21px;font-weight:300;line-height:1}
 .cal .p{font-size:12px;line-height:1.15;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
-.cal button.ret .p{color:var(--ink)}
 .cal button:disabled{opacity:.35;cursor:default}
 .cal button.rng{background:color-mix(in srgb,var(--acc) 16%,transparent);border-color:transparent}
-.cal button.ret{border-color:var(--acc)}
+.cal button.ret{border-color:var(--acc)}.cal button.ret .p{color:var(--ink)}
 .cal button.sel{background:var(--acc);border-color:var(--acc);color:#fff}.cal button.sel .p{color:#fff}
 .cal button:not(:disabled):hover{border-color:var(--acc)}
 .cal button:focus-visible{outline:3px solid var(--ink);outline-offset:1px}
@@ -73,26 +66,31 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .calbar b{color:var(--ink);font-weight:600}
 /* city tiles */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
-.grid .lt{min-height:160px}
+.lt{position:relative;min-height:150px;border:0;padding:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer;perspective:600px;transition:transform .15s;-webkit-tap-highlight-color:transparent}
+.lt .f,.lt .b{position:absolute;inset:0;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;background:var(--c);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.lt .b{transform:rotateX(-180deg);background:color-mix(in srgb,var(--c) 80%,#000)}
+.lt.flip .f{transform:rotateX(180deg)}.lt.flip .b{transform:rotateX(0)}
+.lt:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.lt.pick .f,.lt.pick .b{box-shadow:inset 0 0 0 4px #fff}
+.big{font-weight:300;font-size:44px;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.pp{font-size:12px;font-weight:600;opacity:.9}
 .nm{font-size:21px;line-height:1.1}
 .tag{font-size:12px;font-weight:600;background:rgba(255,255,255,.22);padding:0 6px;align-self:flex-start;white-space:nowrap}
-.lt.pick .f,.lt.pick .b{box-shadow:inset 0 0 0 4px #fff}
+.l1{font-size:15px;font-weight:600}.l2{font-size:13px;opacity:.88}
 /* rows */
-.row{display:grid;grid-template-columns:8px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
-.row .bar{align-self:stretch;background:var(--c)}
-.rt{font-size:20px;line-height:1.2;margin:0}
+.row{display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.row .cb{align-self:stretch;background:var(--c)}
+.rt{font-size:19px;line-height:1.2;margin:0}
 .ro{color:var(--sub);font-size:14px;margin:2px 0 8px}
 .rp{text-align:right;white-space:nowrap}
-.rp b{display:block;font-weight:300;font-size:32px;line-height:1}
-.rp small{color:var(--sub);font-size:13px}
-.acts{display:flex;flex-wrap:wrap;gap:6px}
-.row.on .rt::after{content:" · chosen";color:var(--acc);font-size:14px;font-weight:600}
-.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 22px}
-.sum>div{background:var(--c);color:#fff;padding:10px 12px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
-.sum .big{font-size:40px}
+.rp b{display:block;font-weight:300;font-size:30px;line-height:1}
+.rp small{color:var(--sub);font-size:12.5px}
+.row.on{background:color-mix(in srgb,var(--acc) 9%,transparent)}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.sum>div{background:var(--c);color:#fff;padding:10px 12px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.sum .big{font-size:38px}
 .sum .ph{background:none;border:2px dashed var(--line);color:var(--sub)}
-.empty{padding:28px 0;color:var(--sub);font-size:19px;font-weight:300;max-width:56ch}
-.glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:6px 0 4px;color:var(--sub)}
+.empty{padding:20px 0;color:var(--sub);font-size:19px;font-weight:300;max-width:56ch}
 .note{color:var(--sub);font-size:13px;margin-top:30px;max-width:75ch}
 /* detail */
 .detail{position:fixed;inset:0;z-index:20;background:color-mix(in srgb,var(--bg) 40%,transparent);overflow-y:auto;perspective:1400px}
@@ -101,36 +99,41 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 @keyframes turnin{from{opacity:0;transform:rotateY(-80deg)}}
 @keyframes turnout{to{opacity:0;transform:rotateY(70deg)}}
 .dclose{background:none;border:0;color:var(--ink);font-family:inherit;font-weight:300;font-size:22px;cursor:pointer;min-height:44px;padding:0}
-.dt{font-weight:300;font-size:clamp(34px,6vw,48px);line-height:1.05;letter-spacing:-.02em;margin:4px 0 4px;text-transform:lowercase}
+.dt{font-weight:300;font-size:clamp(34px,6vw,48px);line-height:1.05;letter-spacing:-.02em;margin:4px 0;text-transform:lowercase}
 .opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;border-top:1px solid var(--line);padding:14px 4px}
 .opt.mine{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .opt .acts{margin-top:8px}
-.opt .p{font-weight:300;font-size:26px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.1}.opt .p small{font-size:12px;font-weight:600;white-space:nowrap}
-.opt .lo{color:var(--emerald);font-weight:600;font-size:13px}
+.opt .p{font-weight:300;font-size:26px;text-align:right;line-height:1.1;font-variant-numeric:tabular-nums}
+.opt .p small{font-size:12px;font-weight:600;white-space:nowrap}
+.lo{color:var(--emerald);font-weight:600}
 /* motion */
 .casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*35ms);transform-origin:0 50%}
 @keyframes feather{from{opacity:0;transform:perspective(900px) rotateY(-70deg) translateX(-14px)}}
 .sl{animation:slidel .35s cubic-bezier(.1,.9,.2,1)}.sr{animation:slider .35s cubic-bezier(.1,.9,.2,1)}
 @keyframes slidel{from{opacity:0;transform:translateX(70px)}}@keyframes slider{from{opacity:0;transform:translateX(-70px)}}
-@media(prefers-reduced-motion:reduce){.casc>*,.sl,.sr,.dpanel,.detail.leaving .dpanel{animation:none}.lt .f,.lt .b{transition:none}}
-@media(max-width:640px){.cal button,.cal .x{min-height:60px;padding:3px 4px}.cal .d{font-size:18px}.cal .p{font-size:11px}.big{font-size:36px}.lt.wide .big{font-size:42px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .lt{min-height:140px}.nm{font-size:17px}.sum{grid-template-columns:1fr}.sum>div{min-height:96px}.rp b{font-size:26px}.row{grid-template-columns:6px minmax(0,1fr) auto;gap:10px}}
+@media(prefers-reduced-motion:reduce){.casc>*,.sl,.sr,.dpanel,.detail.leaving .dpanel{animation:none}.lt .f,.lt .b,.knob{transition:none}}
+@media(max-width:640px){.cal button,.cal .x{min-height:60px;padding:3px 4px}.cal .d{font-size:18px}.cal .p{font-size:11px}.big{font-size:34px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lt{min-height:136px}.nm{font-size:17px}.sum{grid-template-columns:1fr}.sum>div{min-height:90px}.rp b{font-size:24px}.row{gap:10px}.tools{gap:12px}.theme .tl{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p class="app">from milan · 22–30 dec · 2 adults</p>
-  <h1>trip radar</h1>
-  <p class="status" id="status">loading prices…</p>
-  <p class="key"><b>Flight prices are round trips</b>: Milan → city and back again, <b>per person</b>. Stay prices are the <b>total for both of you</b>.</p>
+  <div class="bar">
+    <h1>trip radar</h1>
+    <div class="tools">
+      <button class="reset" id="reset" title="Clear dates, flight and stay">start over</button>
+      <button class="theme" id="theme" aria-pressed="false" aria-label="Night mode"><span class="sw"><span class="knob"></span></span><span class="tl">night</span></button>
+    </div>
+  </div>
+  <p class="key"><b>Flights are round trips</b> from Milan, price <b>per person</b>. <b>Stays</b> are the total for <b>2 adults</b>.</p>
   <div class="tabs" role="tablist" id="tabs" aria-label="steps">
     <button role="tab" data-tab="flights"><span class="n">1</span>flights</button>
     <button role="tab" data-tab="stays"><span class="n">2</span>stays</button>
     <button role="tab" data-tab="trip"><span class="n">3</span>trip</button>
   </div>
   <div class="pane" id="pane" role="tabpanel"></div>
-  <p class="note">Flights: cheapest Google Flights round-trip fare (there and back) per person from Malpensa, Linate or Bergamo, hand luggage only. Stays: cheapest 2–5★ hotels and holiday rentals for 2 adults (Booking.com, Expedia, Hotels.com, Vrbo and others), 3.5★ reviews or better, no hostels. Airbnb isn't included: use the airbnb buttons. Check the final price before you pay.</p>
+  <p class="note" id="note">Flights: cheapest Google Flights round trip from Malpensa, Linate or Bergamo, hand luggage only. Stays: cheapest 2–5★ hotels and holiday rentals (Booking.com, Expedia, Hotels.com, Vrbo and others), rated 3.5 or better, no hostels; Airbnb isn't included, use the airbnb button. Check the final price before you pay.</p>
 </div>
-<div id="detail" class="detail" hidden role="dialog" aria-modal="true" aria-label="Pick dates">
+<div id="detail" class="detail" hidden role="dialog" aria-modal="true" aria-label="Dates for this city">
   <div class="dpanel" id="dpanel"><button class="dclose" id="dclose" aria-label="Back">‹ back</button><div id="dbody"></div></div>
 </div>
 <script>
@@ -145,19 +148,29 @@ const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const fd=s=>{const d=pd(s);return WD[d.getDay()]+" "+d.getDate()};
 const span=k=>fd(k.slice(0,10))+" → "+fd(k.slice(11))+" dec";
 const nightsOf=k=>Math.round((pd(k.slice(11))-pd(k.slice(0,10)))/864e5);
-const ago=iso=>{const m=(Date.now()-new Date(iso))/6e4;return m<90?Math.round(m)+" min ago":m<2880?Math.round(m/60)+" h ago":Math.round(m/1440)+" days ago"};
+const iso=d=>`2026-12-${String(d).padStart(2,"0")}`;
 const store={get(k,d){try{const v=localStorage.getItem("tr-"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("tr-"+k,JSON.stringify(v))}catch(e){}}};
 const RM=matchMedia("(prefers-reduced-motion:reduce)");
 const TABS=["flights","stays","trip"];
 let S={flights:{},stays:{}},tab=TABS.includes(location.hash.slice(1))?location.hash.slice(1):store.get("tab","flights");
 let fDep=store.get("dep",null),fRet=store.get("ret",null),fKind=store.get("kind","all");
-let pickF=store.get("pickF",null),pickS=store.get("pickS",null);
+let sCity=store.get("scity",null),sIn=store.get("sin",null),sOut=store.get("sout",null);
+let pickF=store.get("pickF",null),pickS=store.get("pickS",null),moreStays=false;
+const save=()=>{store.set("dep",fDep);store.set("ret",fRet);store.set("kind",fKind);store.set("scity",sCity);store.set("sin",sIn);store.set("sout",sOut);store.set("pickF",pickF);store.set("pickS",pickS)};
+
+/* night mode */
+const root=document.documentElement;
+const isDark=()=>root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+{const t=store.get("theme",null);if(t)root.dataset.theme=t}
+const syncTheme=()=>$("theme").setAttribute("aria-pressed",isDark());
+$("theme").onclick=()=>{root.dataset.theme=isDark()?"light":"dark";store.set("theme",root.dataset.theme);syncTheme()};
+syncTheme();
 
 /* links */
 const gf=(iata,k)=>"https://www.google.com/travel/flights?q="+encodeURIComponent(`Flights to ${iata} from MIL on ${k.slice(0,10)} through ${k.slice(11)} for 2 adults`);
+const sky=(iata,k)=>`https://www.skyscanner.it/trasporti/voli/mila/${encodeURIComponent(String(iata).toLowerCase())}/${k.slice(2,10).replace(/-/g,"")}/${k.slice(13).replace(/-/g,"")}/?adultsv2=2`;
 const bk=(q,k)=>"https://www.booking.com/searchresults.html?"+new URLSearchParams({ss:q,checkin:k.slice(0,10),checkout:k.slice(11),group_adults:2,no_rooms:1});
 const ab=(city,k)=>"https://www.airbnb.com/s/"+encodeURIComponent(city)+"/homes?"+new URLSearchParams({checkin:k.slice(0,10),checkout:k.slice(11),adults:2});
-const sky=(iata,k)=>`https://www.skyscanner.it/trasporti/voli/mila/${encodeURIComponent(String(iata).toLowerCase())}/${k.slice(2,10).replace(/-/g,"")}/${k.slice(13).replace(/-/g,"")}/?adultsv2=2`;
 const A=(href,t)=>`<a class="btn" href="${esc(href)}" target="_blank" rel="noopener">${t}</a>`;
 
 /* data */
@@ -168,76 +181,86 @@ function staysFor(city,k){
   const ex=S.stays[city+"|"+k];if(ex&&ex.items&&ex.items.length)return{items:ex.items,exact:true};
   let best=null;for(const v of Object.values(S.stays)){if(v.city!==city||!v.items||!v.items.length)continue;const n=nightsOf(v.pair);
     const items=v.items.map(i=>{const night=i.night||Math.round(i.total/n);return{...i,night,total:night*nightsOf(k)}}).sort((a,b)=>a.total-b.total);
-    if(!best||items[0].total<best.items[0].total)best={items,exact:false,from:v.pair}}
+    if(!best||items[0].total<best.items[0].total)best={items,exact:false}}
   return best}
-const trips=()=>flights().filter(ok).map(r=>{const s=staysFor(r.city,r.k);return s?{...r,stay:s.items[0],exact:s.exact,total:r.price*2+s.items[0].total}:null}).filter(Boolean).sort((a,b)=>a.total-b.total);
+const stayCities=()=>{const m={};for(const v of Object.values(S.stays))if(v.items&&v.items.length){const n=nightsOf(v.pair),c=v.items[0].night||v.items[0].total/n;if(!(v.city in m)||c<m[v.city])m[v.city]=c}return Object.keys(m).sort((a,b)=>m[a]-m[b])};
+const trips=()=>{const seen=new Set();return flights().filter(ok).map(r=>{const s=staysFor(r.city,r.k);return s?{...r,stay:s.items[0],exact:s.exact,total:r.price*2+s.items[0].total}:null}).filter(Boolean).sort((a,b)=>a.total-b.total).filter(c=>!seen.has(c.city)&&seen.add(c.city))};
 
-/* calendar: tap the day you leave, then the day you come back */
-const iso=d=>`2026-12-${String(d).padStart(2,"0")}`;
-function calendar(){
-  const F=flights(),min=f=>{let m=null;for(const r of F)if(f(r)&&(m==null||r.price<m))m=r.price;return m};
+/* one calendar, two uses: flights (leave/back) and stays (check in/check out) */
+function calendar(o){
   let h=["mon","tue","wed","thu","fri","sat","sun"].map(w=>`<span class="wd">${w}</span>`).join("");
   for(let d=21;d<=34;d++){
     if(d>31){h+=`<span class="x"><span class="d">${d-31}</span><span class="p">jan</span></span>`;continue}
-    const day=iso(d);let txt="",cls="",can=false,lab=fd(day);
-    if(!fDep){const p=min(r=>r.dep===day);can=p!=null;txt=can?eur(p):"";lab="leave "+fd(day)}
-    else if(day===fDep){cls="sel";can=true;txt="leave";lab="leave "+fd(day)+", tap to clear"}
-    else if(day===fRet){cls="sel";can=true;txt="back"}
-    else if(!fRet&&day>fDep){const p=min(r=>r.k===fDep+"_"+day);can=p!=null;cls=can?"ret":"";txt=can?"back<br>"+eur(p):"";lab="come back "+fd(day)}
-    else if(fRet&&day>fDep&&day<fRet)cls="rng";
-    h+=`<button data-cal="${day}" class="${cls}"${can?"":" disabled"} aria-label="${esc(lab)}"><span class="d">${d}</span><span class="p">${txt}</span></button>`;
+    const day=iso(d);let txt="",cls="",can=false;
+    if(!o.a){const p=o.first(day);can=p!==undefined;txt=p!=null?eur(p):""}
+    else if(day===o.a){cls="sel";can=true;txt=o.la}
+    else if(day===o.b){cls="sel";can=true;txt=o.lb}
+    else if(!o.b&&day>o.a){const p=o.second(o.a,day);can=p!==undefined;cls=can?"ret":"";txt=can?o.lb+(p!=null?"<br>"+eur(p):""):""}
+    else if(o.b&&day>o.a&&day<o.b)cls="rng";
+    h+=`<button data-${o.id}="${day}" class="${cls}"${can?"":" disabled"} aria-label="${fd(day)} dec"><span class="d">${d}</span><span class="p">${txt}</span></button>`;
   }
-  const best=fDep&&fRet?min(r=>r.k===fDep+"_"+fRet):null;
-  const bar=!fDep?`<span><b>Step 1:</b> tap the day you <b>leave</b>. The price under each day is the cheapest round trip (there and back, per person) starting that day.</span>`
-    :!fRet?`<span><b>Step 2:</b> tap the day you <b>come back</b>. Under each possible day: the cheapest round trip for that whole trip, per person.</span><button class="btn" data-cal="clear">start over</button>`
-    :`<span>Leave <b>${fd(fDep)}</b>, back <b>${fd(fRet)} dec</b> · ${nightsOf(fDep+"_"+fRet)} nights · round trips from <b>${eur(best)}</b> per person</span><button class="btn" data-cal="clear">change dates</button>`;
-  return `<div class="cal" role="group" aria-label="December dates">${h}</div><div class="calbar">${bar}</div>`;
+  return `<div class="cal" role="group" aria-label="December">${h}</div><div class="calbar">${!o.a?o.t1:!o.b?o.t2+`<button class="btn" data-${o.id}="clear">clear dates</button>`:o.t3+`<button class="btn" data-${o.id}="clear">change dates</button>`}</div>`;
 }
-function pickDay(day){
-  if(day==="clear"||day===fDep){fDep=fRet=null}
-  else if(!fDep||fRet){fDep=day;fRet=null}
-  else if(S.flights[fDep+"_"+day])fRet=day;
-  store.set("dep",fDep);store.set("ret",fRet);render(false);
+const fmin=f=>{let m;for(const r of flights())if(f(r)&&(m===undefined||r.price<m))m=r.price;return m};
+const flightCal=()=>calendar({id:"cal",a:fDep,b:fRet,la:"leave",lb:"back",
+  first:day=>fmin(r=>r.dep===day),second:(a,day)=>fmin(r=>r.k===a+"_"+day),
+  t1:`<span><b>1.</b> Tap the day you <b>leave</b> (price: cheapest round trip that day, per person).</span>`,
+  t2:`<span><b>2.</b> Tap the day you <b>come back</b> (price: cheapest round trip for those dates).</span>`,
+  t3:`<span>Leave <b>${fDep?fd(fDep):""}</b>, back <b>${fRet?fd(fRet):""} dec</b> · round trips from <b>${fDep&&fRet?eur(fmin(r=>r.k===fDep+"_"+fRet)):""}</b> pp</span>`});
+const stayCal=()=>calendar({id:"scal",a:sIn,b:sOut,la:"in",lb:"out",
+  first:day=>day>="2026-12-22"&&day<="2026-12-29"?null:undefined,
+  second:(a,day)=>{const n=nightsOf(a+"_"+day);if(n<1||n>4||day>"2026-12-30")return undefined;const s=staysFor(sCity,a+"_"+day);return s?s.items[0].total:null},
+  t1:`<span>Tap your <b>check-in</b> day.</span>`,t2:`<span>Tap your <b>check-out</b> day (price: cheapest stay for 2).</span>`,
+  t3:`<span>In <b>${sIn?fd(sIn):""}</b>, out <b>${sOut?fd(sOut):""} dec</b> · ${sIn&&sOut?nightsOf(sIn+"_"+sOut):""} nights</span>`});
+function pickCal(dayA,dayB,day,valid){
+  if(day==="clear"||day===dayA)return[null,null];
+  if(!dayA||dayB)return[day,null];
+  return valid(dayA,day)?[dayA,day]:[dayA,dayB];
 }
+
 /* panes */
 let dir=0;
 const chips=(id,opts,cur)=>`<div class="chips" role="group">`+opts.map(([v,t])=>`<button data-${id}="${esc(v)}" aria-pressed="${v===cur}">${esc(t)}</button>`).join("")+`</div>`;
 function render(animate=true){
   document.querySelectorAll("#tabs [data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab));
   const P=$("pane");let h="";
-  if(!Object.keys(S.flights).length)h=`<p class="empty">No prices yet. They appear after the first refresh and update every morning.</p>`;
+  if(!Object.keys(S.flights).length)h=`<p class="empty">No prices yet. They appear after the first refresh.</p>`;
   else if(tab==="flights"){
     const L=perCity(flights().filter(ok));
-    h=calendar()+`<p class="glbl">${fDep&&fRet?"cities for these dates":fDep?"cities leaving "+fd(fDep)+" dec":"cheapest city on any dates"} · tap one</p>`+
+    h=flightCal()+`<p class="glbl">${fDep&&fRet?"cities for your dates":fDep?"cities leaving "+fd(fDep)+" dec":"cheapest dates per city"} · tap one</p>`+
       (L.length?`<div class="grid casc">`+L.map((r,i)=>`<button class="lt${pickF&&pickF.city===r.city?" pick":""}" style="--c:${col(r.city)};--i:${Math.min(i,18)}" data-city="${esc(r.city)}">
         <div class="f"><span class="tag">${esc(r.country)}</span><div><div class="big">${eur(r.price)}</div><div class="pp">round trip · per person</div><div class="nm">${esc(r.city)}</div></div></div>
-        <div class="b"><span class="tag">${r.n} nights</span><div><div class="l1">${span(r.k)}</div><div class="l2">${esc(r.airline||"")}${r.stops===0?" · direct":""}</div><div class="lbl">${eur(r.price*2)} round trip for two</div></div></div></button>`).join("")+`</div>`
-      :`<p class="empty">No flights for these dates. Tap "change dates".</p>`);
+        <div class="b"><span class="tag">${r.n} nights</span><div><div class="l1">${span(r.k)}</div><div class="l2">${esc(r.airline||"")}${r.stops===0?" · direct":""}</div><div class="l2">${eur(r.price*2)} for two</div></div></div></button>`).join("")+`</div>`
+      :`<p class="empty">No flights for these dates.</p>`);
   }
   else if(tab==="stays"){
-    if(!pickF)h=`<p class="hint">Places for 2 adults in the city you fly to.</p><p class="empty">Pick a flight first.</p><button class="btn pri" data-go="flights">choose a flight</button>`;
-    else{const s=staysFor(pickF.city,pickF.k),all=s?s.items:[],items=all.filter(i=>fKind==="all"||i.kind===fKind);
-      h=`<p class="hint"><b>${esc(pickF.city)}</b>, ${span(pickF.k)}, ${nightsOf(pickF.k)} nights. Total price for both of you${s&&!s.exact?`, <b>estimated</b> from other dates`:""}.</p>`+
-        chips("kind",[["all","all"],["hotel","hotels"],["rental","apartments"]],fKind)+
-        (items.length?`<div class="casc">`+items.map((x,i)=>`<div class="row${pickS&&pickS.name===x.name&&pickS.k===pickF.k?" on":""}" style="--c:${col(x.name)};--i:${Math.min(i,16)}"><div class="bar"></div>
+    const C=stayCities();if(pickF&&!C.includes(pickF.city))C.unshift(pickF.city);
+    if(!sCity||!C.includes(sCity))sCity=pickF?pickF.city:C[0];
+    h=`<p class="glbl">city</p>`+chips("sc",C.map(c=>[c,c]),sCity)+`<p class="glbl">dates</p>`+stayCal();
+    if(sIn&&sOut){const k=sIn+"_"+sOut,s=staysFor(sCity,k),all=s?s.items:[],items=all.filter(i=>fKind==="all"||i.kind===fKind);
+      h+=chips("kind",[["all","all"],["hotel","hotels"],["rental","apartments"]],fKind)+
+        (s&&!s.exact?`<p class="hint">Prices estimated from other dates in ${esc(sCity)}.</p>`:"")+
+        (items.length?`<div class="casc">`+items.slice(0,moreStays?99:6).map((x,i)=>`<div class="row${pickS&&pickS.name===x.name&&pickS.k===k?" on":""}" style="--c:${col(x.name)};--i:${Math.min(i,16)}"><div class="cb"></div>
           <div><p class="rt">${esc(x.name)}</p><p class="ro">${x.kind==="rental"?"apartment / room":"hotel"}${x.stars?" · "+esc(x.stars)+"★":""}${x.rating?" · rated "+esc(x.rating):""}</p>
-          <div class="acts"><button class="btn pri" data-stay="${all.indexOf(x)}">choose</button>${A(bk(x.name+", "+pickF.city,pickF.k),"booking.com")}</div></div>
-          <div class="rp"><b>${eur(x.total)}</b><small>${x.night?eur(x.night)+" a night":""}</small></div></div>`).join("")+`</div>`
-          :`<p class="empty">No ${fKind==="all"?"stays":fKind==="hotel"?"hotels":"apartments"} checked for ${esc(pickF.city)} yet.</p>`)+
-        `<p class="glbl">also look on</p><div class="acts">${A(ab(pickF.city,pickF.k),"airbnb")}${A(bk(pickF.city,pickF.k),"booking.com")}</div>`}
+          <div class="acts"><button class="btn pri" data-stay="${all.indexOf(x)}">${pickS&&pickS.name===x.name&&pickS.k===k?"chosen":"choose"}</button>${A(bk(x.name+", "+sCity,k),"booking.com")}</div></div>
+          <div class="rp"><b>${eur(x.total)}</b><small>for 2 · ${nightsOf(k)} nights</small></div></div>`).join("")+`</div>`+(items.length>6&&!moreStays?`<button class="btn" data-more="1">show ${items.length-6} more</button>`:"")
+          :`<p class="empty">Nothing found for ${esc(sCity)} yet.</p>`)+
+        `<div class="acts" style="margin-top:14px">${A(ab(sCity,k),"search airbnb")}${A(bk(sCity,k),"search booking.com")}</div>`}
   }
   else{
-    const seen=new Set(),T=trips().filter(c=>!seen.has(c.city)&&seen.add(c.city)).slice(0,12),mine=pickF&&pickS&&pickS.k===pickF.k&&pickS.city===pickF.city;
-    h=`<p class="hint">Round-trip flights for two plus the cheapest stay. Tap <b>pick</b> to make it your trip.</p><div class="sum">`+
-      (pickF?`<div style="--c:var(--magenta)"><span class="l2">flights, round trip · 2 × ${eur(pickF.price)}</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen</span></div>`)+
-      (mine?`<div style="--c:var(--emerald)"><span class="l2">stay · ${nightsOf(pickF.k)} nights</span><div class="big">${eur(pickS.total)}</div><span class="l1">${esc(pickS.name)}</span></div>`:`<div class="ph"><span>stay</span><span>not chosen</span></div>`)+
-      (mine?`<div style="--c:var(--indigo)"><span class="l2">your trip · ${eur((pickF.price*2+pickS.total)/2)} each</span><div class="big">${eur(pickF.price*2+pickS.total)}</div><span class="l1">for two</span></div>`:`<div class="ph"><span>total</span><span>pick both</span></div>`)+
-      `</div>`+(mine?`<div class="acts" style="margin:-10px 0 22px">${A(gf(pickF.iata,pickF.k),"book flights")}${A(bk(pickS.name+", "+pickF.city,pickF.k),"book stay")}${A(ab(pickF.city,pickF.k),"airbnb")}</div>`:"")+
-      `<p class="glbl">cheapest trip per city</p>`+
-      (T.length?`<div class="casc">`+T.map((c,i)=>`<div class="row" style="--c:${col(c.city)};--i:${i}"><div class="bar"></div>
-        <div><p class="rt">${esc(c.city)}</p><p class="ro">${span(c.k)} · ${c.n} nights · flights ${eur(c.price*2)} round trip for two · ${esc(c.stay.name)} ${eur(c.stay.total)}${c.exact?"":" (est.)"}</p>
-        <div class="acts"><button class="btn pri" data-trip="${i}">pick</button>${A(gf(c.iata,c.k),"flights")}${A(bk(c.stay.name+", "+c.city,c.k),"stay")}${A(ab(c.city,c.k),"airbnb")}</div></div>
-        <div class="rp"><b>${eur(c.total)}</b><small>${eur(c.total/2)} each</small></div></div>`).join("")+`</div>`:`<p class="empty">No trips on these days yet.</p>`);
+    const T=trips().slice(0,10),mine=pickF&&pickS;
+    const sameCity=mine&&pickS.city===pickF.city;
+    h=`<div class="sum">`+
+      (pickF?`<div style="--c:#d80073"><span class="l2">flights for 2 · round trip</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen yet</span></div>`)+
+      (pickS?`<div style="--c:#008a00"><span class="l2">stay for 2 · ${nightsOf(pickS.k)} nights</span><div class="big">${eur(pickS.total)}</div><span class="l1">${esc(pickS.name)}</span></div>`:`<div class="ph"><span>stay</span><span>not chosen yet</span></div>`)+
+      (mine?`<div style="--c:#6a00ff"><span class="l2">total · ${eur((pickF.price*2+pickS.total)/2)} each</span><div class="big">${eur(pickF.price*2+pickS.total)}</div><span class="l1">for 2 people</span></div>`:`<div class="ph"><span>total</span><span>choose both</span></div>`)+`</div>`+
+      (mine&&!sameCity?`<p class="hint">Your stay is in ${esc(pickS.city)} but your flight goes to ${esc(pickF.city)}.</p>`:"")+
+      (mine&&sameCity&&pickS.k!==pickF.k?`<p class="hint">Your stay dates differ from your flight dates.</p>`:"")+
+      (mine?`<div class="acts" style="margin-bottom:24px">${A(gf(pickF.iata,pickF.k),"book flights")}${A(bk(pickS.name+", "+pickS.city,pickS.k),"book stay")}${A(ab(pickS.city,pickS.k),"airbnb")}</div>`:"")+
+      `<p class="glbl">cheapest trips${fDep?" for your dates":""}</p>`+
+      (T.length?`<div class="casc">`+T.map((c,i)=>`<div class="row" style="--c:${col(c.city)};--i:${i}"><div class="cb"></div>
+        <div><p class="rt">${esc(c.city)}</p><p class="ro">${span(c.k)} · flights ${eur(c.price*2)} + stay ${eur(c.stay.total)}${c.exact?"":" (est.)"}</p><button class="btn pri" data-trip="${i}">pick this trip</button></div>
+        <div class="rp"><b>${eur(c.total)}</b><small>for 2</small></div></div>`).join("")+`</div>`:`<p class="empty">No trips for these dates yet.</p>`);
     P._trips=T;
   }
   P.innerHTML=h;
@@ -246,33 +269,39 @@ function render(animate=true){
 }
 function setTab(t){if(!TABS.includes(t)||t===tab)return;dir=TABS.indexOf(t)>TABS.indexOf(tab)?1:-1;tab=t;store.set("tab",t);history.replaceState(null,"","#"+t);render()}
 
-/* date picker for a city */
+/* every date for one city */
 function openCity(city){
-  const R=flights().filter(r=>r.city===city).sort((a,b)=>a.price-b.price);if(!R.length)return;
+  const R=flights().filter(r=>r.city===city).sort((a,b)=>(fDep&&ok(b)?1:0)-(fDep&&ok(a)?1:0)||a.price-b.price);if(!R.length)return;
+  const lo=Math.min(...R.map(r=>r.price));
   $("dpanel").style.setProperty("--c",col(city));
-  if(fDep){const m=R.filter(ok);R.splice(0,R.length,...m,...R.filter(r=>!ok(r)))}
-  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · ${esc(R[0].iata)} · prices are <b>round trip</b> (there and back) <b>per person</b>. <b>Choose</b> one, or check it on Google Flights or Skyscanner.</p><div class="casc">`+
-    R.map((r,i)=>`<div class="opt${fDep&&ok(r)?" mine":""}" style="--i:${Math.min(i,14)}"><div><b>${span(r.k)}</b> · ${r.n} nights<br><small class="ro">${esc(r.airline||"")}${r.stops===0?" · direct":r.stops?" · "+r.stops+" stop":""}${fDep&&ok(r)?" · your dates":r.price===Math.min(...R.map(x=>x.price))?' · <span class="lo">cheapest</span>':""}</small>
-      <div class="acts"><button class="btn pri" data-k="${r.k}">choose</button>${A(gf(r.iata,r.k),"google flights")}${A(sky(r.iata,r.k),"skyscanner")}</div></div><span class="p">${eur(r.price)}<br><small class="ro">round trip pp</small></span></div>`).join("")+`</div>`;
+  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · every date · round trip per person.</p><div class="casc">`+
+    R.map((r,i)=>`<div class="opt${fDep&&ok(r)?" mine":""}" style="--i:${Math.min(i,14)}"><div><b>${span(r.k)}</b> · ${r.n} nights<br><small class="ro">${esc(r.airline||"")}${r.stops===0?" · direct":r.stops?" · "+r.stops+" stop":""}${r.price===lo?' · <span class="lo">cheapest</span>':""}</small>
+      <div class="acts"><button class="btn pri" data-k="${r.k}">choose</button>${A(gf(r.iata,r.k),"google flights")}${A(sky(r.iata,r.k),"skyscanner")}</div></div><span class="p">${eur(r.price)}<br><small class="ro">pp</small></span></div>`).join("")+`</div>`;
   $("dbody").querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const r=R.find(x=>x.k===b.dataset.k);
-    pickF={city,country:r.country,iata:r.iata,k:r.k,price:r.price};store.set("pickF",pickF);
-    if(pickS&&(pickS.city!==city||pickS.k!==r.k)){pickS=null;store.set("pickS",null)}
-    close();setTab("stays")});
+    pickF={city,country:r.country,iata:r.iata,k:r.k,price:r.price};
+    sCity=city;sIn=r.k.slice(0,10);sOut=r.k.slice(11);
+    if(pickS&&(pickS.city!==city||pickS.k!==r.k))pickS=null;
+    save();close();setTab("stays")});
   $("detail").hidden=false;$("detail").classList.remove("leaving");document.body.style.overflow="hidden";$("dclose").focus();
 }
 function close(){if($("detail").hidden)return;const d=$("detail");d.classList.add("leaving");document.body.style.overflow="";setTimeout(()=>{d.hidden=true;d.classList.remove("leaving")},RM.matches?0:230)}
 $("dclose").onclick=close;$("detail").addEventListener("click",e=>{if(e.target.id==="detail")close()});
 
+/* start over */
+$("reset").onclick=()=>{fDep=fRet=sIn=sOut=sCity=pickF=pickS=null;fKind="all";save();dir=-1;tab="flights";store.set("tab",tab);history.replaceState(null,"","#flights");render()};
+
 /* clicks */
 document.addEventListener("click",e=>{
   const t=e.target.closest("[data-tab]");if(t){setTab(t.dataset.tab);return}
-  const g=e.target.closest("[data-go]");if(g){setTab(g.dataset.go);$("tabs").scrollIntoView({behavior:RM.matches?"auto":"smooth",block:"start"});return}
   const c=e.target.closest("[data-city]");if(c){openCity(c.dataset.city);return}
-  const d=e.target.closest("[data-cal]");if(d){pickDay(d.dataset.cal);return}
-  const k=e.target.closest("[data-kind]");if(k){fKind=k.dataset.kind;store.set("kind",fKind);render();return}
-  const s=e.target.closest("[data-stay]");if(s){const x=staysFor(pickF.city,pickF.k).items[+s.dataset.stay];pickS={...x,city:pickF.city,k:pickF.k};store.set("pickS",pickS);setTab("trip");return}
+  const d=e.target.closest("[data-cal]");if(d){[fDep,fRet]=pickCal(fDep,fRet,d.dataset.cal,(a,b)=>!!S.flights[a+"_"+b]);save();render(false);return}
+  const sd=e.target.closest("[data-scal]");if(sd){[sIn,sOut]=pickCal(sIn,sOut,sd.dataset.scal,(a,b)=>b>a&&nightsOf(a+"_"+b)<=4);save();render(false);return}
+  const sc=e.target.closest("[data-sc]");if(sc){sCity=sc.dataset.sc;save();render(false);return}
+  if(e.target.closest("[data-more]")){moreStays=true;render(false);return}
+  const k=e.target.closest("[data-kind]");if(k){fKind=k.dataset.kind;save();render(false);return}
+  const s=e.target.closest("[data-stay]");if(s){const key=sIn+"_"+sOut,x=staysFor(sCity,key).items[+s.dataset.stay];pickS={...x,city:sCity,k:key};save();setTab("trip");return}
   const tr=e.target.closest("[data-trip]");if(tr){const c=$("pane")._trips[+tr.dataset.trip];
-    pickF={city:c.city,country:c.country,iata:c.iata,k:c.k,price:c.price};pickS={...c.stay,city:c.city,k:c.k};store.set("pickF",pickF);store.set("pickS",pickS);render(false);scrollTo({top:$("tabs").offsetTop-10,behavior:RM.matches?"auto":"smooth"})}
+    pickF={city:c.city,country:c.country,iata:c.iata,k:c.k,price:c.price};pickS={...c.stay,city:c.city,k:c.k};sCity=c.city;sIn=c.k.slice(0,10);sOut=c.k.slice(11);save();render(false);scrollTo({top:0,behavior:RM.matches?"auto":"smooth"})}
 });
 /* tilt: the pressed spot sinks, like Windows Phone */
 let tilted=null;
@@ -280,9 +309,8 @@ document.addEventListener("pointerdown",e=>{const t=e.target.closest(".lt");if(!
   t.style.transform=`perspective(600px) rotateX(${(-y*14).toFixed(1)}deg) rotateY(${(x*14).toFixed(1)}deg) scale(.97)`;tilted=t});
 const untilt=()=>{if(tilted){tilted.style.transform="";tilted=null}};
 ["pointerup","pointercancel","dragstart","scroll"].forEach(ev=>addEventListener(ev,untilt,true));
-/* hover flips a city tile on desktop */
-document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".grid .lt");if(t&&!t.contains(e.relatedTarget))t.classList.add("flip")});
-document.addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".grid .lt");if(t&&!t.contains(e.relatedTarget))t.classList.remove("flip")});
+document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".lt");if(t&&!t.contains(e.relatedTarget))t.classList.add("flip")});
+document.addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".lt");if(t&&!t.contains(e.relatedTarget))t.classList.remove("flip")});
 /* swipe left / right switches tabs */
 {let sx=0,sy=0,st=0;
   addEventListener("touchstart",e=>{if(!$("detail").hidden||e.target.closest(".chips,.tabs,.cal")){st=0;return}const p=e.touches[0];sx=p.clientX;sy=p.clientY;st=Date.now()},{passive:true});
@@ -294,7 +322,6 @@ addEventListener("hashchange",()=>setTab(location.hash.slice(1)));
 
 fetch("state.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{
   S={flights:d.flights||{},stays:d.stays||{}};
-  $("status").innerHTML=d.updated?`updated <b>${esc(ago(d.updated))}</b> · refreshes every morning`:"waiting for the first refresh";
   if(fDep&&!Object.keys(S.flights).some(k=>k.startsWith(fDep))){fDep=fRet=null}
   render();
 });
