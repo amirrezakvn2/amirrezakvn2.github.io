@@ -243,15 +243,22 @@ function render(animate=true){
     const C=stayCities();if(pickF&&!C.includes(pickF.city))C.unshift(pickF.city);
     if(!sCity||!C.includes(sCity))sCity=pickF?pickF.city:C[0];
     h=`<p class="glbl">city</p>`+chips("sc",C.map(c=>[c,c]),sCity)+`<p class="glbl">dates</p>`+stayCal();
-    if(sIn&&sOut){const k=sIn+"_"+sOut,s=staysFor(sCity,k),all=s?s.items:[],items=all.filter(i=>fKind==="all"||i.kind===fKind);
-      h+=chips("kind",[["all","all"],["hotel","hotels"],["rental","apartments"]],fKind)+
-        (s&&!s.exact?`<p class="hint">Prices estimated from other dates in ${esc(sCity)}.</p>`:"")+
-        (items.length?`<div class="casc">`+items.slice(0,moreStays?99:6).map((x,i)=>`<div class="row${pickS&&pickS.name===x.name&&pickS.k===k?" on":""}" style="--c:${col(x.name)};--i:${Math.min(i,16)}"><div class="cb"></div>
-          <div><p class="rt">${esc(x.name)}</p><p class="ro">${x.kind==="rental"?"apartment / room":"hotel"}${x.stars?" · "+esc(x.stars)+"★":""}${x.rating?" · rated "+esc(x.rating):""}</p>
-          <div class="acts"><button class="btn pri" data-stay="${all.indexOf(x)}">${pickS&&pickS.name===x.name&&pickS.k===k?"chosen":"choose"}</button>${A(bk(x.name+", "+sCity,k),"booking.com")}</div></div>
-          <div class="rp"><b>${eur(x.total)}</b><small>for 2 · ${nightsOf(k)} nights</small></div></div>`).join("")+`</div>`+(items.length>6&&!moreStays?`<button class="btn" data-more="1">show ${items.length-6} more</button>`:"")
-          :`<p class="empty">Nothing found for ${esc(sCity)} yet.</p>`)+
-        `<div class="acts" style="margin-top:14px">${A(ab(sCity,k),"search airbnb")}${A(bk(sCity,k),"search booking.com")}</div>`}
+    /* dates picked: only those dates; no dates: everything checked for this city */
+    const dated=sIn&&sOut,key=dated?sIn+"_"+sOut:null;let all=[],est=false;
+    if(dated){const s=staysFor(sCity,key);if(s){all=s.items.map(x=>({...x,k:key}));est=!s.exact}}
+    else for(const v of Object.values(S.stays))if(v.city===sCity)all.push(...(v.items||[]).map(x=>({...x,k:v.pair})));
+    const items=all.filter(i=>fKind==="all"||i.kind===fKind).sort((a,b)=>a.total-b.total);
+    const isPick=x=>pickS&&pickS.name===x.name&&pickS.k===x.k;
+    h+=`<p class="glbl">${dated?"places for your dates":"all places in "+esc(sCity)+" · pick dates to filter"}</p>`+
+      chips("kind",[["all","all"],["hotel","hotels"],["rental","apartments"]],fKind)+
+      (est?`<p class="hint">Prices estimated from other dates in ${esc(sCity)}.</p>`:"")+
+      (items.length?`<div class="casc">`+items.slice(0,moreStays?999:6).map((x,i)=>`<div class="row${isPick(x)?" on":""}" style="--c:${col(x.name)};--i:${Math.min(i,16)}"><div class="cb"></div>
+        <div><p class="rt">${esc(x.name)}</p><p class="ro">${dated?"":span(x.k)+" · "}${x.kind==="rental"?"apartment / room":"hotel"}${x.stars?" · "+esc(x.stars)+"★":""}${x.rating?" · rated "+esc(x.rating):""}</p>
+        <div class="acts"><button class="btn pri" data-stay="${i}">${isPick(x)?"chosen":"choose"}</button>${A(bk(x.name+", "+sCity,x.k),"booking.com")}</div></div>
+        <div class="rp"><b>${eur(x.total)}</b><small>for 2 · ${nightsOf(x.k)} nights</small></div></div>`).join("")+`</div>`+(items.length>6&&!moreStays?`<button class="btn" data-more="1">show ${items.length-6} more</button>`:"")
+        :`<p class="empty">Nothing found for ${esc(sCity)}${dated?" on these dates":""} yet.</p>`)+
+      (dated?`<div class="acts" style="margin-top:14px">${A(ab(sCity,key),"search airbnb")}${A(bk(sCity,key),"search booking.com")}</div>`:"");
+    P._stays=items;
   }
   else{
     const T=trips().slice(0,10),mine=pickF&&pickS;
@@ -277,11 +284,11 @@ function setTab(t){if(!TABS.includes(t)||t===tab)return;dir=TABS.indexOf(t)>TABS
 
 /* every date for one city */
 function openCity(city){
-  const R=flights().filter(r=>r.city===city).sort((a,b)=>(fDep&&ok(b)?1:0)-(fDep&&ok(a)?1:0)||a.price-b.price);if(!R.length)return;
+  const R=flights().filter(r=>r.city===city&&ok(r)).sort((a,b)=>a.price-b.price);if(!R.length)return;
   const lo=Math.min(...R.map(r=>r.price));
   $("dpanel").style.setProperty("--c",col(city));
-  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · every date · round trip per person.</p><div class="casc">`+
-    R.map((r,i)=>`<div class="opt${fDep&&ok(r)?" mine":""}" style="--i:${Math.min(i,14)}"><div><b>${span(r.k)}</b> · ${r.n} nights<br><small class="ro">${esc(r.airline||"")}${r.stops===0?" · direct":r.stops?" · "+r.stops+" stop":""}${r.price===lo?' · <span class="lo">cheapest</span>':""}</small>
+  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · ${fDep&&fRet?"your dates only":fDep?"leaving "+fd(fDep)+" dec only":"every date"} · round trip per person.</p><div class="casc">`+
+    R.map((r,i)=>`<div class="opt" style="--i:${Math.min(i,14)}"><div><b>${span(r.k)}</b> · ${r.n} nights<br><small class="ro">${esc(r.airline||"")}${r.stops===0?" · direct":r.stops?" · "+r.stops+" stop":""}${r.price===lo?' · <span class="lo">cheapest</span>':""}</small>
       <div class="acts"><button class="btn pri" data-k="${r.k}">choose</button>${A(gf(r.iata,r.k),"google flights")}${A(sky(r.iata,r.k),"skyscanner")}</div></div><span class="p">${eur(r.price)}<br><small class="ro">pp</small></span></div>`).join("")+`</div>`;
   $("dbody").querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const r=R.find(x=>x.k===b.dataset.k);
     pickF={city,country:r.country,iata:r.iata,k:r.k,price:r.price};
@@ -301,11 +308,11 @@ document.addEventListener("click",e=>{
   const t=e.target.closest("[data-tab]");if(t){setTab(t.dataset.tab);return}
   const c=e.target.closest("[data-city]");if(c){openCity(c.dataset.city);return}
   const d=e.target.closest("[data-cal]");if(d){[fDep,fRet]=pickCal(fDep,fRet,d.dataset.cal,(a,b)=>!!S.flights[a+"_"+b]);save();render(false);return}
-  const sd=e.target.closest("[data-scal]");if(sd){[sIn,sOut]=pickCal(sIn,sOut,sd.dataset.scal,(a,b)=>b>a&&nightsOf(a+"_"+b)<=4);save();render(false);return}
+  const sd=e.target.closest("[data-scal]");if(sd){[sIn,sOut]=pickCal(sIn,sOut,sd.dataset.scal,(a,b)=>b>a&&nightsOf(a+"_"+b)<=4);moreStays=false;save();render(false);return}
   const sc=e.target.closest("[data-sc]");if(sc){sCity=sc.dataset.sc;save();render(false);return}
   if(e.target.closest("[data-more]")){moreStays=true;render(false);return}
   const k=e.target.closest("[data-kind]");if(k){fKind=k.dataset.kind;save();render(false);return}
-  const s=e.target.closest("[data-stay]");if(s){const key=sIn+"_"+sOut,x=staysFor(sCity,key).items[+s.dataset.stay];pickS={...x,city:sCity,k:key};save();setTab("trip");return}
+  const s=e.target.closest("[data-stay]");if(s){const x=$("pane")._stays[+s.dataset.stay];pickS={...x,city:sCity};save();setTab("trip");return}
   const tr=e.target.closest("[data-trip]");if(tr){const c=$("pane")._trips[+tr.dataset.trip];
     pickF={city:c.city,country:c.country,iata:c.iata,k:c.k,price:c.price};pickS={...c.stay,city:c.city,k:c.k};sCity=c.city;sIn=c.k.slice(0,10);sOut=c.k.slice(11);save();render(false);scrollTo({top:0,behavior:RM.matches?"auto":"smooth"})}
 });
