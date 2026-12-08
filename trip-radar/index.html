@@ -51,7 +51,7 @@ h1{font-weight:300;font-size:clamp(40px,8vw,64px);line-height:1;letter-spacing:-
 .tabs button:focus-visible{outline:2px solid var(--acc)}
 .tabs .n{font-size:.45em;font-weight:600;vertical-align:super;margin-right:4px;color:var(--acc)}
 .pane{min-height:50vh}
-html{touch-action:pan-y pinch-zoom;overscroll-behavior-y:contain}
+html,body{overscroll-behavior-y:none}html{touch-action:pan-y pinch-zoom}
 /* pull to refresh: metro loading dots */
 #ptr{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;z-index:4;color:var(--sub);font-size:15px;letter-spacing:.02em}
 #ptr.go .pl{color:var(--ink)}
@@ -373,7 +373,7 @@ load().then(()=>render());
   const reset=()=>{y0=null;on=false;pull=0};
   addEventListener("touchstart",e=>{reset();if(busy||e.touches.length>1||scrollY>0||!$("detail").hidden)return;y0=e.touches[0].clientY;x0=e.touches[0].clientX},{passive:true});
   addEventListener("touchmove",e=>{if(y0===null)return;const t=e.touches[0],dy=t.clientY-y0,dx=t.clientX-x0;
-    if(!on){if(dy<8&&Math.abs(dx)<8)return;if(dy<=0||Math.abs(dx)>dy||scrollY>0){y0=null;return}on=true;untilt()}
+    if(!on){if(dy<=0||Math.abs(dx)>dy||scrollY>0){if(dy<0||Math.abs(dx)>8)y0=null;return}on=true;untilt()}
     e.preventDefault();pull=Math.max(0,Math.min(dy*.5,110));
     W.style.transition="none";W.style.transform=`translateY(${pull}px)`;
     ptr.style.opacity=Math.min(1,pull/TH);ptr.classList.toggle("go",pull>=TH);pl.textContent=pull>=TH?"release to refresh":"pull to refresh"},{passive:false});

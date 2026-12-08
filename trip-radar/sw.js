@@ -1,6 +1,6 @@
 /* Shah Adventure service worker: app shell cached for offline use,
    prices (state.json) fetched fresh when online and kept for offline viewing. */
-const CACHE = "shah-adventure-v2";
+const CACHE = "shah-adventure-v3";
 const SHELL = ["./", "index.html", "state.json", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
