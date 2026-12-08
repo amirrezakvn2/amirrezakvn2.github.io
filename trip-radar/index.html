@@ -40,7 +40,8 @@ h1{font-weight:300;font-size:clamp(40px,8vw,64px);line-height:1;letter-spacing:-
 .tabs button[aria-selected=true]{color:var(--ink);opacity:1}
 .tabs button:focus-visible{outline:2px solid var(--acc)}
 .tabs .n{font-size:.45em;font-weight:600;vertical-align:super;margin-right:4px;color:var(--acc)}
-.pane{min-height:50vh;touch-action:pan-y}
+.pane{min-height:50vh}
+html{touch-action:pan-y pinch-zoom}
 .hint{color:var(--sub);font-size:15px;margin:0 0 12px;max-width:70ch}
 .hint b{color:var(--ink);font-weight:600}
 .glbl{font-weight:300;font-size:22px;text-transform:lowercase;margin:4px 0 8px;color:var(--sub)}
@@ -324,11 +325,14 @@ const untilt=()=>{if(tilted){tilted.style.transform="";tilted=null}};
 ["pointerup","pointercancel","dragstart","scroll"].forEach(ev=>addEventListener(ev,untilt,true));
 document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".lt");if(t&&!t.contains(e.relatedTarget))t.classList.add("flip")});
 document.addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".lt");if(t&&!t.contains(e.relatedTarget))t.classList.remove("flip")});
-/* swipe left / right switches tabs */
+/* swipe left / right anywhere switches tabs (swipe right on the date panel closes it) */
 {let sx=0,sy=0,st=0;
-  addEventListener("touchstart",e=>{if(!$("detail").hidden||e.target.closest(".chips,.tabs,.cal")){st=0;return}const p=e.touches[0];sx=p.clientX;sy=p.clientY;st=Date.now()},{passive:true});
-  addEventListener("touchend",e=>{if(!st)return;const p=e.changedTouches[0],dx=p.clientX-sx,dy=p.clientY-sy;
-    if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6&&Date.now()-st<800){untilt();const i=TABS.indexOf(tab)+(dx<0?1:-1);if(i>=0&&i<TABS.length)setTab(TABS[i])}},{passive:true})}
+  addEventListener("touchstart",e=>{if(e.touches.length>1){st=0;return}const p=e.touches[0];sx=p.clientX;sy=p.clientY;st=Date.now()},{passive:true});
+  addEventListener("touchend",e=>{if(!st)return;const p=e.changedTouches[0],dx=p.clientX-sx,dy=p.clientY-sy;st=0;
+    if(Math.abs(dx)<50||Math.abs(dx)<Math.abs(dy)*1.2)return;untilt();
+    if(!$("detail").hidden){if(dx>0)close();return}
+    const i=TABS.indexOf(tab)+(dx<0?1:-1);if(i>=0&&i<TABS.length)setTab(TABS[i])},{passive:true});
+  addEventListener("touchcancel",()=>{st=0},{passive:true})}
 addEventListener("keydown",e=>{if(e.key==="Escape"){close();return}if(!$("detail").hidden||e.target.closest("input,textarea"))return;
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const i=TABS.indexOf(tab)+(e.key==="ArrowRight"?1:-1);if(i>=0&&i<TABS.length)setTab(TABS[i])}});
 addEventListener("hashchange",()=>setTab(location.hash.slice(1)));
