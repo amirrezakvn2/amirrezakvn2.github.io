@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:50:44+00:00",
+ "updated": "2026-12-08T02:50:46+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -630,6 +630,36 @@
    "statusNote": "Open. Workday page JR-2026739 is live with an Apply button, 'Posted 2 Days Ago', and no closing date stated (checked 2026-12-06)"
   },
   {
+   "id": "aura-aero-intern-python-data-science-2027",
+   "title": "Python / Data Science Developer – Internship (m/f)",
+   "org": "AURA AERO",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build Python/ML tools for flight-data time series, flight-phase detection and simulation analysis",
+   "requirements": "Bac+5 engineering/Master student; Python, NumPy, Pandas, PyTorch",
+   "paid": "Paid (allowance above legal minimum, plus meal vouchers)",
+   "duration": "6 months from February/March 2027",
+   "details": "French-language posting published 1 Dec 2026, open to final-year engineering or Master students in CS, data science, AI or aeronautics. Time-series analysis and ML prototyping on flight and simulation data in the Digital Studio team — an ML-for-engineering fit (anomaly/phase detection). The company builds electric and decarbonised aircraft.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.aura-aero.com",
+   "url": "https://www.aura-aero.com/carriere-offres/d%C3%A9veloppeur-python-data-science-hf-stage",
+   "tags": [
+    "time series",
+    "machine learning",
+    "aeronautics",
+    "Python"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live on careers page, published 2026-12-01 (checked 2026-12-08)"
+  },
+  {
    "id": "aura-aero-internship-aerothermal-engineer-2027",
    "title": "Aerothermal Engineer – Internship (M/F)",
    "org": "AURA AERO",
@@ -714,6 +744,36 @@
    "found": "2026-12-03T12:00:00Z",
    "status": "closed",
    "statusNote": "Closed: BASF job page says the job is not available (checked 2026-12-05)."
+  },
+  {
+   "id": "baywa-re-working-student-business-product-dev-2027",
+   "title": "Working Student Business & Product Development (all genders)",
+   "org": "BayWa r.e. Energy Trading GmbH",
+   "location": "Munich, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Electricity-market research; optimise direct-marketing products for PV, wind and BESS",
+   "requirements": "Economics, engineering or STEM student; Excel; Python/SQL a plus; very good German",
+   "paid": "not stated",
+   "duration": "Fixed-term; length not stated",
+   "details": "German-language posting requiring very good German and good English; open to economics, engineering or STEM students. Direct-marketing and PPA products for PV, wind and battery storage at a renewable-energy trading company. Part-time and hybrid.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.baywa-re.com",
+   "url": "https://careers.baywa-re.com/en/find-your-job/jr101656-werkstudent-business-and-product-development-all-genders",
+   "tags": [
+    "renewables",
+    "energy trading",
+    "BESS",
+    "PPA"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-11-06, 'Apply now' live (checked 2026-12-08)"
   },
   {
    "id": "blueheart-reliability-engineering-intern-2027",
@@ -895,8 +955,8 @@
     "Denmark"
    ],
    "found": "2026-12-05T17:45:00Z",
-   "status": "open",
-   "statusNote": "Open. DTU posting live; deadline is today, 7 Dec 2026, 23:59 Danish time (checked 2026-12-07)."
+   "status": "closed",
+   "statusNote": "Closed: deadline 7 Dec 2026 passed; DTU portal now says the job is no longer available (checked 2026-12-08)."
   },
   {
    "id": "dtu-multimam-dc3-cooling-am-phd-2027",
@@ -1048,6 +1108,36 @@
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
    "statusNote": "Open. Live on DTU portal (posted 4 Dec 2026); deadline 15 Jan 2027, 23:59 CET (checked 2026-12-05)."
+  },
+  {
+   "id": "ecw-energy-ai-intern-forecasting-optimisation-2027",
+   "title": "AI Internship – Energy Trading, Forecasting & Optimisation",
+   "org": "ECW Energy",
+   "location": "Middenmeer, Netherlands",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build ML forecasting and 15-minute optimisation models for energy assets and markets",
+   "requirements": "HBO/WO student in AI, Data Science, Applied Maths, Energy Systems; Python a plus",
+   "paid": "Paid (internship allowance or working-student pay; amount not stated)",
+   "duration": "not stated (start by arrangement)",
+   "details": "The posting is in Dutch and states no language requirement. Open to HBO or university (WO) students as an internship, graduation project or working-student job, so not thesis-only. The work forecasts heat demand, CO2 needs, power prices and mFRR/aFRR flexibility value and optimises CHP units and market trading — a strong ML-for-energy fit.",
+   "deadline": "not stated",
+   "source": "Job board (rejobs.org) → ecwenergy.nl",
+   "url": "https://www.ecwenergy.nl/vacatures/ai-student-forecasting-energie-optimalisatie/",
+   "tags": [
+    "forecasting",
+    "energy trading",
+    "optimisation",
+    "machine learning"
+   ],
+   "found": "2026-12-08T00:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed on ECW's vacancies page with 'Solliciteer direct'; notes advanced stage with candidates but still accepting applications (checked 2026-12-08)"
   },
   {
    "id": "edf-stage-fm-renew-forecast",
@@ -1553,8 +1643,8 @@
     "working student"
    ],
    "found": "2026-12-07T01:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting dated 19.11.2026 (ref. 6354) is live with an 'Online bewerben' apply button (checked 2026-12-07)."
+   "status": "closed",
+   "statusNote": "Closed: EWE page now says 'Diese Stelle ist leider nicht mehr verfügbar' (no longer available) (checked 2026-12-08)."
   },
   {
    "id": "fusion-cdt-phd-fusion-power-2027",
@@ -2399,6 +2489,66 @@
    "statusNote": "Open. Posted 30 Nov 2026 on IPVF recruitment page for a March 2027 start (checked 2026-12-07)"
   },
   {
+   "id": "kit-aifb-phd-data-driven-simulation-digital-twins-2027",
+   "title": "PhD Position in Data-Driven Simulation and Digital Twins",
+   "org": "Karlsruhe Institute of Technology (KIT) – AIFB, SYDSEN group (Prof. Sanja Lazarova-Molnar)",
+   "location": "Karlsruhe, Germany",
+   "type": "PhD",
+   "cats": [
+    "phd",
+    "ml",
+    "energy"
+   ],
+   "mlFit": true,
+   "role": "Data-driven modelling, simulation and Digital Twins for energy and manufacturing systems, incl. reliability assessment",
+   "requirements": "Excellent Master's in Computer Science or closely related; strong programming and maths",
+   "paid": "Paid (EUR 63,600–73,200 gross per year)",
+   "duration": "Up to 4 years, start as soon as possible",
+   "details": "English-speaking group; good German or willingness to learn it is expected because of teaching duties. Research combines operational data, simulation models and expert knowledge for automated model discovery, reliability assessment and decision support in EU projects ONE4ALL and DMaaST. Strong digital-twin/reliability fit, but the profile asks for a computer-science-oriented master's, so an engineering applicant must show strong programming and maths.",
+   "deadline": "not stated",
+   "source": "Web search → KIT jobs portal",
+   "url": "https://jobs.pse.kit.edu/en/jobs/171023/phd-position-in-data-driven-simulation-and-digital-twins",
+   "tags": [
+    "digital twin",
+    "reliability",
+    "simulation",
+    "energy systems"
+   ],
+   "found": "2026-12-08T00:00:00Z",
+   "status": "open",
+   "statusNote": "Open. KIT job page live, start 'as soon as possible', no closing date stated (checked 2026-12-08)"
+  },
+  {
+   "id": "kit-gradexcpro-funded-doctoral-energy-2027",
+   "title": "KIT Graduate Excellence Program (GradExcPro) – funded doctoral position (e.g. ENZo energy transition / KCDS data-driven modelling)",
+   "org": "Karlsruhe Institute of Technology (KIT) – KHYS",
+   "location": "Karlsruhe, Germany",
+   "type": "PhD",
+   "cats": [
+    "phd",
+    "energy",
+    "ml"
+   ],
+   "mlFit": true,
+   "role": "Three-year funded doctoral position at a KIT institute via a participating Graduate School",
+   "requirements": "Master's (top 10% of cohort), research idea, two supervisors named, English B2",
+   "paid": "Funded (three years of employment at a KIT institute; salary not stated)",
+   "duration": "3 years; start expected April–June 2027",
+   "details": "Applicants choose a Graduate School: ENZo (energy-system transformation), KCDS (model- and data-driven computational science) or GRACE (climate/environment), name up to two supervisors and submit a research idea. Open worldwide; English B2 required; final-year MSc students may apply if degree requirements are completed by 1 Feb 2027. Virtual interviews 2–5 Feb 2027. Fits energy-systems or data-driven modelling (surrogates, digital twins) topics.",
+   "deadline": "2027-01-10",
+   "source": "Web search → KIT KHYS",
+   "url": "https://www.khys.kit.edu/english/gradexcpro.php",
+   "tags": [
+    "funded PhD",
+    "energy transition",
+    "data-driven modelling",
+    "KIT"
+   ],
+   "found": "2026-12-08T00:00:00Z",
+   "status": "open",
+   "statusNote": "Open. KHYS page: application period 16 Nov 2026 – 10 Jan 2027, Apply link live (checked 2026-12-08)"
+  },
+  {
    "id": "kth-ai-railway-monitoring-lic-2027",
    "title": "Doctoral Student (Licentiate) in AI and Multi-Sensor Railway Monitoring",
    "org": "KTH Royal Institute of Technology — Architecture and the Built Environment (Geodesy and Geoinformatics)",
@@ -2725,6 +2875,34 @@
    "statusNote": "Open. Liebherr careers page live with \"Jetzt bewerben\"; start March 2027 (checked 2026-12-05)."
   },
   {
+   "id": "liebherr-electronics-intern-power-electronics-2027",
+   "title": "Intern in Power Electronics (m/f/d)",
+   "org": "Liebherr-Electronics and Drives GmbH",
+   "location": "Biberach an der Riß, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Evaluate rotor-position and coreless current sensors; lab tests on e-motor/inverter prototypes",
+   "requirements": "Studying electrical engineering, mechatronics or similar; electric machines/power electronics basics a plus",
+   "paid": "Paid (amount not stated)",
+   "duration": "not stated",
+   "details": "German-language posting (Job ID 84080) for a full-time student internship; applications only via Liebherr's portal. Lab measurement, sensor comparison and inverter/e-motor prototype testing suit a student interested in electrification and electric drives; less directly energy-systems or ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.liebherr.com",
+   "url": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/84080-de-3364214",
+   "tags": [
+    "power electronics",
+    "electric drives",
+    "lab testing"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with 'Jetzt bewerben' button (checked 2026-12-08)"
+  },
+  {
    "id": "liverpool-phd-ml-heat-pumps-2027",
    "title": "PhD: Machine Learning for Modelling and Optimising Heat Pumps",
    "org": "University of Liverpool – Dept. of Mechanical and Aerospace Engineering",
@@ -2754,6 +2932,35 @@
    "found": "2026-12-07T13:45:00Z",
    "status": "check",
    "statusNote": "Page live, marked funded with year-round applications, but funding rates shown are for 2025-26; confirm with Prof. Zhibin Yu that it is still available (checked 2026-12-07)."
+  },
+  {
+   "id": "loughborough-phd-digital-twin-tunnel-maintenance-2027",
+   "title": "PhD: Digital Twin-enabled Monitoring and Risk-informed Maintenance of Ageing Tunnels under Hydro-environmental Hazards",
+   "org": "Loughborough University",
+   "location": "Loughborough, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Digital twin combining computer vision, point clouds and physics-informed models for tunnel risk and maintenance",
+   "requirements": "UK 2:1 or equivalent (or Master's) in a relevant subject; English language requirement",
+   "paid": "Fully funded: tax-free stipend £21,805/yr (2026/27) plus fees",
+   "duration": "3.5 years (full-time)",
+   "details": "UKRI/NERC i-Risk Doctoral Focal Award studentship (ref IRISK-27-LU06), starting October 2027, in English. International candidates are eligible with a full fee waiver, though UKRI caps international awards at 30% of the cohort. Uses monitoring data, computer vision and physics-informed models in a digital twin for predictive maintenance — strong ML/PHM fit, applied to civil infrastructure rather than energy.",
+   "deadline": "2027-01-13",
+   "source": "Directory crawl → www.lboro.ac.uk",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/digital-twin-enabled-monitoring/",
+   "tags": [
+    "digital twin",
+    "predictive maintenance",
+    "physics-informed",
+    "UKRI funded"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Deadline 13 Jan 2027, Apply online live; UK and international both listed as fully funded (checked 2026-12-08)"
   },
   {
    "id": "loughborough-phd-eco-mimetic-iot-energy-harvesting-2027",
@@ -2967,6 +3174,35 @@
    "statusNote": "Open. MDU ReachMee ad live; sista ansökningsdag 30 Dec 2026 (checked 2026-12-06)."
   },
   {
+   "id": "mott-macdonald-uk-graduate-electrical-energy-2027",
+   "title": "2027 UK Graduate Electrical Engineering Career Path: Energy",
+   "org": "Mott MacDonald",
+   "location": "Brighton, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Graduate electrical engineer on T&D, nuclear or thermal-transition energy projects",
+   "requirements": "Electrical/power systems degree 2025 or later; under 12 months' experience",
+   "paid": "Salary not stated (pension match, bonus schemes)",
+   "duration": "Permanent full-time; start 1 Sep 2027",
+   "details": "English posting; locations Brighton, Altrincham or Glasgow. Requires a degree in Electrical Engineering, Power Systems or Electrical Building Services (2025 or later); some options need a master's or security clearance. No Skilled Worker sponsorship and no time-limited visas accepted. Fits an energy-engineering graduate interested in grids, hydrogen or CCUS; no ML focus.",
+   "deadline": "2026-12-31",
+   "source": "Job board (Gradcracker/TargetJobs) → apply.mottmac.com",
+   "url": "https://apply.mottmac.com/job/Brighton-2027-UK-Graduate-Electrical-Engineering-Career-Path-Energy/1372426757/",
+   "tags": [
+    "power systems",
+    "T&D",
+    "hydrogen/CCUS",
+    "graduate 2027"
+   ],
+   "found": "2026-12-08T00:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on Mott MacDonald careers with 'Apply now'; TargetJobs shows apply-by 31/12/2026, may close earlier (checked 2026-12-08)"
+  },
+  {
    "id": "nationalgas-design-coordinator-engineering-graduate-2027",
    "title": "Design Coordinator - Engineering Graduate (UK Wide)",
    "org": "National Gas Transmission plc",
@@ -2993,8 +3229,8 @@
     "UK"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting dated 24 Nov 2026 is live with an Apply now button and is listed in the site's current graduate search results; no closing date stated (checked 2026-12-06)"
+   "status": "check",
+   "statusNote": "Posting text says 'Applications close on Sunday 8th November 2026' although the page still shows an Apply button and a 24 Nov 2026 date; likely closed — confirm before applying (checked 2026-12-08)."
   },
   {
    "id": "navantia-uk-graduate-automation-controls-2027",
@@ -3497,6 +3733,35 @@
    "statusNote": "Apply form live, but the stated start window (Fall 2026) has largely passed — confirm a 2027 start is possible (checked 2026-12-07)."
   },
   {
+   "id": "octopus-energy-working-student-grid-operator-mgmt-2027",
+   "title": "Working Student Grid Operator Management (f/m/d)",
+   "org": "Octopus Energy Services Germany",
+   "location": "Berlin, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Interface to grid operators for heat-pump projects: registrations, documentation, coordination",
+   "requirements": "Enrolled at a recognised university, any subject; communication skills; German",
+   "paid": "EUR 15–19/hour",
+   "duration": "not stated",
+   "details": "German-language posting; correspondence is in German. Open to students of any subject. Mostly administrative grid-connection work for heat-pump installations — insight into heat-pump grid integration but little technical or ML content. Hybrid.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.lever.co",
+   "url": "https://jobs.lever.co/octoenergy/47128bec-57c6-435f-9a1c-4a9756dad87a",
+   "tags": [
+    "heat pumps",
+    "grid operators",
+    "hybrid"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Lever posting live with 'Apply for this job' (checked 2026-12-08)"
+  },
+  {
    "id": "ontras-working-student-data-it-hydrogen-2026",
    "title": "Working Student, Data Management and IT in the Hydrogen Programme (m/f/d) (min. 15 hrs/week)",
    "org": "ONTRAS Gastransport GmbH",
@@ -3642,6 +3907,34 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
    "statusNote": "Open. Posted Nov 23, 2026, Apply button live (checked 2026-12-07)."
+  },
+  {
+   "id": "prysmian-intern-rd-energy-cables-slatina-2027",
+   "title": "Intern (R&D, energy cables)",
+   "org": "Prysmian",
+   "location": "Slatina, Romania",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support development, qualification and lab/production testing of new energy-cable products",
+   "requirements": "not stated",
+   "paid": "not stated",
+   "duration": "not stated (part-time)",
+   "details": "Romanian-language posting (req. R-38952), part-time. R&D for power cables: test preparation, result analysis, technical specifications and non-conformity investigations. Eligibility and language requirements are not stated; likely needs local presence and Romanian.",
+   "deadline": "not stated",
+   "source": "Directory crawl → prysmiangroup.wd3.myworkdayjobs.com",
+   "url": "https://prysmiangroup.wd3.myworkdayjobs.com/en-US/Careers/job/Slatina-Olt/Intern_R-38952",
+   "tags": [
+    "power cables",
+    "R&D",
+    "testing"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live with Apply button, posted ~11 days ago (checked 2026-12-08)"
   },
   {
    "id": "pvatepla-working-student-machine-learning-2026",
@@ -4153,6 +4446,34 @@
    "statusNote": "Open. Posting is live and listed on the Soli careers page with a February 2027 start and applications by email; no deadline stated (checked 2026-12-06)"
   },
   {
+   "id": "stantec-graduate-energy-engineer-ireland-2027",
+   "title": "Graduate Energy Engineer - 2027",
+   "org": "Stantec",
+   "location": "Dublin, Ireland",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Graduate engineer on energy, water and environmental consultancy projects, design to site delivery",
+   "requirements": "Level 7+ engineering degree (energy, civil, electrical); Irish work rights",
+   "paid": "Competitive salary (amount not stated)",
+   "duration": "Permanent contract; 2027 graduate cohort",
+   "details": "English-language posting open to graduates and soon-to-be graduates with a Level 7+ engineering degree, ideally in energy; offices in Dublin, Galway, Castlebar or Cork. Applicants need the right to live and work in Ireland. Selection via aptitude tests, video and in-person interviews; leads toward chartership. Good energy-consultancy route, no ML focus.",
+   "deadline": "not stated",
+   "source": "Job board (gradireland) → Stantec careers",
+   "url": "https://careers-uk-ireland.stantec.com/vacancies/9332/graduate-energy-engineer--2027.html",
+   "tags": [
+    "energy engineering",
+    "consultancy",
+    "graduate 2027"
+   ],
+   "found": "2026-12-08T00:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Vacancy 9332 live on Stantec careers with Apply button; no closing date shown (checked 2026-12-08)"
+  },
+  {
    "id": "sunmind-vinci-intern-junior-project-engineer-pv-bess-2027",
    "title": "Intern Junior Project Engineer – Solar PV and Battery Storage (F/M)",
    "org": "SunMind (VINCI Concessions)",
@@ -4274,6 +4595,37 @@
    "statusNote": "Open. TotalEnergies job page live; start January 2027, no closing date stated (checked 2026-12-06)."
   },
   {
+   "id": "totalenergies-intern-foundation-models-price-forecasting-2027",
+   "title": "Internship – Fine-tuning Foundation Models for Electricity Price Forecasting",
+   "org": "TotalEnergies OneTech",
+   "location": "Palaiseau, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Benchmark and fine-tune time-series foundation models for day-ahead electricity price forecasting",
+   "requirements": "Engineering school/M2 in applied maths, statistics or ML; Python, PyTorch, Git; English",
+   "paid": "not stated (stage conventionné, full-time)",
+   "duration": "6 months from March or April 2027",
+   "details": "French-language posting for a full-time end-of-studies internship for engineering-school or Master 2 students. Prior data-science/ML and time-series forecasting experience expected; electricity-market knowledge a plus. Covers zero-/few-shot and fine-tuned forecasting with price spikes, negative prices and exogenous variables — a direct ML-for-energy forecasting match.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.totalenergies.com",
+   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/STAGE-Fine-tuning-de-Mod-les-Fondations-pour-la-pr-vision-des-prix-de-l-lectricit-H-F/86652",
+   "tags": [
+    "forecasting",
+    "foundation models",
+    "electricity markets",
+    "PyTorch"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with 'Postuler' button; start March/April 2027 (checked 2026-12-08)"
+  },
+  {
    "id": "train-fast-msca-dortmund",
    "title": "MSCA TRAIN-FAST: 3 PhD Positions in Ultra-Fast EV Charging Systems",
    "org": "TU Dortmund (TRAIN-FAST Doctoral Network)",
@@ -4301,6 +4653,96 @@
    "found": "2026-12-04T00:21:40Z",
    "status": "open",
    "statusNote": "Open. deadline 10 Jan 2027 23:59 CET (checked 2026-12-07)."
+  },
+  {
+   "id": "transnetbw-working-student-congestion-management-2027",
+   "title": "Working Student Energy Economics – Grid Congestion Management (f/m/d)",
+   "org": "TransnetBW GmbH",
+   "location": "Stuttgart, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Redispatch 3.0 concepts and pilots integrating EVs, heat pumps and PV-battery systems into the grid",
+   "requirements": "Economics/engineering/CS student; energy-market and data-analysis experience; fluent German",
+   "paid": "From EUR 16/hour",
+   "duration": "Fixed-term; length not stated",
+   "details": "German-language posting requiring fluent German; open to economics, engineering or CS students with very good grades. Market models for congestion management using demand-side flexibility and pilots for grid integration of heat pumps, EVs and PV-battery systems, plus data analysis (Python a plus). Up to 80% remote work.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.transnetbw.de",
+   "url": "https://jobs.transnetbw.de/Vacancies/4409/Description/1",
+   "tags": [
+    "TSO",
+    "flexibility",
+    "redispatch",
+    "heat pumps"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Online since 2026-11-06 with live 'Jetzt bewerben' button (checked 2026-12-08)"
+  },
+  {
+   "id": "transnetbw-working-student-electricity-markets-2027",
+   "title": "Working Student Market Development – Electricity Markets (f/m/d)",
+   "org": "TransnetBW GmbH",
+   "location": "Stuttgart, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Quantitative analysis of electricity and balancing-reserve markets; Python tools, detecting unusual market outcomes",
+   "requirements": "Master's student in STEM (EE, CS, data science); Python/Pandas/NumPy; German B2",
+   "paid": "From EUR 16/hour",
+   "duration": "Fixed-term; length not stated",
+   "details": "German-language posting requiring excellent English and German B2; open only to students enrolled in a STEM master's programme. Analysis of national and European electricity and balancing-reserve markets and methods to explain anomalous results; basic ML (regression, classification) and forecasting named as a plus. Up to 60% remote work.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.transnetbw.de",
+   "url": "https://jobs.transnetbw.de/Vacancies/4412/Description/1",
+   "tags": [
+    "TSO",
+    "electricity markets",
+    "Python",
+    "anomaly detection"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Online since 2026-11-11 with live 'Jetzt bewerben' button (checked 2026-12-08)"
+  },
+  {
+   "id": "transnetbw-working-student-market-model-tools-2027",
+   "title": "Working Student Tool Development – Electricity Market / Energy Economics (f/m/d)",
+   "org": "TransnetBW GmbH",
+   "location": "Stuttgart, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Develop and optimise Python tools around the electricity-market model; data conversion and automation",
+   "requirements": "CS, maths, energy engineering or similar; advanced Python; German and English",
+   "paid": "From EUR 16/hour",
+   "duration": "Fixed-term; length not stated",
+   "details": "German-language posting requiring good German and English; energy engineering is explicitly named. Building Python tools to evaluate and visualise energy-economics data and process electricity-market-model results in the asset management and grid planning unit. Up to 40% remote work.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.transnetbw.de",
+   "url": "https://jobs.transnetbw.de/Vacancies/4381/Description/1",
+   "tags": [
+    "TSO",
+    "Python",
+    "market modelling",
+    "grid planning"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Online since 2026-10-28 with live 'Jetzt bewerben' button (checked 2026-12-08)"
   },
   {
    "id": "tudelft-ml-microstructure-descriptors-phd-2027",
@@ -4576,6 +5018,35 @@
    "statusNote": "Open. Deadline 31 Dec 2026 shown on page, Apply now button live (checked 2026-12-07)."
   },
   {
+   "id": "uppsala-phd-indoor-climate-building-stock-2027",
+   "title": "PhD student in Indoor Climate and Climate Adaptation of Building Stocks",
+   "org": "Uppsala University",
+   "location": "Uppsala, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Model indoor climate and overheating risk in the Swedish building stock; evaluate adaptation measures",
+   "requirements": "MSc in civil engineering, energy systems, engineering physics or related; good English",
+   "paid": "Paid (fixed salary ladder; amount not stated)",
+   "duration": "4 years (standard Swedish doctoral employment)",
+   "details": "Salaried, Formas-funded doctoral employment in the Division of Civil Engineering and Built Environment (energy in buildings), start 1 Mar 2027 or as agreed, English working language. Building energy modelling, thermal comfort, GIS and Python/MATLAB are merits. Fits an energy-engineering MSc with modelling and data-analysis interests.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → www.uu.se",
+   "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=990995",
+   "tags": [
+    "building energy",
+    "indoor climate",
+    "climate adaptation",
+    "modelling"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Last application date 15 Jan 2027, apply button live (checked 2026-12-08)"
+  },
+  {
    "id": "utwente-phd-hv-power-conversion-spacecraft-2027",
    "title": "PhD position: High-voltage power conversion for electric-propulsion spacecraft (MSCA BESCAPE joint doctorate)",
    "org": "University of Twente – Faculty EEMCS (with Universidad Miguel Hernández and ESA)",
@@ -4603,6 +5074,35 @@
    "found": "2026-12-07T13:45:00Z",
    "status": "open",
    "statusNote": "Open. Apply now button live; deadline 31 Dec 2026 (checked 2026-12-07)"
+  },
+  {
+   "id": "uwb-intellase-msca-dc2-laser-thermophysics-2027",
+   "title": "MSCA Doctoral Candidate (DC2), INTELLASE: Thermo-Physical Processes During Pulsed Laser Interaction with Material Surfaces",
+   "org": "University of West Bohemia (UWB)",
+   "location": "Pilsen, Czech Republic",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Thermal study of GHz-burst ultrashort-pulse laser ablation; fast temperature measurement and physics-informed modelling",
+   "requirements": "Master's (by June 2027) in physics, materials, mechanical/electrical engineering or photonics; English",
+   "paid": "MSCA salary: living allowance €3,773/month + mobility €710/month (gross)",
+   "duration": "36 months",
+   "details": "Fully funded MSCA Doctoral Network position (INTELLASE, Horizon Europe), English working language, start 1 Sep 2027 with about 8 months of secondments. MSCA mobility rule applies (no more than 12 months in the Czech Republic in the previous 36 months; no doctorate). Heat transfer, thermal diagnostics and physics-informed modelling suit a mechanical/energy MSc; the network also covers AI-driven process control.",
+   "deadline": "2027-01-31",
+   "source": "Directory crawl → euraxess.ec.europa.eu",
+   "url": "https://euraxess.ec.europa.eu/jobs/485722",
+   "tags": [
+    "MSCA",
+    "heat transfer",
+    "laser manufacturing",
+    "physics-informed modelling"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 7 Dec 2026, deadline 31 Jan 2027 16:00 Prague time; apply by email per posting (checked 2026-12-08)"
   },
   {
    "id": "vanderlande-pdm",
@@ -4695,6 +5195,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Vår Energi page: deadline 5 Jan 2027 (checked 2026-12-07)."
+  },
+  {
+   "id": "vensys-working-students-wind-2027",
+   "title": "Working Students (m/f/d) – wind turbine manufacturer",
+   "org": "VENSYS Energy AG",
+   "location": "Neunkirchen, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "renew",
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support engineering teams at a wind turbine manufacturer (development, production, sales)",
+   "requirements": "Enrolled university student; interest in renewables; good English",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Standing German-language advert: VENSYS says it is regularly looking for working students at its Neunkirchen (Saarland) site, where it develops and builds wind turbines. Applications by email to the HR contact on the page. Hands-on wind-turbine industry experience; not thesis-centred.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.vensys.de",
+   "url": "https://www.vensys.de/karriere/werkstudenten-mwd",
+   "tags": [
+    "wind energy",
+    "Werkstudent"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "check",
+   "statusNote": "Standing advert live (no specific opening; linked PDF dated Feb 2025) — confirm with HR that positions are currently available (checked 2026-12-08)"
   },
   {
    "id": "vestas-grad-eng-2027",
@@ -4870,8 +5399,8 @@
     "storage"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "open",
-   "statusNote": "Open per aggregators; deadline 15 Dec 2026 not confirmed on an official ZEST page (checked 2026-12-07)."
+   "status": "check",
+   "statusNote": "Official ZEST page blocks automated access (403); aggregators conflict: 15 Dec 2026 (EURAXESS) vs 27 Nov 2026 in recruitment instructions. Confirm on the network site before applying (checked 2026-12-08)."
   },
   {
    "id": "zhaw-phd-local-electricity-communities-2027",
@@ -4902,6 +5431,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. ZHAW posting live with apply button; no deadline stated (checked 2026-12-07)."
+  },
+  {
+   "id": "zhaw-phd-structural-dynamics-metamaterials-2027",
+   "title": "Doctoral Student in Structural Dynamics and Metamaterials for Hybrid Steel–Timber Buildings (100%)",
+   "org": "ZHAW Zurich University of Applied Sciences",
+   "location": "Winterthur, Switzerland",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "FE vibration modelling (COMSOL/Abaqus) and shaking-table experiments on damping for hybrid structures",
+   "requirements": "Master's in civil/structural/mechanical eng.; structural dynamics, FEM, Python/MATLAB; fluent English",
+   "paid": "Paid (ZHAW salary classes; amount not stated)",
+   "duration": "Up to 4 years",
+   "details": "Salaried 100% doctoral position at the ZHAW Institute of Building Technology and Process, start 1 Feb 2027 or by agreement, with testing at ETH Zurich. Fluent English required, German an advantage; candidates must meet ETH Zurich doctoral admission requirements. Mechanical vibration and FE simulation role (Abaqus) without direct energy or ML focus.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.zhaw.ch",
+   "url": "https://www.zhaw.ch/en/jobs/job-offers/job-detail/b116010b-6601-4258-8a6e-60fa0cbf95e8",
+   "tags": [
+    "structural dynamics",
+    "FEM",
+    "metamaterials",
+    "Abaqus"
+   ],
+   "found": "2026-12-08T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Page live with Apply button; no deadline stated (checked 2026-12-08)"
   }
  ]
 }
