@@ -24,6 +24,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI","S
 h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-.03em;margin:0 0 8px;text-transform:lowercase}
 .status{color:var(--sub);font-size:14px;margin:0 0 22px}
 .status b{color:var(--ink);font-weight:600}
+.key{margin:-12px 0 22px;padding:8px 12px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 9%,transparent);font-size:15px;max-width:70ch}
+.key b{font-weight:600}
+.pp{font-size:12px;font-weight:600;opacity:.9}
 /* live tiles */
 .lt{position:relative;border:0;padding:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer;perspective:600px;transition:transform .15s;-webkit-tap-highlight-color:transparent}
 .lt.wide{grid-column:span 2}
@@ -101,7 +104,7 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
 .opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;border-top:1px solid var(--line);padding:14px 4px}
 .opt.mine{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .opt .acts{margin-top:8px}
-.opt .p{font-weight:300;font-size:26px;font-variant-numeric:tabular-nums}
+.opt .p{font-weight:300;font-size:26px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.1}.opt .p small{font-size:12px;font-weight:600;white-space:nowrap}
 .opt .lo{color:var(--emerald);font-weight:600;font-size:13px}
 /* motion */
 .casc>*{animation:feather .5s cubic-bezier(.1,.9,.2,1) both;animation-delay:calc(var(--i,0)*35ms);transform-origin:0 50%}
@@ -117,13 +120,14 @@ h1{font-weight:300;font-size:clamp(44px,8vw,72px);line-height:1;letter-spacing:-
   <p class="app">from milan · 22–30 dec · 2 adults</p>
   <h1>trip radar</h1>
   <p class="status" id="status">loading prices…</p>
+  <p class="key"><b>Flight prices are round trips</b>: Milan → city and back again, <b>per person</b>. Stay prices are the <b>total for both of you</b>.</p>
   <div class="tabs" role="tablist" id="tabs" aria-label="steps">
     <button role="tab" data-tab="flights"><span class="n">1</span>flights</button>
     <button role="tab" data-tab="stays"><span class="n">2</span>stays</button>
     <button role="tab" data-tab="trip"><span class="n">3</span>trip</button>
   </div>
   <div class="pane" id="pane" role="tabpanel"></div>
-  <p class="note">Flights: cheapest Google Flights return fare per person from Malpensa, Linate or Bergamo, hand luggage only. Stays: cheapest 2–5★ hotels and holiday rentals for 2 adults (Booking.com, Expedia, Hotels.com, Vrbo and others), 3.5★ reviews or better, no hostels. Airbnb isn't included: use the airbnb buttons. Check the final price before you pay.</p>
+  <p class="note">Flights: cheapest Google Flights round-trip fare (there and back) per person from Malpensa, Linate or Bergamo, hand luggage only. Stays: cheapest 2–5★ hotels and holiday rentals for 2 adults (Booking.com, Expedia, Hotels.com, Vrbo and others), 3.5★ reviews or better, no hostels. Airbnb isn't included: use the airbnb buttons. Check the final price before you pay.</p>
 </div>
 <div id="detail" class="detail" hidden role="dialog" aria-modal="true" aria-label="Pick dates">
   <div class="dpanel" id="dpanel"><button class="dclose" id="dclose" aria-label="Back">‹ back</button><div id="dbody"></div></div>
@@ -181,7 +185,7 @@ function calendar(){
     else if(fDep&&fRet&&day>fDep&&day<fRet)cls="rng";
     h+=`<button data-cal="${day}" class="${cls}"${can?"":" disabled"} aria-label="${esc(lab||fd(day))}"><span class="d">${d}</span><span class="p">${p!=null?eur(p):""}</span></button>`;
   }
-  const bar=!fDep?`<span>Tap the day you <b>leave</b>. Prices are the cheapest return per person.</span>`
+  const bar=!fDep?`<span>Tap the day you <b>leave</b>. Each day shows the cheapest round trip (there and back) per person.</span>`
     :!fRet?`<span>Leave <b>${fd(fDep)} dec</b>. Now tap the day you <b>come back</b> (2 or 3 nights).</span><button class="btn" data-cal="clear">clear</button>`
     :`<span>Leave <b>${fd(fDep)}</b>, back <b>${fd(fRet)} dec</b> · ${nightsOf(fDep+"_"+fRet)} nights</span><button class="btn" data-cal="clear">change dates</button>`;
   return `<div class="cal" role="group" aria-label="December dates">${h}</div><div class="calbar">${bar}</div>`;
@@ -203,8 +207,8 @@ function render(animate=true){
     const L=perCity(flights().filter(ok));
     h=calendar()+`<p class="glbl">${fDep&&fRet?"cities for these dates":fDep?"cities leaving "+fd(fDep)+" dec":"cheapest city on any dates"} · tap one</p>`+
       (L.length?`<div class="grid casc">`+L.map((r,i)=>`<button class="lt${pickF&&pickF.city===r.city?" pick":""}" style="--c:${col(r.city)};--i:${Math.min(i,18)}" data-city="${esc(r.city)}">
-        <div class="f"><span class="tag">${esc(r.country)}</span><div><div class="big">${eur(r.price)}</div><div class="nm">${esc(r.city)}</div></div></div>
-        <div class="b"><span class="tag">${r.n} nights</span><div><div class="l1">${span(r.k)}</div><div class="l2">${esc(r.airline||"")}${r.stops===0?" · direct":""}</div><div class="lbl">${eur(r.price*2)} for two</div></div></div></button>`).join("")+`</div>`
+        <div class="f"><span class="tag">${esc(r.country)}</span><div><div class="big">${eur(r.price)}</div><div class="pp">round trip · per person</div><div class="nm">${esc(r.city)}</div></div></div>
+        <div class="b"><span class="tag">${r.n} nights</span><div><div class="l1">${span(r.k)}</div><div class="l2">${esc(r.airline||"")}${r.stops===0?" · direct":""}</div><div class="lbl">${eur(r.price*2)} round trip for two</div></div></div></button>`).join("")+`</div>`
       :`<p class="empty">No flights for these dates. Tap "change dates".</p>`);
   }
   else if(tab==="stays"){
@@ -221,14 +225,14 @@ function render(animate=true){
   }
   else{
     const seen=new Set(),T=trips().filter(c=>!seen.has(c.city)&&seen.add(c.city)).slice(0,12),mine=pickF&&pickS&&pickS.k===pickF.k&&pickS.city===pickF.city;
-    h=`<p class="hint">Flights for two plus the cheapest stay. Tap <b>pick</b> to make it your trip.</p><div class="sum">`+
-      (pickF?`<div style="--c:var(--magenta)"><span class="l2">flights · 2 × ${eur(pickF.price)}</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen</span></div>`)+
+    h=`<p class="hint">Round-trip flights for two plus the cheapest stay. Tap <b>pick</b> to make it your trip.</p><div class="sum">`+
+      (pickF?`<div style="--c:var(--magenta)"><span class="l2">flights, round trip · 2 × ${eur(pickF.price)}</span><div class="big">${eur(pickF.price*2)}</div><span class="l1">${esc(pickF.city)} · ${span(pickF.k)}</span></div>`:`<div class="ph"><span>flight</span><span>not chosen</span></div>`)+
       (mine?`<div style="--c:var(--emerald)"><span class="l2">stay · ${nightsOf(pickF.k)} nights</span><div class="big">${eur(pickS.total)}</div><span class="l1">${esc(pickS.name)}</span></div>`:`<div class="ph"><span>stay</span><span>not chosen</span></div>`)+
       (mine?`<div style="--c:var(--indigo)"><span class="l2">your trip · ${eur((pickF.price*2+pickS.total)/2)} each</span><div class="big">${eur(pickF.price*2+pickS.total)}</div><span class="l1">for two</span></div>`:`<div class="ph"><span>total</span><span>pick both</span></div>`)+
       `</div>`+(mine?`<div class="acts" style="margin:-10px 0 22px">${A(gf(pickF.iata,pickF.k),"book flights")}${A(bk(pickS.name+", "+pickF.city,pickF.k),"book stay")}${A(ab(pickF.city,pickF.k),"airbnb")}</div>`:"")+
       `<p class="glbl">cheapest trip per city</p>`+
       (T.length?`<div class="casc">`+T.map((c,i)=>`<div class="row" style="--c:${col(c.city)};--i:${i}"><div class="bar"></div>
-        <div><p class="rt">${esc(c.city)}</p><p class="ro">${span(c.k)} · ${c.n} nights · ${esc(c.stay.name)}${c.exact?"":" (est.)"}</p>
+        <div><p class="rt">${esc(c.city)}</p><p class="ro">${span(c.k)} · ${c.n} nights · flights ${eur(c.price*2)} round trip for two · ${esc(c.stay.name)} ${eur(c.stay.total)}${c.exact?"":" (est.)"}</p>
         <div class="acts"><button class="btn pri" data-trip="${i}">pick</button>${A(gf(c.iata,c.k),"flights")}${A(bk(c.stay.name+", "+c.city,c.k),"stay")}${A(ab(c.city,c.k),"airbnb")}</div></div>
         <div class="rp"><b>${eur(c.total)}</b><small>${eur(c.total/2)} each</small></div></div>`).join("")+`</div>`:`<p class="empty">No trips on these days yet.</p>`);
     P._trips=T;
@@ -244,9 +248,9 @@ function openCity(city){
   const R=flights().filter(r=>r.city===city).sort((a,b)=>a.price-b.price);if(!R.length)return;
   $("dpanel").style.setProperty("--c",col(city));
   if(fDep){const m=R.filter(ok);R.splice(0,R.length,...m,...R.filter(r=>!ok(r)))}
-  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · ${esc(R[0].iata)} · every date, return price per person. <b>Choose</b> one, or check it on Google Flights or Skyscanner.</p><div class="casc">`+
+  $("dbody").innerHTML=`<h2 class="dt">${esc(city)}</h2><p class="hint">${esc(R[0].country)} · ${esc(R[0].iata)} · prices are <b>round trip</b> (there and back) <b>per person</b>. <b>Choose</b> one, or check it on Google Flights or Skyscanner.</p><div class="casc">`+
     R.map((r,i)=>`<div class="opt${fDep&&ok(r)?" mine":""}" style="--i:${Math.min(i,14)}"><div><b>${span(r.k)}</b> · ${r.n} nights<br><small class="ro">${esc(r.airline||"")}${r.stops===0?" · direct":r.stops?" · "+r.stops+" stop":""}${fDep&&ok(r)?" · your dates":r.price===Math.min(...R.map(x=>x.price))?' · <span class="lo">cheapest</span>':""}</small>
-      <div class="acts"><button class="btn pri" data-k="${r.k}">choose</button>${A(gf(r.iata,r.k),"google flights")}${A(sky(r.iata,r.k),"skyscanner")}</div></div><span class="p">${eur(r.price)}</span></div>`).join("")+`</div>`;
+      <div class="acts"><button class="btn pri" data-k="${r.k}">choose</button>${A(gf(r.iata,r.k),"google flights")}${A(sky(r.iata,r.k),"skyscanner")}</div></div><span class="p">${eur(r.price)}<br><small class="ro">round trip pp</small></span></div>`).join("")+`</div>`;
   $("dbody").querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const r=R.find(x=>x.k===b.dataset.k);
     pickF={city,country:r.country,iata:r.iata,k:r.k,price:r.price};store.set("pickF",pickF);
     if(pickS&&(pickS.city!==city||pickS.k!==r.k)){pickS=null;store.set("pickS",null)}
