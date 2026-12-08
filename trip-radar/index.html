@@ -164,8 +164,8 @@ const store={get(k,d){try{const v=localStorage.getItem("tr-"+k);return v==null?d
 const RM=matchMedia("(prefers-reduced-motion:reduce)");
 const TABS=["flights","stays","trip"];
 let S={flights:{},stays:{}},tab=TABS.includes(location.hash.slice(1))?location.hash.slice(1):store.get("tab","flights");
-let fDep=store.get("dep",null),fRet=store.get("ret",null),fKind=store.get("kind","all");
-let sCity=store.get("scity",null),sIn=store.get("sin",null),sOut=store.get("sout",null);
+let fDep=null,fRet=null,fKind=store.get("kind","all");
+let sCity=store.get("scity",null),sIn=null,sOut=null;
 let pickF=store.get("pickF",null),pickS=store.get("pickS",null),moreStays=false;
 const save=()=>{store.set("dep",fDep);store.set("ret",fRet);store.set("kind",fKind);store.set("scity",sCity);store.set("sin",sIn);store.set("sout",sOut);store.set("pickF",pickF);store.set("pickS",pickS)};
 
