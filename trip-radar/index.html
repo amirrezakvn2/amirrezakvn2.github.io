@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shah Adventure</title>
 <meta name="claude:search" content="A Windows Phone style planner for a short winter city break from Milan: three swipeable pivot tabs to pick dates on a small calendar and a destination flight, pick a stay for two with its own check-in calendar, and see the total trip price. Metro design, flat colour city tiles, night mode switch.">
+<meta name="description" content="Cheapest round-trip flights from Milan, stays for two and the cheapest trip, 22–30 December.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Shah Adventure">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -346,5 +356,6 @@ fetch("state.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))
 });
 }
 </script>
+<script>if("serviceWorker"in navigator&&location.hostname.endsWith("github.io"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </body>
 </html>
