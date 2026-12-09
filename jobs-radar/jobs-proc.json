@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:50:44+00:00",
+ "updated": "2026-12-09T20:50:50+00:00",
  "jobs": [
   {
    "id": "afry-process-engineer-dairy-stockholm",
@@ -246,6 +246,34 @@
    "language": "Spanish (posting language); high level of English"
   },
   {
+   "id": "artelia-process-engineer-saint-ouen-sur-seine",
+   "title": "Process Engineer (refining / petrochemicals / chemicals)",
+   "org": "Artelia (Artelia Industrie)",
+   "location": "Saint-Ouen-sur-Seine, France",
+   "type": "Process engineering",
+   "role": "Process studies, PFD/P&ID, heat & mass balances, equipment sizing for refinery/chemical projects",
+   "requirements": "MSc chemical/process engineering; 5+ years refining/chemicals process; HYSYS/PRO II; good English",
+   "paid": "EUR 45,000-50,000/year (per Hellowork listing; not on employer page)",
+   "duration": "permanent",
+   "details": "Engineering consultancy (Artelia Industrie, 850 staff) working on refining, petrochemical and chemical projects from its Saint-Ouen office near Paris. Duties: material, heat and utility balances; hydraulic calculations and simulations; sizing equipment, control valves and safety valves; datasheets; HAZOP participation; and client meetings. Hellowork lists 7 years minimum experience, the text says 5 years, and the employer's metadata says 10-14 years. Relocation and visa not stated.",
+   "deadline": "not stated",
+   "source": "Job boards → hellowork.com → smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/Artelia/744000162228547-ingenieur-ingenieure-procedes-",
+   "tags": [
+    "refining",
+    "petrochemicals",
+    "HYSYS",
+    "HAZOP",
+    "engineering consultancy"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. SmartRecruiters API shows active=true, released 2026-11-18, unlimited contract. The Hellowork copy (datePosted 2026-11-22, validThrough 2026-12-22) is also live with the same text.",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "French (posting in French); good written and spoken English"
+  },
+  {
    "id": "arxada-ehs-manager-engineer-visp",
    "title": "EHS Manager / Engineer",
    "org": "Arxada",
@@ -405,6 +433,33 @@
    "language": "English (German an advantage)"
   },
   {
+   "id": "bachem-process-engineer-lyophilization-bubendorf",
+   "title": "Process Engineer Lyophilization (Freeze Drying) (all genders), 100%",
+   "org": "Bachem AG",
+   "location": "Bubendorf, Switzerland",
+   "type": "Process engineering",
+   "role": "Run and maintain lyophilizers, isolators and cleanrooms; small CAPEX projects, MOC, GMP",
+   "requirements": "Several yrs GMP maintenance/engineering; SAP PM, MOC, URS/IQ/OQ; fluent German and English",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Peptide and oligonucleotide API manufacturer (pharma/chemical), Engineering department, Building K. The role keeps freeze dryers, cleanroom infrastructure, isolators and washers running safely under HSE and GMP rules. It covers maintenance strategy, MOC documents, budget control, small and mid-sized projects up to qualification, and technical on-call duty. Bachem describes a multicultural team. No relocation or visa information.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.bachem.com",
+   "url": "https://careers.bachem.com/job/Bubendorf-Process-Engineer-Lyophilization-%28Freeze-Drying%29-%28a%29%2C-%28100%29-BL-4416/1461683833/",
+   "tags": [
+    "pharma",
+    "lyophilization",
+    "GMP",
+    "Switzerland"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-11-30 (datePosted), live page with 'Jetzt bewerben' (apply) button",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German and English (both fluent)"
+  },
+  {
    "id": "bachem-senior-process-specialist-bubendorf",
    "title": "Senior Process Specialist – Manufacturing & Process Technology",
    "org": "Bachem",
@@ -451,8 +506,8 @@
     "NEBOSH"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: page 404 and says no longer accepting applications (checked 2026-12-09)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -478,8 +533,8 @@
     "UK"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: page 404 and says no longer accepting applications (checked 2026-12-09)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -780,6 +835,34 @@
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (C1)"
+  },
+  {
+   "id": "cai-senior-process-engineer-limerick",
+   "title": "Senior Process Engineer",
+   "org": "CAI (Commissioning Agents, Inc.)",
+   "location": "Limerick, Ireland",
+   "type": "Process engineering",
+   "role": "Upstream/downstream bioprocess engineering, C&Q and troubleshooting for GMP drug-substance projects",
+   "requirements": "Chem/process/mech degree; 5+ years GMP biopharma; bioreactors, chromatography, UF/DF, CIP",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Site-based at a leading biopharmaceutical drug-substance facility in Limerick. Duties: process support for seed train and production bioreactors and downstream purification, scale-up and tech transfer, commissioning and qualification (IQ/OQ/PQ, FAT/SAT), P&ID/PFD updates, and deviation/CAPA work. The posting offers 'Staff or Contract'. Must be eligible to work full-time in Ireland and willing to travel within Ireland and internationally.",
+   "deadline": "not stated",
+   "source": "Job boards → jobs.lever.co",
+   "url": "https://jobs.lever.co/cagents/0eef1b85-ffa7-42b8-8beb-65bf4bb97625",
+   "tags": [
+    "biopharma",
+    "GMP",
+    "bioprocess",
+    "C&Q",
+    "Ireland"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Lever page loads with the full description and an 'Apply for this job' button (datePosted 2026-02-12). Lever removes closed postings.",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "cargill-site-ehs-manager-hull",
@@ -1994,8 +2077,8 @@
     "chemicals"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (404 Page not found) (checked 2026-12-09)",
    "seniority": "Manager",
    "topFit": false,
    "language": "not stated (posting not in English)"
@@ -2055,6 +2138,34 @@
    "language": "German (very good), English (good)"
   },
   {
+   "id": "honeywell-hse-leader-eastbourne",
+   "title": "HSE Leader",
+   "org": "Honeywell (Sundyne)",
+   "location": "Eastbourne, United Kingdom",
+   "type": "HSE / safety",
+   "role": "Lead site HSE strategy, compliance, audits and contractor safety at Sundyne Eastbourne.",
+   "requirements": "5+ years HSE management; NEBOSH National Diploma; CMIOSH (or in progress); ISO 14001/45001.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "HSE Leader for the Sundyne Eastbourne industrial/manufacturing site (Honeywell), reporting to the Sr. HSE Manager. Duties: develop and implement HSE strategy, ensure regulatory and permit compliance (wastewater/stormwater sampling and reporting), lead escalation, governance audits, contractor safety oversight and industrial hygiene monitoring. Full-time, listed as hybrid; English-language posting. No relocation or visa information stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ibqbjb.fa.ocs.oraclecloud.com",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161868",
+   "tags": [
+    "HSE",
+    "NEBOSH",
+    "ISO 45001",
+    "manufacturing",
+    "UK"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live requisition 161868 returned by the Oracle HCM API, posted 2026-12-09.",
+   "seniority": "Lead",
+   "topFit": false,
+   "language": "English"
+  },
+  {
    "id": "host-group-process-engineer-laboratory-waalwijk",
    "title": "Process Engineer – Laboratory",
    "org": "HoSt Group",
@@ -2080,6 +2191,34 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English"
+  },
+  {
+   "id": "hutchinson-hse-specialist-zawada",
+   "title": "Health & Safety and Environmental Protection Specialist (f/m)",
+   "org": "Hutchinson Poland Sp. z o.o. (TotalEnergies group)",
+   "location": "Zawada, Poland",
+   "type": "HSE / safety",
+   "role": "OHS service duties, waste management, ISO 45001/14001 system, risk assessments, accident analysis",
+   "requirements": "Min. 2 yrs similar role in manufacturing (header says min. 3); Polish OHS qualifications",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Dębica plant producing automotive body sealing systems. Duties: statutory OHS service tasks, waste management and reporting to authorities, maintaining the ISO 45001/ISO 14001 management system, accident investigations, occupational risk assessments, ergonomics and induction training. Posting is in Polish and asks for good English; no relocation or visa information.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.totalenergies.com",
+   "url": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Specjalista-BHP-i-Ochrony-rodowiska-K-M/87386",
+   "tags": [
+    "HSE",
+    "automotive",
+    "ISO 45001",
+    "environmental",
+    "Poland"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Live job detail page with active 'Postuler' (apply) button; contract CDI",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Polish (posting in Polish); good English"
   },
   {
    "id": "iceye-ehs-specialist-munich",
@@ -2434,6 +2573,62 @@
    "seniority": "Senior",
    "topFit": true,
    "language": "not stated (posting in English)"
+  },
+  {
+   "id": "kanadevia-inova-hse-manager-gummersbach",
+   "title": "HSE Manager (m/f/d) - International Plant Engineering",
+   "org": "Kanadevia Inova Steinmüller GmbH",
+   "location": "Gummersbach, Germany",
+   "type": "HSE / safety",
+   "role": "HSE support for Energy-from-Waste construction, retrofit, commissioning and service projects",
+   "requirements": "Certified safety specialist (Sifa), several yrs HSE in plant construction; German OHS law",
+   "paid": "Collective agreement pay (metal and electrical industry); amount not stated",
+   "duration": "permanent",
+   "details": "Plant engineering company in Energy from Waste (Waste-to-X) power plants. The role advises management and site teams and writes or reviews risk assessments, RAMS, HSE plans, permit-to-work, LOTO, lifting and rescue plans. It also covers site inspections, audits, contractor management and incident investigations. The holder joins the international corporate HSE team, with up to 2 home-office days per week.",
+   "deadline": "not stated",
+   "source": "Job board → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/KanadeviaInova/744000161289166-hse-manager-m-w-d-internationaler-anlagenbau",
+   "tags": [
+    "HSE",
+    "Energy from Waste",
+    "plant construction",
+    "commissioning",
+    "Germany"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. SmartRecruiters API active=true, released 2026-11-12, Mid-Senior level",
+   "seniority": "Manager",
+   "topFit": true,
+   "language": "German and English (good)"
+  },
+  {
+   "id": "kbr-lead-technical-safety-engineer-leatherhead",
+   "title": "Lead Technical Safety Engineer (Technical Safety & Environmental Lead)",
+   "org": "KBR",
+   "location": "Leatherhead, United Kingdom",
+   "type": "Process safety",
+   "role": "Leads technical safety design and the Technical Safety team on large, complex projects",
+   "requirements": "Chemical engineering BEng/MEng; Chartered Engineer (IChemE); expert technical safety; years not stated",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "KBR's Leatherhead engineering office (energy/process EPC projects). The role covers the full Technical Safety scope, supervising and coaching engineers, leading larger assignments, and planning and budgeting a project segment. Full time; the posting is tagged hybrid. Relocation and visa not stated.",
+   "deadline": "not stated",
+   "source": "Job boards → kbr.wd5.myworkdayjobs.com",
+   "url": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Leatherhead-Surrey-United-Kingdom/Technical-Safety---Environmental-Lead_R2132275",
+   "tags": [
+    "technical safety",
+    "EPC",
+    "oil & gas",
+    "IChemE",
+    "team lead"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. KBR Workday R2132275 'Posted Yesterday' with an Apply button. The body text says KBR is 'looking for a Lead Technical Safety Engineer to join our Leatherhead team'. It is also listed as Open in jobs.kbr.com data generated 2026-12-09.",
+   "seniority": "Lead",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "khs-process-engineer-water-technology-bad-kreuznach",
@@ -2809,8 +3004,8 @@
     "France"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: posting redirects to job list with 'job ad closed' notice (checked 2026-12-09)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French (English spoken and written expected)"
@@ -4063,6 +4258,34 @@
    "language": "German and English"
   },
   {
+   "id": "proxima-fusion-r-d-facility-safety-specialist-zurich",
+   "title": "R&D Facility & Safety Specialist",
+   "org": "Proxima Fusion",
+   "location": "Zurich, Switzerland",
+   "type": "HSE / safety",
+   "role": "Act as Swiss safety officer (SiBe) and run Proxima's two Swiss R&D facilities.",
+   "requirements": "3+ years in research/industrial setting; SiBe/KOPAS (or within 3 months); fluent German; Swiss driving licence.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Fusion-energy start-up (stellarator, HTS magnets), Magnet Engineering department, full-time on-site in Zurich. Duties: act as Sicherheitsbeauftragte/r for the Swiss subsidiary, coordinate risk assessments, investigate incidents, own emergency planning and safety training, act as contact for regulators, and run facility operations, maintenance and procurement. Nice to have: experience with cryogenic, pressure, chemical and electrical hazards. Fluent German is required; no relocation or visa information stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → proximafusion.com",
+   "url": "https://www.proximafusion.com/careers/open-position/r-d-facility-safety-specialist-73c4994c",
+   "tags": [
+    "HSE",
+    "SiBe/KOPAS",
+    "fusion",
+    "facility safety",
+    "Switzerland"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting is live on the careers site (posted 2026-11-12) with an active Apply link.",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (fluent) and English (conversational)"
+  },
+  {
    "id": "prysmian-process-engineering-manager-kistelek",
    "title": "Process Engineering Manager",
    "org": "Prysmian",
@@ -4179,11 +4402,11 @@
    "role": "Technical safety authority for an electrolyser product portfolio; leads a small safety team",
    "requirements": "Experienced process/functional safety engineer; HAZID/HAZOP/LOPA chairing; years not stated",
    "paid": "competitive (not stated)",
-   "duration": "not stated",
+   "duration": "permanent",
    "details": "Hydrogen electrolyser maker. Chairs HAZOP/LOPA, owns the Basis of Safety and leads functional safety from design through validation. Mentors safety engineers. Recruiter ad; employer not named.",
-   "deadline": "not stated",
+   "deadline": "2026-12-18",
    "source": "Job boards → The Chemical Engineer",
-   "url": "https://jobs.thechemicalengineer.com/job/13449/process-safety-manager/",
+   "url": "https://www.ioshjobs.com/job/5479629/process-safety-manager/",
    "tags": [
     "hydrogen",
     "functional safety",
@@ -4191,8 +4414,8 @@
     "LOPA"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403) on 2026-12-08 and 2026-12-09; ad was last seen live on 2026-12-07",
+   "status": "open",
+   "statusNote": "Open. Same role live on IOSH Jobs (Jonathan Lee Recruitment), closing 18 Dec 2026; permanent (checked 2026-12-09)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -5248,6 +5471,34 @@
    "language": "French (C1-C2), English (B1-B2)"
   },
   {
+   "id": "thermulon-senior-process-engineer-london",
+   "title": "Senior Process Engineer",
+   "org": "Thermulon",
+   "location": "London, United Kingdom",
+   "type": "Process engineering",
+   "role": "Own process technology selection and vendor trials for aerogel scale-up and FOAK plant",
+   "requirements": "Chemical engineering degree, 5+ yrs process development/scale-up; equipment trials; HAZOP/MOC desirable",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Thermulon is a UK start-up scaling up production of silica aerogel powder (PowdAir), working with toll manufacturers and building its first-of-a-kind commercial plant. The role owns technology selection and qualification for unit operations such as dryers, plus URS, bid evaluations, FAT/SAT, commissioning, HAZID/HAZOP input and techno-economics. The work is in English, hybrid from London W10, with travel and periods on site in the UK and Europe. First-round interviews were planned for the week of 16 November.",
+   "deadline": "not stated",
+   "source": "Job board → apply.workable.com",
+   "url": "https://apply.workable.com/thermulon/j/AF91A84C03",
+   "tags": [
+    "scale-up",
+    "chemical process",
+    "FOAK plant",
+    "commissioning",
+    "UK"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Workable API state 'published', published 2026-11-06",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
+  },
+  {
    "id": "thyssenkrupp-nucera-senior-process-engineer-milan",
    "title": "Senior Process Engineer",
    "org": "thyssenkrupp nucera Italy Srl",
@@ -5322,8 +5573,8 @@
     "multisite"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (404 Page not found) (checked 2026-12-09)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -5495,6 +5746,33 @@
    "language": "English"
   },
   {
+   "id": "ums-process-engineer-cu-electroplating-ulm",
+   "title": "UMS GmbH Ulm - Process Engineer (m/f/d) Cu Electroplating",
+   "org": "United Monolithic Semiconductors GmbH (Airbus / Thales)",
+   "location": "Ulm, Germany",
+   "type": "Process engineering",
+   "role": "Own Cu electroplating process modules: commissioning, qualification, optimisation, failure analysis",
+   "requirements": "Engineering degree, semiconductor fab experience preferred, hands-on Cu electroplating, SPC/8D, good English",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Semiconductor fab making high-frequency components and ICs. The role covers commissioning and qualifying new production tools, owning existing process modules, SPC/Pareto/8D failure analysis, and developing new process steps. Technicians with several years of experience may apply instead of graduates. No relocation or visa information.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ag.wd3.myworkdayjobs.com",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm/UMS-GmbH-Ulm---Prozessingenieur--m-w-d--Cu-Galvanik_JR10464942",
+   "tags": [
+    "electroplating",
+    "semiconductor",
+    "process engineering",
+    "Germany"
+   ],
+   "found": "2026-12-09T19:45:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page live with Apply button, 'Posted Today' (2026-12-09)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (posting in German); good English"
+  },
+  {
    "id": "upm-occupational-safety-engineer-leuna",
    "title": "Occupational Safety Engineer (m/f/d)",
    "org": "UPM-Kymmene Oyj",
@@ -5625,8 +5903,8 @@
     "operations"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (HTTP 200, no expiry notice) (re-checked 2026-12-09)",
+   "status": "closed",
+   "statusNote": "Closed: posting now says 'This position is no longer active' (checked 2026-12-09)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Norwegian (absolute requirement, written and spoken); good English"
