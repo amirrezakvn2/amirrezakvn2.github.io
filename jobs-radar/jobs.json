@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:50:37+00:00",
+ "updated": "2026-12-10T14:50:36+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -1289,6 +1289,36 @@
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
    "statusNote": "Open. DTU portal posting live; applications due 10 January 2027, 23:59 Danish time (checked 2026-12-09)"
+  },
+  {
+   "id": "dtu-tungsten-first-wall-fusion-phd-2027",
+   "title": "PhD Scholarship: Microstructural Evolution of Tungsten as First Wall Material",
+   "org": "Technical University of Denmark (DTU Construct)",
+   "location": "Kgs. Lyngby, Denmark",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Microwave-induced microstructural and mechanical changes in tungsten fusion first-wall material",
+   "requirements": "Two-year Master's in materials/mechanical engineering; mechanics and physics skills",
+   "paid": "Salary per Danish collective agreement (DTU scientific salary scale)",
+   "duration": "3 years; start 1 March 2027 or by agreement",
+   "details": "Application in English; no nationality restriction stated, though security/export-control background checks may apply. Experimental fusion-materials work (SEM/EBSD/XRD, mechanical testing, building a microwave exposure setup) funded by a Novo Nordisk Foundation fusion project. Energy-relevant mechanical/materials fit; no ML component.",
+   "deadline": "2026-12-24",
+   "source": "Directory crawl → DTU (Oracle careers)",
+   "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/da/sites/CX_2001/job/8809/",
+   "tags": [
+    "fusion energy",
+    "tungsten",
+    "materials",
+    "mechanical testing"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting dated 10 Dec 2026 with Apply button; closes 24 Dec 2026 (checked 2026-12-10)."
   },
   {
    "id": "dtu-wind-cyber-resilient-grid-intelligence-phd-2027",
@@ -2699,6 +2729,36 @@
    "statusNote": "Open. INNIO Jobvite posting live with Apply button (checked 2026-12-06)."
   },
   {
+   "id": "innio-working-student-process-engineering-frankenthal-2027",
+   "title": "Working Student Engineering – Process Engineering (m/f/d)",
+   "org": "INNIO Jenbacher",
+   "location": "Frankenthal, Germany",
+   "type": "Working student",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Support design and commissioning of CHP/power-plant installations with Jenbacher gas engines",
+   "requirements": "Mechanical/process/energy engineering student; fluent German; P&ID/AutoCAD Plant 3D a plus",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Fluent German required; non-EU applicants must hold a valid EU work permit; up to 10% travel. P&IDs, pressure-loss and ventilation calculations and specifications for CHP plants — a direct energy-engineering fit without ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.innio.com",
+   "url": "https://careers.innio.com/en/jobs/werkstudent-engineering-verfahrenstechnik-m-w-d-frankenthal-5125477/",
+   "tags": [
+    "CHP",
+    "gas engines",
+    "process engineering",
+    "German required"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live on INNIO careers with Apply button (checked 2026-12-10)."
+  },
+  {
    "id": "ipercept-pdm",
    "title": "Predictive Maintenance Internship",
    "org": "IPercept",
@@ -3141,6 +3201,67 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
    "statusNote": "Open. Posted 2026-11-30, 'Apply now' live; validThrough 2027-03-04 in posting metadata, may close early (checked 2026-12-07)."
+  },
+  {
+   "id": "lboro-offshore-wind-maintenance-life-extension-phd-2027",
+   "title": "PhD: Optimising the Maintenance of Offshore Wind Turbines during Life Extension",
+   "org": "Loughborough University (EPSRC Aura CDT in Offshore Wind)",
+   "location": "Loughborough, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Probabilistic and ML models to optimise maintenance of ageing offshore wind turbines",
+   "requirements": "1st, or 2:1 plus Master's, or Master's Distinction; English proficiency",
+   "paid": "Fees plus UKRI-rate stipend (£21,805 p.a. at 2026/27 rates) plus £16,000 research training grant",
+   "duration": "4 years full-time; start October 2027",
+   "details": "Taught in English. The scholarship is stated as available to Home (UK) fee-status students only; international applicants are listed as not applicable, so check eligibility before applying. Simulates turbine degradation and availability, using machine learning to compensate for scarce life-extension data — a direct predictive-maintenance and reliability fit.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → lboro.ac.uk",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/optimising-the-maintenance-of-offshore-wind/",
+   "tags": [
+    "offshore wind",
+    "predictive maintenance",
+    "machine learning",
+    "reliability"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Page shows deadline 15 Jan 2027, 'Funding available' and Apply online (ref AURA27-SD); Home-fee-status funding only (checked 2026-12-10)."
+  },
+  {
+   "id": "lboro-polyu-turbulence-ml-complex-networks-phd-2027",
+   "title": "PhD: Computing Turbulence using Machine Learning on Complex Networks (Dual Award)",
+   "org": "Loughborough University & Hong Kong Polytechnic University",
+   "location": "Loughborough, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "mech",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Generative diffusion models plus complex-network representations for turbulence modelling",
+   "requirements": "2:1 UG plus Master's; fluid mechanics, maths and programming",
+   "paid": "Competitive: Loughborough 18-month studentship at £21,805 p.a. plus fees; PolyU scholarship separate",
+   "duration": "4 years (3-year route with MPhil)",
+   "details": "In English. Dual-award PhD with about 18 months at Loughborough and the remainder in Hong Kong, so only partly Europe-based; applicants apply to both universities and funding is competitive. Physics-informed ML for turbulent flows fits thermal-fluid modelling combined with machine learning.",
+   "deadline": "2027-01-31",
+   "source": "Directory crawl → lboro.ac.uk",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/phd-projects/computing-turbulence-using-machine-learning-on-complex-networks.html",
+   "tags": [
+    "turbulence",
+    "diffusion models",
+    "physics-informed ML",
+    "CFD"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Page shows deadline 31 Jan 2027, 'Funding available' and Apply now (ref ABCE-PolyU/LU-01) (checked 2026-12-10)."
   },
   {
    "id": "lcp-energy-modelling-grad-2027",
@@ -4916,7 +5037,7 @@
    ],
    "found": "2026-12-03T21:00:00Z",
    "status": "check",
-   "statusNote": "scottishpower.com returns 403; search results show engineering graduate roles closing 03/01/2027, not confirmed directly (checked 2026-12-09)"
+   "statusNote": "scottishpower.com still returns 403 to direct checks; search results of ScottishPower's graduate search show engineering graduate roles closing 03/01/2027 (checked 2026-12-10). Confirm on the site before applying."
   },
   {
    "id": "sefe-global-graduate-programme-2027",
@@ -5186,6 +5307,68 @@
    "statusNote": "Open. Vacancy 9332 live on Stantec careers with Apply button; no closing date shown (checked 2026-12-08)"
   },
   {
+   "id": "statkraft-intern-quant-analyst-intraday-2027",
+   "title": "Internship as Quantitative Analyst (m/f/d) in Intraday Trading",
+   "org": "Statkraft Trading GmbH",
+   "location": "Düsseldorf, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Statistical and ML methods for intraday power trading; build analytical tools",
+   "requirements": "Quantitative/STEM studies; statistics, time series, ML, Python or R, SQL",
+   "paid": "not stated",
+   "duration": "6 months, full-time on-site",
+   "details": "Working language English; full-time on-site availability for six months and security clearance eligibility required; master's level preferred. Time-series modelling and ML for renewable-heavy power markets fits the energy-forecasting priority.",
+   "deadline": "not stated",
+   "source": "Directory crawl → Statkraft (SmartRecruiters)",
+   "url": "https://jobs.smartrecruiters.com/Statkraft1/744000166292964-internship-as-quantitative-analyst-m-f-d-in-intraday-trading",
+   "tags": [
+    "power trading",
+    "time series",
+    "machine learning",
+    "forecasting"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Active on Statkraft's job board, released 9 Dec 2026; no deadline stated (checked 2026-12-10)."
+  },
+  {
+   "id": "statkraft-student-technical-wind-mid-norway-2027",
+   "title": "Student Employee – Technical Department Wind, Region Mid-Norway",
+   "org": "Statkraft",
+   "location": "Åfjord, Norway",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Analyse wind-farm O&M data, Power BI/Python reporting, support AI in operations",
+   "requirements": "Bachelor's/master's student in energy, mechanical, data or similar; Norwegian and English",
+   "paid": "not stated (part-time employment)",
+   "duration": "Part-time 20-30% alongside studies; start by agreement",
+   "details": "Requires good Norwegian and English and a background check; based in Åfjord with some flexibility. Tasks include wind-farm operations and maintenance data analysis, SAP maintenance planning and supporting AI/digitalisation — a strong predictive-maintenance and SCADA-analytics fit.",
+   "deadline": "2027-01-15",
+   "source": "Directory crawl → Statkraft (SmartRecruiters)",
+   "url": "https://jobs.smartrecruiters.com/Statkraft1/744000166226200-studentmedarbeider-teknisk-avdeling-vind-region-midt",
+   "tags": [
+    "wind O&M",
+    "maintenance data",
+    "Python",
+    "Norwegian required"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Active on Statkraft's job board (released 9 Dec 2026), deadline 15 Jan 2027 (checked 2026-12-10)."
+  },
+  {
    "id": "sunmind-vinci-intern-junior-project-engineer-pv-bess-2027",
    "title": "Intern Junior Project Engineer – Solar PV and Battery Storage (F/M)",
    "org": "SunMind (VINCI Concessions)",
@@ -5306,6 +5489,35 @@
    "found": "2026-12-08T14:30:00Z",
    "status": "open",
    "statusNote": "Open. thyssenkrupp posting live with 'Jetzt bewerben' button. No deadline stated (checked 2026-12-09)"
+  },
+  {
+   "id": "thyssenkrupp-nucera-intern-ai-product-management-2027",
+   "title": "Intern AI Product Management (all genders welcome)",
+   "org": "thyssenkrupp nucera",
+   "location": "Dortmund, Germany",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Support AI enablement; build GenAI prototypes with Copilot Studio, Power Platform, Python",
+   "requirements": "Enrolled student (informatics, industrial engineering or comparable); very good English",
+   "paid": "not stated",
+   "duration": "6 months, full-time",
+   "details": "Enrolled students only; very good English required, German a plus. Employer builds green-hydrogen electrolysis plants, but the role focuses on generative-AI adoption rather than predictive maintenance; listed degrees are informatics/industrial engineering 'or comparable'.",
+   "deadline": "not stated",
+   "source": "Directory crawl → new-era-is-you.com (thyssenkrupp)",
+   "url": "https://new-era-is-you.com/jobs/intern-ai-product-management-all-genders-welcome/",
+   "tags": [
+    "green hydrogen",
+    "generative AI",
+    "Python"
+   ],
+   "found": "2026-12-10T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with Apply link to thyssenkrupp application form (checked 2026-12-10)."
   },
   {
    "id": "totalenergies-climate-data-wind-intern-2027",
@@ -6172,7 +6384,7 @@
    ],
    "found": "2026-12-04T00:21:40Z",
    "status": "check",
-   "statusNote": "Aggregator blocks access; secondary sources give a 15 Dec 2026 deadline (a 27 Nov registration step has passed). No official ZEST page found to confirm (checked 2026-12-09)"
+   "statusNote": "No official ZEST recruitment page reachable; only aggregators give a 15 Dec 2026 deadline (checked 2026-12-10). Confirm on the ZEST recruitment system before applying."
   },
   {
    "id": "zhaw-phd-local-electricity-communities-2027",
