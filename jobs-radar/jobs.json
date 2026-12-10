@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:50:34+00:00",
+ "updated": "2026-12-10T02:50:37+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -424,6 +424,37 @@
    "statusNote": "Open. Personio page live with apply button. No deadline stated (checked 2026-12-09)"
   },
   {
+   "id": "aalto-aegis-edge-datacenter-msca-phd-2027",
+   "title": "Doctoral researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network)",
+   "org": "Aalto University, School of Electrical Engineering (AEGIS MSCA Doctoral Network)",
+   "location": "Espoo, Finland",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "End-to-end energy modelling of distributed AI services across RAN, transport and datacenters.",
+   "requirements": "MSc in CS/communications or related (CGPA 4/5); ML, networks, measurements, programming.",
+   "paid": "not stated",
+   "duration": "3 years (start March 2027, no later than June 2027)",
+   "details": "Working language English (fluency required); all nationalities welcome, no prior PhD allowed. MSCA mobility rule applies. Builds data-driven energy and carbon models so edge datacenters can act as grid-interactive flexible loads (virtual power plant), with secondments at Ericsson (Finland) and TU Wien. Fits an energy-engineering MSc with ML interests via energy modelling and grid flexibility.",
+   "deadline": "2026-12-15",
+   "source": "Job boards (WebSearch) → aalto.fi",
+   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleets-msca-doctoral-network",
+   "tags": [
+    "MSCA",
+    "energy modelling",
+    "ML",
+    "grid flexibility",
+    "datacenters"
+   ],
+   "found": "2026-12-10T01:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Page shows 'Application closes on 15.12.2026' with a live 'Apply now' button; may close early if filled (checked 2026-12-10)"
+  },
+  {
    "id": "aalto-floating-wind-dt-piml-phd-2027",
    "title": "Doctoral Researcher: Physics-Enhanced Machine Learning for Floating Offshore Wind Digital Twins",
    "org": "Aalto University",
@@ -540,6 +571,35 @@
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
    "statusNote": "Open. Deadline 15 Dec 2026 (checked on the employer's own job page, 4 Dec 2026)"
+  },
+  {
+   "id": "aarsleff-internship-district-heating-2027",
+   "title": "Internship focused on future energy solutions (district heating infrastructure projects, Zealand)",
+   "org": "Per Aarsleff A/S",
+   "location": "Copenhagen area (Furesø, Egedal, Frederikssund, Brøndby Strand), Denmark",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Planning, execution, quality assurance and coordination of district-heating pipeline construction.",
+   "requirements": "Engineering student (diploma or civil/MSc engineer, construction programmes accepted).",
+   "paid": "not stated",
+   "duration": "not stated (semester-based internship)",
+   "details": "Page and application form are in Danish; working language not stated. The application form accepts 'Ingeniør - Civil' (MSc engineering) students and asks for the semester applied for. Relevant for an energy-engineering MSc student wanting hands-on experience with district-heating infrastructure for the green transition; no ML focus.",
+   "deadline": "not stated",
+   "source": "Directory crawl → candidate.hr-manager.net",
+   "url": "https://candidate.hr-manager.net/ApplicationForm/SinglePageApplicationForm.aspx?cid=306&departmentId=21682&ProjectId=97205",
+   "tags": [
+    "district heating",
+    "construction",
+    "Denmark",
+    "internship"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Programme page links to a live application form ('søg din praktikplads her'), rolling, no deadline shown (checked 2026-12-10)"
   },
   {
    "id": "aau-phd-data-driven-paradigm-for-hygrothermal-m-2027",
@@ -716,8 +776,8 @@
     "French"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Workday JR-2026739 live with Apply button, posted 4 days ago (checked 2026-12-09)"
+   "status": "closed",
+   "statusNote": "Closed: Workday posting now says the page doesn't exist (removed) (checked 2026-12-10)."
   },
   {
    "id": "aura-aero-intern-python-data-science-2027",
@@ -862,8 +922,8 @@
     "PPA"
    ],
    "found": "2026-12-08T02:00:00Z",
-   "status": "open",
-   "statusNote": "Open. BayWa r.e. posting live, posted 06 Nov 2026 (JR101656), with 'Apply now' (checked 2026-12-09)"
+   "status": "closed",
+   "statusNote": "Closed: BayWa r.e. posting now returns 404 (removed) (checked 2026-12-10)."
   },
   {
    "id": "birmingham-phd-physics-informed-ai-cooling-2027",
@@ -2331,8 +2391,8 @@
     "French"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Listed on Hutchinson careers search (requisition 9143), posted 2026-11-26, no deadline stated (checked 2026-12-06)"
+   "status": "closed",
+   "statusNote": "Closed: Hutchinson page says 'Cet emploi n'est plus disponible' (job no longer available) (checked 2026-12-10)."
   },
   {
    "id": "hutchinson-stage-ingenieur-suspension-vibratoire-2027",
@@ -3532,6 +3592,66 @@
    "statusNote": "Open. Listed in MVV job portal (ref. 2026-0324), start 'ab sofort', email application active (checked 2026-12-08)"
   },
   {
+   "id": "nadara-electrical-trainee-madrid-2027",
+   "title": "Electrical Trainee",
+   "org": "Nadara (Vector Renewables)",
+   "location": "Madrid, Spain",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Electrical engineering reviews and studies for solar PV and wind projects; TDD support.",
+   "requirements": "Electrical/electronic engineering degree; PV knowledge; PVsyst, DIgSILENT; Spanish/English; driving licence.",
+   "paid": "not stated",
+   "duration": "not stated (part-time, fixed-term intern)",
+   "details": "Fluent Spanish and English required. Worker subtype is Intern (Fixed Term), part time, in Vector Renewables' Technical Advisory team. Strong fit for an energy-engineering MSc student interested in renewable plant electrical design, energy storage and energy markets; little ML content.",
+   "deadline": "not stated",
+   "source": "Directory crawl → nadara.wd3.myworkdayjobs.com",
+   "url": "https://nadara.wd3.myworkdayjobs.com/External/job/Madrid/Electrical-Trainee_R0001541",
+   "tags": [
+    "solar PV",
+    "wind",
+    "electrical studies",
+    "Spain"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday shows 'R0001541 Electrical Trainee (Open)' with live Apply button; posted 30+ days ago (checked 2026-12-10)"
+  },
+  {
+   "id": "nadara-intern-energy-efficiency-demand-response-2027",
+   "title": "Energy Efficiency & Demand Response Intern (Internship)",
+   "org": "Nadara (Energy Team)",
+   "location": "Trezzano sul Naviglio, Italy",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "renew",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Energy audits, ISO 50001, efficiency feasibility studies, BI data analysis and reporting",
+   "requirements": "Degree (or studying) in energy, environmental or management engineering; Excel/data tools a plus",
+   "paid": "Paid (EUR 800/month net + EUR 8/day meal vouchers)",
+   "duration": "6 months, full time, hybrid",
+   "details": "The posting is in Italian and English is preferred, so working Italian is likely needed. It is open to current students and graduates in energy or related engineering, which includes MSc students. The tasks cover energy diagnostics, monitoring plans, PV/CHP feasibility and data analytics on BI platforms. That fits an energy-engineering MSc student well, but ML is not central.",
+   "deadline": "not stated",
+   "source": "Directory crawl → nadara.wd3.myworkdayjobs.com",
+   "url": "https://nadara.wd3.myworkdayjobs.com/External/job/Trezzano-sul-Naviglio/Energy-Efficiency---Demand-Response-Intern---Stage_R0001542-1",
+   "tags": [
+    "energy efficiency",
+    "demand response",
+    "ISO 50001",
+    "Italy"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Requisition marked '(Open)', Apply button live (checked 2026-12-10)"
+  },
+  {
    "id": "nadara-junior-energy-specialist-intern-2027",
    "title": "Junior Energy Specialist - Intern",
    "org": "Nadara (formerly Renantis)",
@@ -3707,6 +3827,35 @@
    "statusNote": "Open. SmartRecruiters posting is live and says 'Closing date - 4/1/27', with the apply button showing (checked 2026-12-09)"
   },
   {
+   "id": "navantia-uk-graduate-detail-design-engineer-2027",
+   "title": "Graduate Detail Design Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Belfast, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Detailed CAD design, drawings and calculations for ship structures and systems.",
+   "requirements": "MEng (or expected) in naval architecture/marine/mechanical engineering; AutoCAD; UK work eligibility.",
+   "paid": "Paid (competitive base pay; amount not stated)",
+   "duration": "not stated (fixed term; start approx. 2027-08-16)",
+   "details": "Working language English. Requires eligibility to work in the UK and BPSS security clearance. Assessment centres 18-29 Jan 2027. Suits a mechanical-engineering MSc graduate interested in design engineering for naval/commercial vessels and offshore energy; no ML component.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164737774-graduate-detail-design-engineer",
+   "tags": [
+    "graduate",
+    "CAD",
+    "ship design",
+    "UK"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with closing date 4/1/27 shown (checked 2026-12-10)"
+  },
+  {
    "id": "navantia-uk-graduate-electrical-power-systems-2027",
    "title": "Graduate Electrical & Power Systems Engineer",
    "org": "Navantia UK (Harland & Wolff)",
@@ -3734,6 +3883,64 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. SmartRecruiters page live: closing date 4 Jan 2027, start about 16 Aug 2027 (checked 2026-12-09)"
+  },
+  {
+   "id": "navantia-uk-graduate-structural-engineer-2027",
+   "title": "Graduate Structural Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Belfast, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Structural design, FEA and strength assessment for naval and commercial vessels",
+   "requirements": "MEng (or expected) in structural, mechanical, naval or marine engineering; UK work eligibility",
+   "paid": "Paid (competitive base pay, amount not stated)",
+   "duration": "Fixed term graduate role, length not stated; start approx 2027-08-16",
+   "details": "English-language graduate role at the Belfast new-build yard, with mentoring towards IEng/CEng status. Candidates must be eligible to work in the UK and pass BPSS security clearance. It suits a mechanical/energy MSc graduate who wants hands-on FEA and structural work in shipbuilding and offshore energy, but ML is not part of the role.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164744578-graduate-structural-engineer",
+   "tags": [
+    "graduate",
+    "FEA",
+    "shipbuilding",
+    "UK"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Closing date 4/1/27 stated, posted 2026-12-02, 'I'm interested' apply button live (checked 2026-12-10)"
+  },
+  {
+   "id": "navantia-uk-graduate-systems-engineer-2027",
+   "title": "Graduate Systems Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Belfast, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Requirements, integration, verification and V&V of maritime and defence systems.",
+   "requirements": "MEng (or expected) in systems/electrical/mechanical/marine/related engineering; UK work eligibility.",
+   "paid": "Paid (competitive base pay; amount not stated)",
+   "duration": "not stated (fixed term; start approx. 2027-08-16)",
+   "details": "Working language English. Requires eligibility to work in the UK, BPSS security clearance and ability to obtain clearance where needed. Assessment centres 18-29 Jan 2027. Fits a mechanical/energy MSc graduate seeking a structured systems-engineering route towards Chartered status, with offshore-energy exposure at the company, though the role itself is maritime/defence-focused.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164738110-graduate-systems-engineer",
+   "tags": [
+    "graduate",
+    "systems engineering",
+    "maritime",
+    "UK"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with closing date 4/1/27 shown (checked 2026-12-10)"
   },
   {
    "id": "neptune-energy-intern-new-energy-dle-2027",
@@ -4531,6 +4738,35 @@
    "found": "2026-12-06T12:30:00Z",
    "status": "closed",
    "statusNote": "Closed: RES page states the 2027 graduate intake closing date was 2 October (checked 2026-12-07)."
+  },
+  {
+   "id": "rfa-intern-simulation-engineer-mission-analysis-2027",
+   "title": "Intern (f/m/d) Simulation Engineer Mission Analysis",
+   "org": "Rocket Factory Augsburg AG",
+   "location": "Augsburg, Germany",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Trajectory modelling/optimisation, flight-load modelling, post-processing and automation pipelines.",
+   "requirements": "Enrolled BSc/MSc aerospace; Python, GitLab, Matlab/Simulink; flight physics; fluent English.",
+   "paid": "not stated",
+   "duration": "not stated (mandatory or voluntary internship; voluntary up to 3 months)",
+   "details": "Working language English. Must be enrolled at university for the whole internship and legally allowed to work in Germany. Fits an engineering MSc student with strong simulation/Python skills seeking numerical modelling experience, though the domain is aerospace rather than energy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → job-boards.eu.greenhouse.io",
+   "url": "https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4826227101",
+   "tags": [
+    "simulation",
+    "trajectory optimisation",
+    "Python",
+    "aerospace"
+   ],
+   "found": "2026-12-10T02:00:00Z",
+   "status": "open",
+   "statusNote": "Open. Greenhouse posting live with application form (checked 2026-12-10)"
   },
   {
    "id": "rwe-gen-eng-grad-2027",
@@ -5878,8 +6114,8 @@
     "UK"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "Gradcracker blocks access; TargetJobs copy says the opportunity has gone, but WSP recruits continuously December to May. Live status unconfirmed (checked 2026-12-09)"
+   "status": "closed",
+   "statusNote": "Closed: Gradcracker page now says the job may have closed or been removed (404); TargetJobs copy also says it has gone (checked 2026-12-10)."
   },
   {
    "id": "wur-phd-optimization-circular-cea-systems-2027",
