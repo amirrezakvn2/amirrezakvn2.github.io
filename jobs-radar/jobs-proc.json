@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:50:42+00:00",
+ "updated": "2026-12-10T20:50:36+00:00",
  "jobs": [
   {
    "id": "50hertz-hse-manager-infrastructure-construction-nordostlink-berlin",
@@ -349,7 +349,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Arxada Workday, apply enabled, posted 2026-12-02 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (very good); English (good)"
@@ -406,6 +406,33 @@
    "seniority": "Senior",
    "topFit": true,
    "language": "English (posting in English; not explicitly stated)"
+  },
+  {
+   "id": "babcock-construction-health-safety-cdm-specialist-helensburgh",
+   "title": "Construction Health & Safety/CDM Specialist",
+   "org": "Babcock International",
+   "location": "Helensburgh, United Kingdom",
+   "type": "HSE / safety",
+   "role": "CDM subject-matter expert embedding safe design in naval base construction projects",
+   "requirements": "CDM 2015; live construction experience; NEBOSH; Diploma/NVQ 5–6 (or working towards)",
+   "paid": "£45,000–£55,000 + benefits",
+   "duration": "permanent",
+   "details": "Naval Base Projects team at HMNB Clyde (Faslane), a high-hazard defence environment. Design-risk management, reviewing risk assessments and hazard logs, design reviews and on-site H&S guidance. On-site, 36 h/week; sole UK nationals only (SC clearance).",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.babcockinternational.com",
+   "url": "https://jobs.babcockinternational.com/Babcock/job/Helensburgh-Construction-Health-&-SafetyCDM-Specialist-G84-8HL/1465193433/",
+   "tags": [
+    "CDM",
+    "construction safety",
+    "defence",
+    "high hazard"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Live with Apply button, closing date 2027-01-04 (checked 2026-12-10)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English"
   },
   {
    "id": "bachem-lead-coe-hse-digital-systems-bubendorf",
@@ -858,7 +885,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-15 (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Borealis (now Borouge International) careers and Chemelot board, apply by 2027-01-15 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch"
@@ -1129,7 +1156,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Workday, apply enabled, posted 2026-10-06 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1378,6 +1405,34 @@
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
+  },
+  {
+   "id": "dosign-senior-process-safety-engineer-oil-gas-amsterdam",
+   "title": "Senior Process Safety Engineer Oil & Gas (Amsterdam region)",
+   "org": "Dosign (agency; client: undisclosed process-safety consultancy)",
+   "location": "Amsterdam, Netherlands",
+   "type": "Process safety",
+   "role": "Lead HAZID/HAZOP/LOPA/SIL/QRA studies, advise clients, mentor junior engineers",
+   "requirements": "MSc; 6+ yrs technical safety; HAZOP, LOPA, SIL, QRA, BRZO/Seveso, Phast/Safeti",
+   "paid": "not stated",
+   "duration": "permanent (via agency, aimed at permanent hire)",
+   "details": "Client is an independent process-safety and reliability consultancy serving (petro)chemical, oil & gas, food and energy clients. Leads HAZID, HAZOP, LOPA, SIL verification, BowTie, QRA and ATEX studies, reviews reports and advises on BRZO/Seveso and IEC 61508/61511. Posting is in Dutch; relocation not mentioned.",
+   "deadline": "2027-04-21",
+   "source": "Job board → dosign.nl",
+   "url": "https://www.dosign.nl/vacatures/senior-process-safety-engineer-olie-en-gas-regio-amsterdam/a0wP400000Cg6OfIAJ",
+   "tags": [
+    "HAZOP",
+    "LOPA",
+    "SIL",
+    "QRA",
+    "consultancy"
+   ],
+   "found": "2026-12-10T19:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live with apply button; ref 2025-01264, posted 2025-05-21, validThrough 2027-04-21 (checked 2026-12-10)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "Dutch (posting in Dutch; requirement not stated)"
   },
   {
    "id": "edf-group-process-engineer-la-defense",
@@ -1891,7 +1946,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Workday shows 'Posted Today' with apply button (checked 2026-12-10)",
+   "statusNote": "Open. Live on GE Workday, apply enabled, posted 2026-12-09 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French and English"
@@ -1917,8 +1972,8 @@
     "energy equipment"
    ],
    "found": "2026-12-10T10:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Workday 'Posted 8 Days Ago' with Apply button (checked 2026-12-10)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed from GE Workday (404) (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -1945,7 +2000,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Workday posting live, posted 27 days ago (checked 2026-12-10)",
+   "statusNote": "Open. Live on GE Workday, apply enabled, posted 2026-11-12 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French and English"
@@ -1973,7 +2028,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on GE Vernova Workday, apply enabled, posted 2026-09-30 (checked 2026-12-10)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English (posting in English); German not stated as required"
@@ -2274,6 +2329,33 @@
    "language": "English"
   },
   {
+   "id": "hitachi-energy-site-hse-manager-rotterdam",
+   "title": "Site HSE Manager",
+   "org": "Hitachi Energy",
+   "location": "Rotterdam, Netherlands",
+   "type": "HSE / safety",
+   "role": "Lead all site HSE on a large Dutch HVDC construction project",
+   "requirements": "Fluent Dutch & English; MVK/HVK diploma; VOL-VCA; large multi-contractor site experience",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Site-based HSE leadership for one of the largest HVDC grid projects in the Netherlands (construction site, not a process plant). Sets up the site HSE system, reviews RAMS, is main HSE contact for client and subcontractors, tracks KPIs and investigates incidents. Requires Dutch law (Arbobesluit) and Safety Culture Ladder knowledge.",
+   "deadline": "not stated",
+   "source": "Job board → hitachienergy.com",
+   "url": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-230151",
+   "tags": [
+    "HVDC",
+    "construction site",
+    "grid",
+    "Dutch required"
+   ],
+   "found": "2026-12-10T19:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live with Apply button, ref R0151517, published 2026-12-03 (checked 2026-12-10)",
+   "seniority": "Manager",
+   "topFit": false,
+   "language": "Dutch and English (both fluent)"
+  },
+  {
    "id": "hoganas-process-engineer-laufenburg",
    "title": "Process Engineer (m/f/d)",
    "org": "Höganäs",
@@ -2295,7 +2377,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Workday posting live, end date 6 Jan 2027 (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Höganäs Workday, apply enabled, posted 2026-11-02, ends 2027-01-06 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good), English (good)"
@@ -2383,6 +2465,33 @@
    "language": "Dutch and English"
   },
   {
+   "id": "huntsman-ehs-manager-monthey",
+   "title": "EHS Manager",
+   "org": "Huntsman Advanced Materials",
+   "location": "Monthey, Switzerland",
+   "type": "HSE / safety",
+   "role": "Leads EHS service at Monthey chemical site, dotted-line management of local PSM team",
+   "requirements": "5+ yrs EHS; chemical-industry management; SUVA safety engineer/MSST; ISO 14001/45001",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Monthey is the reference site of Huntsman's Advanced Materials division (chemicals). Reports to the EMEA EHS Director, sits on the Site Leadership Team and Emergency Response Team; handles authority liaison (OPAM, OPAIR, SUVA), ISO 14001/45001 conformity, EHS/PSM KPIs and incident investigation. Multicultural team; relocation/visa not stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → huntsman.wd1.myworkdayjobs.com",
+   "url": "https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/Switzerland---Monthey/EHS-Manager_J-020546",
+   "tags": [
+    "chemicals",
+    "EHS",
+    "PSM",
+    "Seveso"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday req J-020546 posted 2026-12-10, apply enabled (checked 2026-12-10)",
+   "seniority": "Manager",
+   "topFit": true,
+   "language": "English and French (both fluent)"
+  },
+  {
    "id": "hutchinson-hse-specialist-zawada",
    "title": "Health & Safety and Environmental Protection Specialist (f/m)",
    "org": "Hutchinson Poland Sp. z o.o. (TotalEnergies group)",
@@ -2464,6 +2573,32 @@
    "language": "Norwegian and English"
   },
   {
+   "id": "implenia-hse-specialist-opfikon",
+   "title": "HSE Specialist (f/m/d) 100%",
+   "org": "Implenia",
+   "location": "Opfikon, Switzerland",
+   "type": "HSE / safety",
+   "role": "Advise line managers on safety, health and environment for Eastern Switzerland construction",
+   "requirements": "Swiss safety specialist certificate; 2–10 yrs similar experience; fluent German; risk assessments",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Construction and civil engineering contractor; base Opfikon or St. Gallen. Hazard identification and risk assessment, inspections, training, incident investigation and emergency organisation across Eastern Switzerland projects. Regional travel, up to 40% home office.",
+   "deadline": "not stated",
+   "source": "Directory crawl → implenia.com",
+   "url": "https://implenia.com/karriere/job/14227/",
+   "tags": [
+    "construction",
+    "occupational safety",
+    "Switzerland"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting live, datePosted 2026-12-10 (checked 2026-12-10)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (Italian/English an advantage)"
+  },
+  {
    "id": "ineratec-process-engineer-planning-and-design-of-chemi-karlsruhe",
    "title": "Process Engineer (m/f/d) – Planning and Design of Chemical Plants",
    "org": "INERATEC GmbH",
@@ -2489,6 +2624,32 @@
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (very good)"
+  },
+  {
+   "id": "ingeteam-electrical-testing-safety-specialist-sarriguren",
+   "title": "Electrical Testing & Safety Specialist (Production Plants)",
+   "org": "Ingeteam",
+   "location": "Sarriguren, Spain",
+   "type": "HSE / safety",
+   "role": "Define and standardise electrical safety of test benches across production plants",
+   "requirements": "Test benches/commissioning/electrical maintenance experience; English B2; LOTO/IEC norms a plus",
+   "paid": "EUR 30,000–40,000 gross/year",
+   "duration": "not stated",
+   "details": "Electrical equipment manufacturer (converters, motors, generators); possible sites Sarriguren, Zamudio or Ortuella. Sets electrical safety criteria, runs technical audits, standardises safe-testing procedures and trains staff. Mid-level role aimed at people moving into industrial technical safety; travel to plants.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ingeteam.teamtailor.com",
+   "url": "https://ingeteam.teamtailor.com/jobs/7483323-electrical-testing-safety-specialist-production-plants",
+   "tags": [
+    "electrical safety",
+    "manufacturing",
+    "LOTO"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Teamtailor page live with apply button, posted 2026-03-30 (checked 2026-12-10)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Spanish; English B2"
   },
   {
    "id": "ingeteam-health-and-safety-plant-lead-beasain",
@@ -2703,7 +2864,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Workday posting live, end date 1 Jan 2027 (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Workday, apply enabled, posted 2026-12-03, ends 2027-01-01 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -2731,7 +2892,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on J&J Workday, apply enabled, posted 2026-11-24 (checked 2026-12-10)",
    "seniority": "Principal",
    "topFit": true,
    "language": "not stated"
@@ -2759,7 +2920,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-13 (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on J&J Workday, apply enabled, closes 2026-12-13 (checked 2026-12-10)",
    "seniority": "Senior",
    "topFit": true,
    "language": "not stated (posting in English)"
@@ -2815,10 +2976,37 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on KBR Workday as 'Technical Safety & Environmental Lead', apply enabled, posted 2026-12-08 (checked 2026-12-10)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
+  },
+  {
+   "id": "kemira-process-engineer-krems",
+   "title": "Process Engineer",
+   "org": "Kemira",
+   "location": "Krems, Austria",
+   "type": "Process engineering",
+   "role": "Strengthen process safety management and drive continuous improvement at chemical site",
+   "requirements": "Chemical/process engineering degree; process safety basics; HAZOP/MoC/ATEX a plus; years not stated",
+   "paid": "EUR 60,000–80,000 per year",
+   "duration": "not stated",
+   "details": "Kemira chemical manufacturing site in Krems (Manufacturing Site Support team). HAZOP and explosion-protection studies, MoC/PSSR input, safe operating limits, root-cause investigations and improvement projects. Requires EU/Austria work permit; chemical-industry collective agreement.",
+   "deadline": "2027-01-10",
+   "source": "Directory crawl → careers.kemira.com",
+   "url": "https://careers.kemira.com/job/Krems-Process-Engineer/1464950933/",
+   "tags": [
+    "chemicals",
+    "process safety",
+    "HAZOP",
+    "ATEX"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Live with Apply button, apply by 2027-01-10 (checked 2026-12-10)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German and English"
   },
   {
    "id": "khs-process-engineer-water-technology-bad-kreuznach",
@@ -3278,7 +3466,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on MKS Workday, apply enabled, posted 2026-11-06 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -3332,7 +3520,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Rolls-Royce Power Systems Workday, apply enabled, posted 2026-11-12 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; very good English"
@@ -3901,8 +4089,8 @@
     "contract"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (404, 'job may be no longer available') (checked 2026-12-10)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4552,7 +4740,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-09-15 (checked 2026-12-10)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (fluent); Hungarian an advantage"
@@ -4579,7 +4767,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-04-17 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4606,7 +4794,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-12-02 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5360,7 +5548,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Sibelco Workday, apply enabled, posted 2026-11-27 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -5387,7 +5575,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Sibelco Workday, apply enabled, posted 2026-11-27 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -5628,8 +5816,8 @@
     "UK"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403) on 2026-12-10; open the link to confirm.",
+   "status": "closed",
+   "statusNote": "Closed: job board page now 404 / 'no longer available' (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5660,6 +5848,34 @@
    "seniority": "Senior",
    "topFit": false,
    "language": "Norwegian and English"
+  },
+  {
+   "id": "technip-energies-lead-process-engineer-fertilizer-nanterre",
+   "title": "Lead Process Engineer Fertilizer (F/M)",
+   "org": "Technip Energies",
+   "location": "Nanterre, France",
+   "type": "Process engineering",
+   "role": "Develop fertilizer/phosphoric-acid process schemes and PDPs, licensing know-how, supervise juniors",
+   "requirements": "10+ yrs fertilizer industry, mineral chemistry/hydrometallurgy; process modelling, PFDs, equipment specs",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Industry and Mineral Chemistry activities of the Process & Technologies Division at Paris-La Défense; Technip Energies licenses phosphoric acid technology. Duties: modelling, heat/mass balances, design criteria, PFDs and equipment specs, R&D/licensing, design reviews and site/lab missions. Relocation/visa not stated.",
+   "deadline": "2027-01-30",
+   "source": "Directory crawl → hcxg.fa.em2.oraclecloud.com",
+   "url": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16691",
+   "tags": [
+    "fertilizer",
+    "phosphoric acid",
+    "process design",
+    "EPC",
+    "licensor"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Oracle req 16691 posted 2026-12-10, external end date 2027-01-30 (checked 2026-12-10)",
+   "seniority": "Lead",
+   "topFit": true,
+   "language": "not stated (posting in English; international environment)"
   },
   {
    "id": "technip-energies-process-engineer-lead-barcelona",
@@ -6012,10 +6228,36 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Live on Airbus Workday, apply enabled, reposted 2026-12-09 (checked 2026-12-10)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (posting in German); good English"
+  },
+  {
+   "id": "upm-ehs-engineer-nowa-wies",
+   "title": "EHS Engineer",
+   "org": "UPM Raflatac",
+   "location": "Nowa Wieś, Poland",
+   "type": "HSE / safety",
+   "role": "Manage environmental permits, waste and OHS compliance at two label-material sites",
+   "requirements": "4–5+ yrs environmental & safety in manufacturing; OHS/environment degree; English, Polish",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "UPM Raflatac self-adhesive label materials plants at Nowa Wieś and Biskupice Podgórne near Wrocław. Environmental permits, waste and sewage, legal monitoring, workplace inspections, risk assessments, incident investigations and EHS training; hybrid, reports to the HSE Manager.",
+   "deadline": "2027-01-02",
+   "source": "Directory crawl → upm.wd103.myworkdayjobs.com",
+   "url": "https://upm.wd103.myworkdayjobs.com/Careers/job/Nowa-Wies/EHS-Engineer_NB6027571-1",
+   "tags": [
+    "EHS",
+    "environmental permits",
+    "manufacturing"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live, posted ~2026-12-02, apply by 2027-01-02 (checked 2026-12-10)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English and Polish"
   },
   {
    "id": "upm-occupational-safety-engineer-leuna",
@@ -6288,6 +6530,33 @@
    "seniority": "Manager",
    "topFit": false,
    "language": "German (posting in German)"
+  },
+  {
+   "id": "welsh-water-senior-health-safety-advisor-cardiff",
+   "title": "Senior Health & Safety Advisor",
+   "org": "Dŵr Cymru Welsh Water",
+   "location": "Cardiff, United Kingdom",
+   "type": "HSE / safety",
+   "role": "Senior H&S advice to operations, incl. process safety at COMAH/AD sites",
+   "requirements": "NEBOSH Level 6 Diploma; utilities/construction H&S advisory; COMAH/CDM; UK driving licence",
+   "paid": "£41,300–£47,213 plus car allowance",
+   "duration": "permanent",
+   "details": "Water and wastewater utility. Supports operational teams in South/Mid Wales, deputises for the Head of Operational Safety, mentors advisors and leads process-safety advice at COMAH and advanced anaerobic digestion sites; also CDM, investigations, audits and regulator liaison. Flexible base within South Wales/Hereford with travel.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.dwrcymru.com",
+   "url": "https://jobs.dwrcymru.com/job/Cardiff-Senior-Health-&-Safety-Advisor-Wale-CF3-0LT/1378229157/",
+   "tags": [
+    "water utility",
+    "COMAH",
+    "process safety",
+    "CDM"
+   ],
+   "found": "2026-12-10T19:35:00Z",
+   "status": "open",
+   "statusNote": "Open. Live with Apply button, dated 23 Nov 2026, req 9605 (checked 2026-12-10)",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "wessex-water-process-engineering-manager-psms-bath",
