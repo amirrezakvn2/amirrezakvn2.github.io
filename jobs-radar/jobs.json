@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:50:36+00:00",
+ "updated": "2026-12-11T02:50:47+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -658,7 +658,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. AAU vacancy page is live and shows 'Deadline: 11.12.2026' and an Apply button (checked 2026-12-09)"
+   "statusNote": "Open. Posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
   },
   {
    "id": "aegis-msca-dn-2027",
@@ -1618,6 +1618,67 @@
    "statusNote": "Closed: vacancy page unpublished (403) and no longer on element61's internships list (checked 2026-12-09)"
   },
   {
+   "id": "energa-operator-internship-programme-2027",
+   "title": "Intern at Energa-Operator S.A. (Internship Programme)",
+   "org": "Energa-Operator S.A. (ORLEN Group)",
+   "location": "Gdańsk, Poland",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Paid internship at the electricity distribution operator; tasks matched to your field of study.",
+   "requirements": "Student/graduate in electrical engineering, energy, automation, IT, data analysis or similar; no experience needed.",
+   "paid": "Yes (paid internship)",
+   "duration": "6–12 months",
+   "details": "Posting is in Polish, and Polish is likely needed in practice, though no language requirement is stated. Open to university students and graduates as well as technical/vocational school students; no nationality limits are stated. The same posting is also listed for Toruń (kujawsko-pomorskie), and the schedule is flexible around university classes. Relevant for an energy-engineering MSc student: it gives hands-on experience at a DSO working on smart grids, automation and the energy transition, and it explicitly welcomes data-analysis profiles.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.orlen.pl",
+   "url": "https://skk.erecruiter.pl/Offer.aspx?oid=5023085&cfg=c0f9c39a0fca491caa7191ca707651cf&ejoId=528070&ejorId=217034&comId=5115738&source=www.orlen.pl",
+   "tags": [
+    "DSO",
+    "power grid",
+    "paid internship",
+    "Poland"
+   ],
+   "found": "2026-12-11T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Listed under 'Praktyki i staże' on orlen.pl/pl/kariera/oferty-pracy (published 03.11.2026), and the offer page shows an 'Aplikuj' (apply) button, ref. S/OA/2026 (checked 2026-12-11)"
+  },
+  {
+   "id": "eon-working-student-generation-plants-operation-optimisation-2027",
+   "title": "Working Student: Power Generation Plants – Operation & Optimisation (f/m/d)",
+   "org": "E.ON Energy Projects GmbH",
+   "location": "Munich, Germany",
+   "type": "Working student",
+   "cats": [
+    "energy",
+    "mech",
+    "ml",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Performance-monitoring tools (AI predictive maintenance, big-data analytics, KPIs) for industrial CHP plants",
+   "requirements": "Enrolled engineering student (energy, mechanical, process, electrical); German C2, fluent English",
+   "paid": "not stated",
+   "duration": "Fixed-term, part-time; length not stated",
+   "details": "Posting is in German and asks for German at C2 level plus fluent English; open to enrolled students in engineering or technically focused economics. Hybrid work in Munich supporting operation, outage planning and optimisation of decentralised CHP plants (biomass, CCGT) and an asset-management system. Strong fit for an energy-engineering MSc student with ML focus: the first listed task is developing AI-based predictive-maintenance and big-data performance-monitoring tools for generation assets. The LinkedIn-sourced listing (ID 243848) now returns 404; the same role is re-advertised on jobs.eon.com as ID 1268.",
+   "deadline": "not stated",
+   "source": "LinkedIn → jobs.eon.com",
+   "url": "https://jobs.eon.com/de/job/Werkstudent_in-Energieerzeugungsanlagen-%E2%80%93-Betrieb-Optimierung-w_m_d-Munich/1268",
+   "tags": [
+    "predictive maintenance",
+    "CHP plants",
+    "performance monitoring",
+    "German C2",
+    "hybrid"
+   ],
+   "found": "2026-12-11T01:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Page live on jobs.eon.com (Stellen-ID 1268) with 'Registrieren und bewerben' button; states the role stays open while advertised, no deadline given (checked 2026-12-11)"
+  },
+  {
    "id": "epfl-imos-trustworthy-ai-plant-phd",
    "title": "PhD: Trustworthy AI for Autonomous Plant Operations",
    "org": "EPFL — Intelligent Maintenance and Operations Systems (IMOS) Lab",
@@ -1645,8 +1706,8 @@
     "AI agents"
    ],
    "found": "2026-12-04T16:30:00Z",
-   "status": "open",
-   "statusNote": "Open. No fixed deadline; parallel EDOC application required (checked on the employer's own job page, 4 Dec 2026)"
+   "status": "closed",
+   "statusNote": "Closed: EPFL careers page now says 'Sorry, this position has been filled' (checked 2026-12-11)."
   },
   {
    "id": "epfl-turboimpact-aero-materials-phd-2027",
@@ -1946,6 +2007,36 @@
    "found": "2026-12-07T13:45:00Z",
    "status": "open",
    "statusNote": "Open. 2027-entry projects listed; York initial deadline for Sept 2027 entry is 31 Jan 2027, other partner deadlines not stated (checked 2026-12-09)"
+  },
+  {
+   "id": "fzj-phd-dynamic-simulation-energy-grids-hpc-2027",
+   "title": "PhD Position: Dynamic Simulation of Energy Grids on Supercomputing Infrastructures (2026D-0870)",
+   "org": "Forschungszentrum Jülich (ICE-1, Energy Systems Engineering)",
+   "location": "Jülich, Germany",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Develop parallel HPC algorithms (DAE/ODE) for faster-than-real-time large-scale power grid simulation.",
+   "requirements": "Master's in electrical engineering or related; strong maths; Python/C++; MPI/CUDA; English B2.",
+   "paid": "Yes – TVöD-Bund EG 13 (75%) plus year-end bonus",
+   "duration": "3.5 years (fixed-term)",
+   "details": "Working language is English (B2 or higher required); no nationality limits are stated, and an International Advisory Service supports international staff. This is a funded doctoral employment contract, supervised by Prof. Benigni at RWTH Aachen University, with flexible working. Strong fit for an energy-engineering MSc student: it covers power-system dynamics, grid resilience under high renewable shares, and scientific computing on CPUs and GPUs. The work is HPC and numerical rather than ML, but it is data- and compute-heavy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.fz-juelich.de",
+   "url": "https://www.fz-juelich.de/en/careers/jobs/2026D-0870",
+   "tags": [
+    "power grids",
+    "HPC",
+    "GPU",
+    "dynamic simulation",
+    "PhD"
+   ],
+   "found": "2026-12-11T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posting is live with 'Apply now'; it is advertised until filled, and the page was last modified 03.11.2026 (checked 2026-12-11)"
   },
   {
    "id": "fzj-power-gas-hydrogen-phd-2027",
@@ -3383,6 +3474,37 @@
    "statusNote": "Open. Liebherr posting live with 'Jetzt bewerben' button. No deadline stated (checked 2026-12-09)"
   },
   {
+   "id": "liebherr-internship-development-design-powerpack-2027",
+   "title": "Internship in Development and Design - Powerpack (m/f/d)",
+   "org": "Liebherr-Hydraulikbagger GmbH (Liebherr Group)",
+   "location": "Kirchdorf an der Iller, Germany",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Small projects on combustion and electric motors, cooling, exhaust aftertreatment; test setups",
+   "requirements": "Mechanical/production/vehicle engineering studies; CAD (Creo) a plus; very good German",
+   "paid": "not stated",
+   "duration": "Minimum 5 months, starting summer semester 2027",
+   "details": "Full-time R&D internship in the Powerpack department of Liebherr's hydraulic-excavator company, working on combustion and electric drives, thermal management, cooling systems and prototype validation. Requires very good German and good English; open to university or university-of-applied-sciences students (degree level not specified, so master's students are not excluded); no nationality restriction stated. Fits an energy/mechanical-engineering MSc student interested in powertrain electrification and thermal management; ML is not part of the role. Applications are processed only after the company holiday (21.12.2026-06.01.2027).",
+   "deadline": "not stated",
+   "source": "Directory crawl → www.liebherr.com",
+   "url": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/85904-de-3364214",
+   "tags": [
+    "internship",
+    "powertrain",
+    "thermal management",
+    "electric motors",
+    "German required"
+   ],
+   "found": "2026-12-11T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Liebherr posting live with 'Jetzt bewerben' button, datePosted 2026-12-10, start from summer semester 2027 (checked 2026-12-11)"
+  },
+  {
    "id": "liverpool-phd-ml-heat-pumps-2027",
    "title": "PhD: Machine Learning for Modelling and Optimising Heat Pumps",
    "org": "University of Liverpool – Dept. of Mechanical and Aerospace Engineering",
@@ -4295,7 +4417,7 @@
    ],
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
-   "statusNote": "Open. Jobbnorge: deadline 11 Dec 2026 (checked 2026-12-07)."
+   "statusNote": "Open. Jobbnorge ad live with 'Apply for this job'; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
   },
   {
    "id": "ntnu-hynoise-dns-combustion-noise-phd-2027",
@@ -4357,6 +4479,37 @@
    "found": "2026-12-05T10:00:00Z",
    "status": "open",
    "statusNote": "Open. Jobbnorge: deadline 31 Dec 2026 (checked 2026-12-07)."
+  },
+  {
+   "id": "ntnu-ml-trustworthy-distributed-decision-making-phd-2027",
+   "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making",
+   "org": "Norwegian University of Science and Technology (NTNU), Department of Electronic Systems",
+   "location": "Trondheim, Norway",
+   "type": "PhD",
+   "cats": [
+    "ml",
+    "energy",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Research trustworthy federated/decentralised learning, constrained RL and uncertainty quantification in aiD centre",
+   "requirements": "Relevant MSc (EE, CS, cybernetics, maths, data science or related); grade B; Python/MATLAB",
+   "paid": "Yes, salaried employment; gross NOK 580,000 per year (PhD Candidate code 1017)",
+   "duration": "3 years plus 4 months career-promoting work; extendable up to 4 years",
+   "details": "Two fully salaried PhD positions in the Signal Processing group, part of aiD (Norwegian Centre on AI for Decisions, funded by the Research Council of Norway), whose applications include energy. Working language English (good written and spoken English required); no nationality restriction stated, but export-control rules apply and master's students may apply if the degree is completed before starting. Admission requires a Master's in EE, communication technology, CS, cybernetics, applied maths, statistics, data science or a closely related field, so an energy-engineering MSc must show strong ML/optimisation/maths content. Strong fit for an energy-engineering MSc student with ML interest wanting decision-making/optimisation research with energy-system applications.",
+   "deadline": "2027-01-24",
+   "source": "Directory crawl → www.jobbnorge.no",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/312982/two-phd-candidates-in-machine-learning-for-trustworthy-distributed-decision-making",
+   "tags": [
+    "PhD",
+    "machine learning",
+    "reinforcement learning",
+    "federated learning",
+    "Norway"
+   ],
+   "found": "2026-12-11T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. NTNU posting on Jobbnorge shows 'Apply for this job' and application deadline 24 January 2027 (checked 2026-12-11)"
   },
   {
    "id": "ntnu-phd-aluminium-powder-cracking-2026",
@@ -4797,7 +4950,7 @@
    ],
    "found": "2026-12-05T17:45:00Z",
    "status": "open",
-   "statusNote": "Open. QUB page: deadline 11 Dec 2026 (checked 2026-12-07)."
+   "statusNote": "Open. Posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
   },
   {
    "id": "repsol-talent-energy-2027",
@@ -4888,6 +5041,36 @@
    "found": "2026-12-10T02:00:00Z",
    "status": "open",
    "statusNote": "Open. Greenhouse posting live with application form (checked 2026-12-10)"
+  },
+  {
+   "id": "rte-pfe-internship-control-command-engineer-2027",
+   "title": "End-of-Studies Internship (PFE) – Control-Command Engineer (F/M)",
+   "org": "RTE (Réseau de Transport d'Électricité)",
+   "location": "Jonage, France",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Structure substation control-command anomaly data into a datalake; build Qlik BI dashboards",
+   "requirements": "Final-year Master 2/engineering student; industrial, data/BI or electrical engineering; Excel, Qlik",
+   "paid": "Yes – monthly internship stipend (gratification) based on study level, plus transport, meal and housing aid (conditions apply)",
+   "duration": "5–6 months from early 2027",
+   "details": "Posting is in French, and the work with the team at the Jonage Transfo campus (east of Lyon) is in French. Open to students in their final Master 2 or engineering-school year. It is a PFE (end-of-studies internship) with data and BI tasks, not a research thesis, but check whether it can fit an MSc schedule. Fit: grid-asset reliability data (protection and control-command anomalies) at the French TSO; anomaly-description standardisation gives limited ML scope. Site access may require an administrative security check.",
+   "deadline": "not stated",
+   "source": "energynews.pro → rte-france.com",
+   "url": "https://www.rte-france.com/carrieres/recrutement/stage-pfe-ingenieur-controle-commande-f-h",
+   "tags": [
+    "TSO",
+    "substation control-command",
+    "BI / data",
+    "French",
+    "PFE"
+   ],
+   "found": "2026-12-11T01:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Page live on rte-france.com (REF4619X) with POSTULER button; also active in RTE's SmartRecruiters feed, released 2026-11-25; no deadline stated (checked 2026-12-11)"
   },
   {
    "id": "rwe-gen-eng-grad-2027",
@@ -5789,7 +5972,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. TU/e Varbi ad live; last application date 11 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. TU/e posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
   },
   {
    "id": "tue-electrified-dmr-reactors-phd-2027",
@@ -5819,7 +6002,7 @@
    ],
    "found": "2026-12-05T14:20:00Z",
    "status": "open",
-   "statusNote": "Open. TU/e Varbi ad live; last application date 11 Dec 2026 (checked 2026-12-06)."
+   "statusNote": "Open. TU/e posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
   },
   {
    "id": "tue-engd-probabilistic-ai-renewable-energy-2027",
@@ -6085,8 +6268,8 @@
     "physics-informed modelling"
    ],
    "found": "2026-12-08T02:00:00Z",
-   "status": "open",
-   "statusNote": "Open. EURAXESS job page live, posted 7 Dec 2026, deadline 31 Jan 2027 15:59 CET (checked 2026-12-09)"
+   "status": "check",
+   "statusNote": "EURAXESS page still lists deadline 31 Jan 2027 but now shows 'STATUS: EXPIRED'; confirm with the INTELLASE network / jmartan@ntc.zcu.cz before applying (checked 2026-12-11)."
   },
   {
    "id": "vanderlande-pdm",
