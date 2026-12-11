@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:50:36+00:00",
+ "updated": "2026-12-11T08:50:55+00:00",
  "jobs": [
   {
    "id": "50hertz-hse-manager-infrastructure-construction-nordostlink-berlin",
@@ -23,7 +23,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Live on 50Hertz career site with apply button, start ASAP (checked 2026-12-10)",
+   "statusNote": "Open. Live on 50Hertz career site with apply button, start ASAP (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (C1) and English (B2)"
@@ -49,8 +49,8 @@
     "Swedish required"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (HTTP 404) (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Swedish and English"
@@ -77,7 +77,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Swedish and English"
@@ -104,7 +104,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German, Italian and English (very good knowledge required)"
@@ -130,7 +130,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -158,7 +158,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (ad written in German; language requirement not explicitly stated)"
@@ -185,7 +185,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Published 2026-12-08; apply by 2027-01-03 (checked 2026-12-10)",
+   "statusNote": "Open. Published 2026-12-08; apply by 2027-01-03 (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Danish"
@@ -212,7 +212,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-31 (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Spanish; high English"
@@ -239,7 +239,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -265,8 +265,8 @@
     "Germany"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (business fluent), good English; French a plus"
@@ -294,7 +294,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Spanish (posting language); high level of English"
@@ -322,7 +322,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French (posting in French); good written and spoken English"
@@ -348,8 +348,8 @@
     "Switzerland"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Arxada Workday, apply enabled, posted 2026-12-02 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Arxada Workday, apply enabled, posted 2026-12-02",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (very good); English (good)"
@@ -374,7 +374,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Dutch"
@@ -402,7 +402,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (posting in English; not explicitly stated)"
@@ -429,7 +429,34 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button, closing date 2027-01-04 (checked 2026-12-10)",
+   "statusNote": "Open. Live with Apply button, closing date 2027-01-04 (re-checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English"
+  },
+  {
+   "id": "babcock-she-advisor-plymouth",
+   "title": "SHE Advisor",
+   "org": "Babcock International",
+   "location": "Plymouth, United Kingdom",
+   "type": "HSE / safety",
+   "role": "Health and safety assurance and auditing at Devonport Royal Dockyard",
+   "requirements": "Proven H&S audit experience in complex operations; NEBOSH Construction; UK SC clearance",
+   "paid": "GBP 44,600-55,800 + benefits",
+   "duration": "permanent",
+   "details": "Defence engineering / naval dockyard environment at Devonport. Duties: H&S audits of operations and suppliers, SHE management system improvement, compliance reporting and liaison with HSE, fire service and regulators. On site, 35 h/week; must be a sole UK national able to obtain Security Check clearance.",
+   "deadline": "2026-12-16",
+   "source": "Directory crawl → jobs.babcockinternational.com",
+   "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport%2C-Plymouth-SHE-Advisor-PL2-2BG/1456832033/",
+   "tags": [
+    "defence",
+    "auditing",
+    "NEBOSH",
+    "UK nationals only"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Page live with Apply, posted 2026-12-11, closes 2026-12-16 (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -455,7 +482,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English (German an advantage)"
@@ -481,7 +508,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (German an advantage)"
@@ -508,7 +535,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (German an advantage)"
@@ -535,7 +562,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (both fluent)"
@@ -561,7 +588,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German"
@@ -642,7 +669,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Dutch (B2 minimum)"
@@ -668,8 +695,8 @@
     "German required"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -697,7 +724,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -725,7 +752,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Dutch (posting in Dutch; not explicitly stated)"
@@ -752,7 +779,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-11 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-11 Deadline is today. (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -779,7 +806,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (Swedish a plus)"
@@ -805,7 +832,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (Swedish a plus)"
@@ -831,7 +858,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -885,7 +912,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Live on Borealis (now Borouge International) careers and Chemelot board, apply by 2027-01-15 (checked 2026-12-10)",
+   "statusNote": "Open. Live on Borealis (now Borouge International) careers and Chemelot board, apply by 2027-01-15 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch"
@@ -912,7 +939,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (C1)"
@@ -940,7 +967,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -967,7 +994,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -995,7 +1022,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English and Spanish (fluency in both required)"
@@ -1022,7 +1049,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-18 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-18 (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1047,7 +1074,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German (good English)"
@@ -1074,7 +1101,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; good English"
@@ -1101,7 +1128,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German"
@@ -1128,7 +1155,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Czech (posting in Czech); English B1-B2"
@@ -1155,8 +1182,8 @@
     "EPC"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Workday, apply enabled, posted 2026-10-06 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Workday, apply enabled, posted 2026-10-06",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1183,9 +1210,37 @@
     "UK"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Lead",
+   "topFit": true,
+   "language": "English"
+  },
+  {
+   "id": "croda-regional-she-director-goole",
+   "title": "Regional SHE Director (EMEA)",
+   "org": "Croda International",
+   "location": "Goole, United Kingdom",
+   "type": "HSE / safety",
+   "role": "EMEA leader for occupational safety, process safety and environmental performance across Croda sites",
+   "requirements": "Senior SHE leadership in high-hazard chemical process industry; multi-country SHE law; degree",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Croda specialty chemicals (life science and consumer care ingredients), EMEA operations. Provides regional leadership, governance and assurance over occupational SHE and process-safety programmes, major-accident hazard control and insurer risk-engineering audits; manages a small team and the wider SHE/process-safety community. Reports to the Operations MD EMEA; can be based at any European Croda site, with regional travel.",
+   "deadline": "not stated",
+   "source": "Directory crawl → croda.csod.com",
+   "url": "https://croda.csod.com/ux/ats/careersite/5/home/requisition/6645?c=croda",
+   "tags": [
+    "chemicals",
+    "process safety",
+    "COMAH",
+    "leadership",
+    "EMEA"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Requisition 6645 live with Apply button, posted 2026-12-10 (checked 2026-12-11)",
+   "seniority": "Head",
    "topFit": true,
    "language": "English"
   },
@@ -1211,7 +1266,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in English)"
@@ -1237,7 +1292,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -1263,8 +1318,8 @@
     "R&D"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -1290,8 +1345,8 @@
     "Italian required"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Italian and English"
@@ -1319,7 +1374,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (additional languages an asset)"
@@ -1346,7 +1401,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "very good English required; posting in German (German level not stated)"
@@ -1373,7 +1428,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Head",
    "topFit": false,
    "language": "German"
@@ -1401,7 +1456,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -1429,7 +1484,7 @@
    ],
    "found": "2026-12-10T19:30:00Z",
    "status": "open",
-   "statusNote": "Open. Live with apply button; ref 2025-01264, posted 2025-05-21, validThrough 2027-04-21 (checked 2026-12-10)",
+   "statusNote": "Open. Live with apply button; ref 2025-01264, posted 2025-05-21, validThrough 2027-04-21 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Dutch (posting in Dutch; requirement not stated)"
@@ -1456,7 +1511,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -1483,7 +1538,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (implied; posting in German)"
@@ -1509,7 +1564,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in German)"
@@ -1536,7 +1591,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Polish; English min. B1"
@@ -1563,7 +1618,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Listed on Enpal's live Ashby job board, published 2026-08-12 (checked 2026-12-10)",
+   "statusNote": "Open. Listed on Enpal's live Ashby job board, published 2026-08-12 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -1617,7 +1672,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in Italian)"
@@ -1644,7 +1699,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1672,7 +1727,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (very good, written and spoken)"
@@ -1698,7 +1753,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1726,7 +1781,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-10-14, Full time, canApply=True (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Hungarian, English"
@@ -1753,8 +1808,8 @@
     "Seveso"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Manager",
    "topFit": true,
    "language": "French, fluent English"
@@ -1780,8 +1835,8 @@
     "process validation"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Hungarian; English (intermediate, active)"
@@ -1808,7 +1863,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -1835,7 +1890,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -1863,7 +1918,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-04 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-04 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1890,7 +1945,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -1918,7 +1973,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English (professional working proficiency)"
@@ -1945,8 +2000,8 @@
     "French required"
    ],
    "found": "2026-12-10T10:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on GE Workday, apply enabled, posted 2026-12-09 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on GE Workday, apply enabled, posted 2026-12-09",
    "seniority": "Manager",
    "topFit": false,
    "language": "French and English"
@@ -2000,7 +2055,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Live on GE Workday, apply enabled, posted 2026-11-12 (checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-11-12, canApply (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French and English"
@@ -2027,8 +2082,8 @@
     "Germany"
    ],
    "found": "2026-12-08T09:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on GE Vernova Workday, apply enabled, posted 2026-09-30 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on GE Vernova Workday, apply enabled, posted 2026-09-30",
    "seniority": "Senior",
    "topFit": false,
    "language": "English (posting in English); German not stated as required"
@@ -2055,7 +2110,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -2083,7 +2138,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Swedish and English"
@@ -2110,7 +2165,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Swedish and English"
@@ -2135,10 +2190,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "not stated"
+  },
+  {
+   "id": "haskoning-senior-process-engineer-industrial-water-amersfoort",
+   "title": "Senior Process Engineer Industrial Water",
+   "org": "Haskoning",
+   "location": "Amersfoort, Netherlands",
+   "type": "Process engineering",
+   "role": "Design physical/chemical industrial water and wastewater treatment processes (ZLD, PFAS, brine)",
+   "requirements": ">8 years; chemical/environmental engineering; water treatment process design; fluent Dutch and English",
+   "paid": "EUR 5,564-7,948 per month",
+   "duration": "not stated",
+   "details": "Water for Industry advisory group (about 50 staff) of the engineering consultancy Haskoning, with projects in the Netherlands and worldwide. Turns water-quality data into process concepts, mass/energy balances and design criteria for MLD/ZLD, brine treatment, resource recovery and polishing (PFAS, heavy metals); also business development and mentoring juniors. Fluent Dutch required.",
+   "deadline": "not stated",
+   "source": "Directory crawl → haskoning.nl",
+   "url": "https://www.haskoning.nl/nl-nl/werken-bij/vacatures/senior-process-engineer-industrieel-water-453",
+   "tags": [
+    "water treatment",
+    "ZLD",
+    "PFAS",
+    "consultancy"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Live on Haskoning vacancies list with apply button (checked 2026-12-11)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "Dutch and English (both fluent)"
   },
   {
    "id": "hays-process-safety-specialist-friedrichskoog",
@@ -2163,7 +2245,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Posting still live, no closed/expired notice (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good), English (good)"
@@ -2190,7 +2272,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (Spanish an advantage)"
@@ -2216,7 +2298,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -2244,7 +2326,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -2270,7 +2352,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Dutch and English"
@@ -2323,7 +2405,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -2350,7 +2432,7 @@
    ],
    "found": "2026-12-10T19:30:00Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button, ref R0151517, published 2026-12-03 (checked 2026-12-10)",
+   "statusNote": "Open. Live with Apply button, ref R0151517, published 2026-12-03 (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Dutch and English (both fluent)"
@@ -2376,8 +2458,8 @@
     "LCA"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Höganäs Workday, apply enabled, posted 2026-11-02, ends 2027-01-06 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Höganäs Workday, apply enabled, posted 2026-11-02, ends 2027-01-06",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good), English (good)"
@@ -2404,7 +2486,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Active requisition 158799, posted 2026-10-15, no end date (checked 2026-12-10)",
+   "statusNote": "Open. Active requisition 158799, posted 2026-10-15, no end date (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -2432,7 +2514,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English"
@@ -2459,7 +2541,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English"
@@ -2486,7 +2568,7 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Workday req J-020546 posted 2026-12-10, apply enabled (checked 2026-12-10)",
+   "statusNote": "Open. Workday shows Posted Today; jobup.ch ad dated 2026-12-10 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English and French (both fluent)"
@@ -2514,7 +2596,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Polish (posting in Polish); good English"
@@ -2540,7 +2622,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in English)"
@@ -2566,8 +2648,8 @@
     "SIL"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live; closing date is today, 2026-12-10 (re-checked 2026-12-10)",
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-10 has passed (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Norwegian and English"
@@ -2593,7 +2675,7 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Posting live, datePosted 2026-12-10 (checked 2026-12-10)",
+   "statusNote": "Open. Posting live, datePosted 2026-12-10 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (Italian/English an advantage)"
@@ -2620,7 +2702,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German and English (very good)"
@@ -2646,7 +2728,7 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Teamtailor page live with apply button, posted 2026-03-30 (checked 2026-12-10)",
+   "statusNote": "Open. Teamtailor page live with apply button, posted 2026-03-30 (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Spanish; English B2"
@@ -2673,7 +2755,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "Spanish; English medium/high; Basque valued"
@@ -2700,8 +2782,8 @@
     "tech transfer"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Workday posting live, posted 2 days ago (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted 2 days ago",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French (fluent); professional English"
@@ -2727,8 +2809,8 @@
     "EMEA"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (fluent)"
@@ -2754,8 +2836,8 @@
     "Germany"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; negotiation-level English"
@@ -2783,7 +2865,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-06-09, Full time, canApply=True (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (other languages a plus)"
@@ -2810,7 +2892,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-09-15, Full time, canApply=True (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English (spoken and written)"
@@ -2836,8 +2918,8 @@
     "travel 50%"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English (spoken and written)"
@@ -2863,8 +2945,8 @@
     "ISO 45001"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Live on Workday, apply enabled, posted 2026-12-03, ends 2027-01-01 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Workday, apply enabled, posted 2026-12-03, ends 2027-01-01",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -2892,7 +2974,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Live on J&J Workday, apply enabled, posted 2026-11-24 (checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-11-24, canApply (re-checked 2026-12-11)",
    "seniority": "Principal",
    "topFit": true,
    "language": "not stated"
@@ -2919,8 +3001,8 @@
     "Belgium"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on J&J Workday, apply enabled, closes 2026-12-13 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on J&J Workday, apply enabled, closes 2026-12-13",
    "seniority": "Senior",
    "topFit": true,
    "language": "not stated (posting in English)"
@@ -2948,7 +3030,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "German and English (good)"
@@ -2975,8 +3057,8 @@
     "team lead"
    ],
    "found": "2026-12-09T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on KBR Workday as 'Technical Safety & Environmental Lead', apply enabled, posted 2026-12-08 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on KBR Workday as 'Technical Safety & Environmental Lead', apply enabled, posted 2026-12-08",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
@@ -3003,10 +3085,37 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button, apply by 2027-01-10 (checked 2026-12-10)",
+   "statusNote": "Open. Live with Apply button, apply by 2027-01-10 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
+  },
+  {
+   "id": "kemira-process-engineer-sastamala",
+   "title": "Process Engineer",
+   "org": "Kemira",
+   "location": "Sastamala, Finland",
+   "type": "Process engineering",
+   "role": "Improve production processes at Äetsä sodium chlorate and fine/water chemicals plant",
+   "requirements": "Process/chemical engineering degree; industrial production experience; HAZOP/LOPA/ATEX a plus; years not stated",
+   "paid": "approx. EUR 3,500-4,200 per month",
+   "duration": "permanent",
+   "details": "Kemira's Äetsä site (about 110 employees) produces sodium chlorate and fine and water chemicals. The engineer develops processes for quality, reliability and cost efficiency, runs development projects and supports safe production; HAZOP, LOPA, MOC and ATEX experience are advantages. Posting is in Finnish and requires fluent Finnish.",
+   "deadline": "2027-01-06",
+   "source": "Directory crawl → careers.kemira.com",
+   "url": "https://careers.kemira.com/job/Sastamala-Process-Engineer/1464903833/",
+   "tags": [
+    "chemicals",
+    "sodium chlorate",
+    "HAZOP",
+    "Finnish"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Page live with apply button, applications due 2027-01-06 (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Finnish and English"
   },
   {
    "id": "khs-process-engineer-water-technology-bad-kreuznach",
@@ -3030,7 +3139,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; business-fluent English (further language desirable)"
@@ -3057,7 +3166,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-03-08 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-03-08 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -3084,7 +3193,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "not stated (posting in English)"
@@ -3111,7 +3220,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-20 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-20 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Swedish, English"
@@ -3138,7 +3247,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-20 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-20 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Swedish and English"
@@ -3164,7 +3273,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "German and English"
@@ -3191,7 +3300,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Polish, English (communicative)"
@@ -3218,7 +3327,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -3246,7 +3355,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Principal",
    "topFit": false,
    "language": "English"
@@ -3274,7 +3383,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Principal",
    "topFit": false,
    "language": "English"
@@ -3301,7 +3410,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Romanian (local legislation/authorities), good English"
@@ -3328,7 +3437,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Head",
    "topFit": false,
    "language": "French"
@@ -3355,7 +3464,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -3411,7 +3520,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (fluent); other European languages an advantage"
@@ -3438,7 +3547,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Italian (implied by Italian regulations); professional English"
@@ -3465,8 +3574,8 @@
     "management"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on MKS Workday, apply enabled, posted 2026-11-06 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on MKS Workday, apply enabled, posted 2026-11-06",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -3493,7 +3602,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good); English (good)"
@@ -3519,8 +3628,8 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Rolls-Royce Power Systems Workday, apply enabled, posted 2026-11-12 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Rolls-Royce Power Systems Workday, apply enabled, posted 2026-11-12",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; very good English"
@@ -3546,8 +3655,8 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; very good English"
@@ -3574,7 +3683,7 @@
    ],
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-23 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-23 (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -3602,10 +3711,37 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (Norwegian an advantage)"
+  },
+  {
+   "id": "nespresso-she-specialist-romont",
+   "title": "SHE Specialist",
+   "org": "Nestlé Nespresso Manufacturing",
+   "location": "Romont, Switzerland",
+   "type": "HSE / safety",
+   "role": "Develop and implement occupational health & safety concepts for the Nespresso production centre",
+   "requirements": "Swiss safety officer/STPS diploma or equivalent; OHS industry experience an asset; French",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Nespresso coffee production centre in Romont, covering labs, offices and the plant. Duties: safety concepts, machine and installation safety, incident analysis, SHE training, coaching, audits and campaigns. Prior OHS experience is only listed as an asset, so seniority is borderline.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobup.ch → jobdetails.nestle.com",
+   "url": "https://jobdetails.nestle.com/job/Romont-Sp%C3%A9cialiste-SHE/1461130833/",
+   "tags": [
+    "food & beverage",
+    "machine safety",
+    "Switzerland",
+    "French"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Employer page live with apply button; jobup listing posted 2026-12-11 (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "French (English an asset)"
   },
   {
    "id": "nkt-a-s-regional-qhse-lead-glasgow",
@@ -3629,11 +3765,38 @@
     "multi-location"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live; closing date is today, 2026-12-10 (re-checked 2026-12-10)",
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-10 has passed (checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English (French or Portuguese an advantage)"
+  },
+  {
+   "id": "nordic-epod-hse-advisor-sande",
+   "title": "HSE Advisor (Plant HSE)",
+   "org": "Nordic EPOD",
+   "location": "Sande i Vestfold, Norway",
+   "type": "HSE / safety",
+   "role": "Hands-on shop-floor HSE for a data-centre power module production plant",
+   "requirements": "2-5 years similar role; NEBOSH/IOSH; Norwegian HSE law; Norwegian and English",
+   "paid": "not stated",
+   "duration": "not stated (full-time)",
+   "details": "Production facility making data-centre power modules (EPODs); reports to the QHSE Manager. Duties: inspections, risk assessments/SJA, incident investigation, lifting/hot-work/contractor oversight, ISO 45001/14001 upkeep, training and drills; two-shift availability needed. Manufacturing plant, not a chemical process plant.",
+   "deadline": "not stated",
+   "source": "Job board → nordicepod.teamtailor.com",
+   "url": "https://nordicepod.teamtailor.com/jobs/8201313-hse-advisor",
+   "tags": [
+    "manufacturing",
+    "ISO 45001",
+    "NEBOSH",
+    "Norwegian"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Teamtailor page live with apply button, posted 2026-08-11 (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Norwegian and English"
   },
   {
    "id": "nordzucker-atex-manager-group-braunschweig",
@@ -3658,7 +3821,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. Live posting with apply button; datePosted 2026-12-10 (checked 2026-12-10)",
+   "statusNote": "Open. Live posting with apply button; datePosted 2026-12-10 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English"
@@ -3685,7 +3848,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; good English (written and spoken)"
@@ -3713,7 +3876,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-10 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-10 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Swedish and English"
@@ -3740,7 +3903,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-02 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-02 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -3767,7 +3930,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-08 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-08 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -3794,7 +3957,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Norwegian (fluent) and English"
@@ -3819,7 +3982,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -3846,7 +4009,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (very good)"
@@ -3874,7 +4037,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-27 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-27 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -3902,7 +4065,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-18 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-18 (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -3930,7 +4093,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (fluent); Spanish a plus; posting written in French"
@@ -3955,7 +4118,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Dutch and English"
@@ -3982,7 +4145,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "check",
-   "statusNote": "Listed but old: Req 10039, posted 2025-04-14; listed in live jobs API and posting page returned HTTP 200; note JSON-LD validThrough 2026-04-14 already passed, so confirm before applying (page still live 2026-12-09) (re-checked 2026-12-10)",
+   "statusNote": "Listed but old: Req 10039, posted 2025-04-14; listed in live jobs API and posting page returned HTTP 200; note JSON-LD validThrough 2026-04-14 already passed, so confirm before applying (page still live 2026-12-09) (re-checked 2026-12-11)",
    "seniority": "Principal",
    "topFit": false,
    "language": "English (ad in English; no other language stated)"
@@ -4009,7 +4172,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (ad in English; no other language stated)"
@@ -4036,7 +4199,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4063,7 +4226,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Head",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4117,7 +4280,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "check",
-   "statusNote": "Page still live (HTTP 200) but its JSON-LD validThrough 2026-08-29 has passed (posted 2025-08-29); confirm with PM Group before applying (re-checked 2026-12-10)",
+   "statusNote": "Page still live (HTTP 200) but its JSON-LD validThrough 2026-08-29 has passed (posted 2025-08-29); confirm with PM Group before applying (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (fluent); Dutch or French an advantage"
@@ -4144,7 +4307,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4171,7 +4334,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (ad in English; no other language stated)"
@@ -4198,7 +4361,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "check",
-   "statusNote": "Listed but old: Req 11332, posted 2025-10-23; page still returns HTTP 200 but JSON-LD validThrough 2026-10-23 has passed; confirm with PM Group before applying (re-checked 2026-12-10)",
+   "statusNote": "Listed but old: Req 11332, posted 2025-10-23; page still returns HTTP 200 but JSON-LD validThrough 2026-10-23 has passed; confirm with PM Group before applying (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (ad in English; no other language stated)"
@@ -4225,7 +4388,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4252,7 +4415,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4279,7 +4442,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4306,7 +4469,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4333,7 +4496,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4360,7 +4523,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (fluent English essential; additional languages an advantage)"
@@ -4387,7 +4550,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English ad; local-language requirement not stated"
@@ -4414,7 +4577,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English ad; local-language requirement not stated"
@@ -4441,7 +4604,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English ad; local-language requirement not stated"
@@ -4468,7 +4631,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4495,7 +4658,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4522,7 +4685,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -4550,7 +4713,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (good communication skills)"
@@ -4578,7 +4741,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4605,7 +4768,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
@@ -4632,10 +4795,37 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (ad in English; no other language stated)"
+  },
+  {
+   "id": "polypeptide-global-ehs-management-system-specialist-malmo",
+   "title": "Global EHS Management System Specialist",
+   "org": "PolyPeptide Group",
+   "location": "Malmö, Sweden",
+   "type": "HSE / safety",
+   "role": "Harmonise the global EHS management system, audits and standards across GMP peptide sites",
+   "requirements": "MSc; 5-8 years EHS in chemical/pharma; ISO 14001/45001/50001; multi-site audits",
+   "paid": "not stated",
+   "duration": "not stated (full-time)",
+   "details": "Peptide/oligonucleotide API contract manufacturer with 6 GMP sites; reports to the Global EHS Director. Covers global procedures, KPIs, ESRS environmental reporting, EHS digital tools, incident/RCA processes and the global audit programme. Can be based in Malmö (Sweden), Strasbourg (France) or Braine-l'Alleud (Belgium); about 20% travel.",
+   "deadline": "not stated",
+   "source": "Job board → careers.polypeptide.com",
+   "url": "https://careers.polypeptide.com/jobs/8219535-global-ehs-management-system-specialist",
+   "tags": [
+    "pharma API",
+    "ISO 45001",
+    "multi-site",
+    "corporate EHS"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Teamtailor page live with apply button, posted 2026-08-14, applications reviewed on a rolling basis (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English (fluent)"
   },
   {
    "id": "ppg-ehs-manager-klingenberg-am-main",
@@ -4659,7 +4849,7 @@
    ],
    "found": "2026-12-10T10:30:00Z",
    "status": "open",
-   "statusNote": "Open. datePosted 2026-12-01, live page with Apply button (checked 2026-12-10)",
+   "statusNote": "Open. datePosted 2026-12-01, live page with Apply button (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (very good) and English (good)"
@@ -4685,7 +4875,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -4713,7 +4903,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (fluent) and English (conversational)"
@@ -4739,8 +4929,8 @@
     "English-friendly"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-09-15 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-09-15",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (fluent); Hungarian an advantage"
@@ -4766,8 +4956,8 @@
     "UK"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-04-17 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-04-17",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4793,8 +4983,8 @@
     "UK"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Prysmian Workday, apply enabled, posted 2026-12-02 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-12-02",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4821,7 +5011,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403) on 2026-12-10; open the link to confirm.",
+   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4848,7 +5038,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Posting still live, no closed/expired notice; apply by 2026-12-18 (re-checked 2026-12-10)",
+   "statusNote": "Open. Posting still live, no closed/expired notice; apply by 2026-12-18 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -4875,7 +5065,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403) on 2026-12-10; open the link to confirm.",
+   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4901,7 +5091,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403) on 2026-12-10; open the link to confirm.",
+   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -4928,7 +5118,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (C1), English (good)"
@@ -4954,7 +5144,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -4980,7 +5170,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "German and English (C1)"
@@ -5007,7 +5197,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "not stated (English posting)"
@@ -5034,7 +5224,7 @@
    ],
    "found": "2026-12-08T18:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English preferred (C1/C2)"
@@ -5060,7 +5250,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (German/French an advantage)"
@@ -5087,7 +5277,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (posting in German)"
@@ -5114,7 +5304,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "German (posting in German; not explicitly stated)"
@@ -5140,8 +5330,8 @@
     "environmental"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (implied; posting in German)"
@@ -5195,7 +5385,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-13 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-13 (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Swedish and English (good, spoken and written)"
@@ -5222,7 +5412,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-02 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-02 (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": false,
    "language": "English"
@@ -5250,7 +5440,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French and English (min. B2)"
@@ -5278,7 +5468,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-03-09 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-03-09 (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English (excellent written and spoken)"
@@ -5306,7 +5496,7 @@
    ],
    "found": "2026-12-08T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-31 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (proficient)"
@@ -5333,7 +5523,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
@@ -5359,8 +5549,8 @@
     "German required"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Workday posting live, posted 7 days ago (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted 7 days ago",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (good, written and spoken)"
@@ -5386,7 +5576,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5468,7 +5658,7 @@
    ],
    "found": "2026-12-08T19:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Spanish; English B2 minimum; French and/or German valued"
@@ -5494,7 +5684,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (both C1)"
@@ -5521,7 +5711,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Intermediate English (other languages not stated)"
@@ -5548,7 +5738,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on Sibelco Workday, apply enabled, posted 2026-11-27 (checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-11-27, Full time, canApply=True (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -5575,7 +5765,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Live on Sibelco Workday, apply enabled, posted 2026-11-27 (checked 2026-12-10)",
+   "statusNote": "Open. Workday API live, posted 2026-11-27, Full time, canApply=True (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -5602,7 +5792,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (fluent); German an advantage"
@@ -5630,7 +5820,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
@@ -5657,7 +5847,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English (fluent); Dutch an advantage"
@@ -5683,7 +5873,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "Swedish and English (both required)"
@@ -5710,7 +5900,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in Swedish; Swedish legislation knowledge required)"
@@ -5736,7 +5926,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English"
@@ -5763,7 +5953,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
@@ -5790,7 +5980,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English"
@@ -5844,10 +6034,37 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "Norwegian and English"
+  },
+  {
+   "id": "technip-energies-lead-hse-design-engineer-nanterre",
+   "title": "Lead HSE Design Engineer (F/M)",
+   "org": "Technip Energies",
+   "location": "Nanterre, France",
+   "type": "Process safety",
+   "role": "Lead the HSE design team on EPC projects: risk analysis, safety studies, safe design",
+   "requirements": "HSE design lead experience on EPC projects; HAZID/HAZOP/SIL/LOPA; years not stated in summary",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "HSE Design Department in the Chemical Process Engineering department at Technip Energies' Paris headquarters, reporting to the Process Safety Department Manager. Leads a team of HSE design engineers on a project (oil & gas, petrochemicals, energy transition, mining, pharma): preliminary risk analysis, HAZID/HAZOP/SIL/LOPA reviews, safety critical elements, hazardous area classification, passive fire protection; owns HSED schedule and budget and interfaces with client and other disciplines.",
+   "deadline": "2026-12-30",
+   "source": "Directory crawl → Technip Energies careers (Oracle)",
+   "url": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13903",
+   "tags": [
+    "EPC",
+    "HAZOP",
+    "SIL/LOPA",
+    "technical safety"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Req 13903 posted 2026-11-02, apply before 2026-12-30 (checked 2026-12-11)",
+   "seniority": "Lead",
+   "topFit": true,
+   "language": "English (posting in English)"
   },
   {
    "id": "technip-energies-lead-process-engineer-fertilizer-nanterre",
@@ -5872,7 +6089,7 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Oracle req 16691 posted 2026-12-10, external end date 2027-01-30 (checked 2026-12-10)",
+   "statusNote": "Open. Oracle req 16691 posted 2026-12-10, external end date 2027-01-30 (re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "not stated (posting in English; international environment)"
@@ -5899,7 +6116,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-31 (posting page live, re-checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "not stated"
@@ -5926,7 +6143,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French (C1-C2), English (B1-B2)"
@@ -5954,7 +6171,7 @@
    ],
    "found": "2026-12-09T19:45:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -5981,7 +6198,7 @@
    ],
    "found": "2026-12-07T08:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (good spoken and written)"
@@ -6008,7 +6225,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "French, English (fluent required)"
@@ -6062,7 +6279,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French"
@@ -6089,7 +6306,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-20 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-20 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -6117,7 +6334,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-04 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2027-01-04 (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": true,
    "language": "English (application in English)"
@@ -6145,7 +6362,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English (fluent); German a plus"
@@ -6173,7 +6390,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English and Dutch (fluent in both required)"
@@ -6201,7 +6418,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -6227,8 +6444,8 @@
     "Germany"
    ],
    "found": "2026-12-09T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Airbus Workday, apply enabled, reposted 2026-12-09 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Airbus Workday, apply enabled, reposted 2026-12-09",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (posting in German); good English"
@@ -6253,8 +6470,8 @@
     "manufacturing"
    ],
    "found": "2026-12-10T19:35:00Z",
-   "status": "open",
-   "statusNote": "Open. Workday posting live, posted ~2026-12-02, apply by 2027-01-02 (checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted ~2026-12-02, apply by 2027-01-02",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English and Polish"
@@ -6281,11 +6498,38 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2027-01-08 (re-checked 2026-12-10)",
+   "status": "check",
+   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice; apply by 2027-01-08",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (good)"
+  },
+  {
+   "id": "valmet-senior-lead-engineer-process-engineering-warsaw",
+   "title": "Senior Lead Engineer, Process Engineering",
+   "org": "Valmet",
+   "location": "Warsaw, Poland",
+   "type": "Process engineering",
+   "role": "Process technical expert for fluidized-bed boiler and gasification plant sales and deliveries",
+   "requirements": "Thermal/energy/chemical process degree; combustion and boiler process expertise; HAZOP; English",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Valmet Energy and Circularity unit delivering new power boilers, gasification plants and rebuilds; based in Warsaw or Gliwice. Duties include process calculations, equipment specifications, leading hazard and risk analyses, operator training and commissioning support. English working language on global projects; 20-40 travel days per year.",
+   "deadline": "2026-12-31",
+   "source": "Directory crawl → valmet.wd103.myworkdayjobs.com",
+   "url": "https://valmet.wd103.myworkdayjobs.com/External/job/Warsaw/Senior-Lead-Engineer--Process-Engineering_R60800",
+   "tags": [
+    "boilers",
+    "gasification",
+    "energy",
+    "HAZOP"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Workday posting live, posted 2026-12-10, apply by 2026-12-31 (checked 2026-12-11)",
+   "seniority": "Lead",
+   "topFit": true,
+   "language": "English (Polish, Finnish or German an advantage)"
   },
   {
    "id": "valneva-senior-occupational-health-safety-advisor-livingston",
@@ -6309,7 +6553,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -6337,7 +6581,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (good)"
@@ -6364,7 +6608,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "German and English (good to very good)"
@@ -6418,7 +6662,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German, good English"
@@ -6446,7 +6690,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French (posting in French; not explicitly stated)"
@@ -6473,7 +6717,7 @@
    ],
    "found": "2026-12-07T21:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English and Italian (both fluent)"
@@ -6499,7 +6743,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English"
@@ -6526,10 +6770,37 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (posting in German)"
+  },
+  {
+   "id": "webuild-aspp-health-safety-inspector-messina",
+   "title": "Health & Safety Prevention and Protection Officer (ASPP) / H&S Inspector",
+   "org": "Webuild (Eurolink consortium)",
+   "location": "Messina, Italy",
+   "type": "HSE / safety",
+   "role": "Site H&S inspections, audits, risk assessment (DVR) support for Messina Strait Bridge",
+   "requirements": "Technical degree; construction-site H&S experience; ISO 45001 lead auditor; years not stated",
+   "paid": "EUR 40,000-50,000 gross/year",
+   "duration": "not stated",
+   "details": "Eurolink, the Webuild-led consortium building the Strait of Messina Bridge, seeks H&S inspectors in the Prevention & Protection function for sites in Messina and Reggio Calabria. Duties: HS procedure roll-out, inspections and audits, support to the RSPP on the DVR, emergency/training/health surveillance and the QHSE system. Large infrastructure construction, not a process plant.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.webuildgroup.com",
+   "url": "https://jobs.webuildgroup.com/job/Messina-ASPP/1261534301/",
+   "tags": [
+    "ASPP",
+    "construction",
+    "ISO 45001",
+    "infrastructure"
+   ],
+   "found": "2026-12-11T07:17:14Z",
+   "status": "open",
+   "statusNote": "Open. Page live with Apply button, posted 2026-12-11 (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Italian"
   },
   {
    "id": "welsh-water-senior-health-safety-advisor-cardiff",
@@ -6553,7 +6824,7 @@
    ],
    "found": "2026-12-10T19:35:00Z",
    "status": "open",
-   "statusNote": "Open. Live with Apply button, dated 23 Nov 2026, req 9605 (checked 2026-12-10)",
+   "statusNote": "Open. Live with Apply button, dated 23 Nov 2026, req 9605 (re-checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -6580,7 +6851,7 @@
    ],
    "found": "2026-12-06T09:00:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-11 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-11 Deadline is today. (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
@@ -6607,7 +6878,7 @@
    ],
    "found": "2026-12-06T19:09:03Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-22 (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live; apply by 2026-12-22 (re-checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English"
@@ -6662,7 +6933,7 @@
    ],
    "found": "2026-12-09T09:30:00Z",
    "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (re-checked 2026-12-10)",
+   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "not stated (posting in English)"
