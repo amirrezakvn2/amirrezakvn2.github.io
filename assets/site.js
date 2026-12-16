@@ -9,9 +9,9 @@
   const header = document.createElement("header");
   header.className = "site-header";
   header.innerHTML = `
-    <a class="brand" href="./">${esc(SITE.name)}</a>
+    <a class="brand" href="home.html">${esc(SITE.name)}</a>
     <nav class="nav">
-      <a href="./#work" class="${page === "home" || page === "series" ? "is-active" : ""}">Work</a>
+      <a href="home.html#work" class="${page === "home" || page === "series" ? "is-active" : ""}">Work</a>
       <a href="about.html" class="${page === "about" ? "is-active" : ""}">About</a>
     </nav>`;
   document.body.prepend(header);
