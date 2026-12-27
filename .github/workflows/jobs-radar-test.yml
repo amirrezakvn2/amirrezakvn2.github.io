@@ -1,0 +1,67 @@
+# Rules-only test of the jobs radar (no AI). Fills jobs-radar-test/ only;
+# the real board in jobs-radar/ is not touched.
+name: Jobs radar rules-only test
+
+on:
+  schedule:
+    - cron: "37 3 * * *"   # daily, 04:37 Italian time (winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs-radar-test
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - mode: energy
+            scan: scan
+            out: jobs.json
+          - mode: proc
+            scan: scanproc
+            out: jobs-proc.json
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install tools
+        run: |
+          pip install requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
+          npm install -g playwright@1.49.1
+          npx -y playwright@1.49.1 install --with-deps chromium
+          echo "NODE_PATH=$(npm root -g)" >> "$GITHUB_ENV"
+
+      - name: Crawl the directory's jobs pages
+        working-directory: jobs-radar-test/tools
+        run: timeout 85m python radar_crawl.py ${{ matrix.scan }} ../data/directory.json ../data/pages.json "$RUNNER_TEMP/candidates.json"
+
+      - name: Check each posting with fixed rules
+        working-directory: jobs-radar-test/tools
+        run: python verify.py ${{ matrix.mode }} "$RUNNER_TEMP/candidates.json" ../${{ matrix.out }}
+
+      - name: Publish to the test page
+        run: |
+          git config user.name "jobs-radar-test bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs-radar-test/${{ matrix.out }}
+          git commit -m "jobs radar test: ${{ matrix.mode }} listings (rules only)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
