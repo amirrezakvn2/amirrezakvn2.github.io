@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:50:47+00:00",
+ "updated": "2026-12-27T18:23:10+00:00",
  "jobs": [
   {
    "id": "1komma5-gmbh-intern-project-coordination-heat-pumps-m-f-d-2027",
@@ -657,8 +657,8 @@
     "grid faults"
    ],
    "found": "2026-12-04T16:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 passed (checked 2026-12-12)."
   },
   {
    "id": "aegis-msca-dn-2027",
@@ -780,6 +780,95 @@
    "statusNote": "Closed: Workday posting now says the page doesn't exist (removed) (checked 2026-12-10)."
   },
   {
+   "id": "atr-internship-2027-ai-and-structural-in-service-repairs-2027",
+   "title": "ATR – Internship 2027 – AI and Structural In-Service Repairs",
+   "org": "ATR (Avions de Transport Régional GIE, Airbus/Leonardo joint venture)",
+   "location": "Blagnac, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "mech",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Assess and improve AI-assisted search of previous structural repair cases for in-service aircraft.",
+   "requirements": "Master's in mechanical/aeronautical engineering; aircraft structures knowledge; interest in AI; French or English.",
+   "paid": "not stated",
+   "duration": "6 months, starting early 2027",
+   "details": "Posting is bilingual French/English and asks for very good French or English plus good technical English. Open to students pursuing a Master's or equivalent in mechanical or aeronautical engineering; no nationality restriction stated. Fits an energy-engineering MSc student with ML interest through hands-on evaluation of AI/LLM retrieval tools in a mechanical-structures engineering context, though the domain is aerospace rather than energy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ag.wd3.myworkdayjobs.com",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---AI-and-structural-in--service-repairs_JR10450722",
+   "tags": [
+    "AI",
+    "aerospace structures",
+    "Toulouse",
+    "2027 start"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page live with Apply button (JR10450722, posted 30+ days ago): 'You are pursuing a Master's degree or equivalent in Mechanical or Aeronautical Engineering ... duration of the internship is 6 months.'"
+  },
+  {
+   "id": "atr-internship-automation-of-measurement-uncertainty-cal-2027",
+   "title": "ATR – Internship – Automation of Measurement Uncertainty Calculation for FTI Measurements",
+   "org": "ATR (Avions de Transport Régional GIE, Airbus/Leonardo joint venture)",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Build a Python/MATLAB tool automating measurement-uncertainty calculation and reporting for flight-test instrumentation.",
+   "requirements": "Master's-level engineering student in instrumentation/measurement/aerospace/data; Python; French and English.",
+   "paid": "not stated",
+   "duration": "6 months, starting early 2027",
+   "details": "Requires French and English. Open to students in the 2nd or 3rd year of an engineering degree (Master's level, Bac+4/Bac+5); no nationality restriction stated. Fits an energy-engineering MSc student through metrology, sensor-chain uncertainty analysis and Python-based data processing tooling, though it is not an ML or energy role.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ag.wd3.myworkdayjobs.com",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Cugnaux-AD---Francazal-Base-101/ATR---Internship---Automation-of-Measurement-Uncertainty-Calculation-for-FTI-Measurements_JR10454116",
+   "tags": [
+    "metrology",
+    "flight test",
+    "Python",
+    "uncertainty analysis"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page live with Apply button (JR10454116): 'Currently in the 2nd or 3rd year of an Engineering Degree (Master's level, Bac+4/Bac+5) ... Duration of 6 months.'"
+  },
+  {
+   "id": "aura-aero-flight-mechanics-engineer-m-f-internship-2027",
+   "title": "Flight Mechanics Engineer (M/F) - Internship",
+   "org": "AURA AERO",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Flight-mechanics simulation and flight-test analysis for the INTEGRAL and hybrid-electric ERA aircraft.",
+   "requirements": "Final-year Bac+5 aeronautics student; MATLAB-Simulink and Python; flight-dynamics knowledge.",
+   "paid": "Yes - stipend above the legal minimum, meal vouchers, 50% transport",
+   "duration": "6 months (end-of-studies internship), from April 2027 (flexible)",
+   "details": "Posting is in French; French proficiency is implied. Open to students in the final year of a Bac+5 (master's-level) aeronautics degree or equivalent; no nationality restriction stated. The internship covers physics-based modelling, simulation, model uncertainty and system identification on a hybrid-electric regional aircraft. This suits a mechanical/energy MSc student with interest in data-driven modelling, though the posting does not mention ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → aura-aero.com",
+   "url": "https://www.aura-aero.com/carriere-offres/ing%C3%A9nieur-m%C3%A9canique-du-vol-hf-stage",
+   "tags": [
+    "internship",
+    "flight mechanics",
+    "simulation",
+    "hybrid-electric",
+    "French"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live posting page 'Publiée le : 1 décembre 2026' with 'Postuler' button, checked 2026-12-11."
+  },
+  {
    "id": "aura-aero-intern-python-data-science-2027",
    "title": "Python / Data Science Developer – Internship (m/f)",
    "org": "AURA AERO",
@@ -806,8 +895,8 @@
     "Python"
    ],
    "found": "2026-12-08T02:00:00Z",
-   "status": "open",
-   "statusNote": "Open. AURA AERO posting live with 'Postuler' button: 6-month internship from February/March 2027 (checked 2026-12-09)"
+   "status": "closed",
+   "statusNote": "Closed: posting now returns 404 'Page not found' (removed) (checked 2026-12-11)"
   },
   {
    "id": "aura-aero-internship-aerothermal-engineer-2027",
@@ -837,6 +926,64 @@
    "found": "2026-12-07T13:45:00Z",
    "status": "open",
    "statusNote": "Open. AURA AERO posting live with 'Postuler' button: 6-month internship from February 2027 (checked 2026-12-09)"
+  },
+  {
+   "id": "aura-aero-mechanical-designer-internship-2027",
+   "title": "Mechanical Designer (M/F) - Internship",
+   "org": "AURA AERO",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Design ERA aircraft control surfaces and their manufacturing/assembly tooling in Onshape CAD.",
+   "requirements": "Mechanical/aeronautical design studies; Onshape, CATIA or SolidWorks; strength of materials; manufacturing processes.",
+   "paid": "Yes - stipend above the legal minimum, plus meal vouchers and 50% transport subsidy",
+   "duration": "5 months, from February 2027",
+   "details": "The posting is in French; language requirements are not stated. It is a 5-month end-of-studies internship (stage de fin d'études) open to students in higher education in mechanical and/or aeronautical design (Bac+2, licence or engineering programme). The work covers CAD design of control surfaces, tooling definition and part definition files for the ERA low-carbon regional aircraft, working with manufacturing partners. It is a good fit for an energy-engineering MSc student who wants hands-on mechanical design experience in decarbonised aviation, but it has no ML component.",
+   "deadline": "not stated",
+   "source": "Directory crawl → aura-aero.com",
+   "url": "https://www.aura-aero.com/carriere-offres/concepteur-m%C3%A9canique-hf-stage",
+   "tags": [
+    "mechanical design",
+    "CAD",
+    "aerospace",
+    "decarbonised aviation"
+   ],
+   "found": "2026-12-12T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 1 December 2026 on the AURA AERO careers page, with an active 'Postuler' (apply) button; the internship starts February 2027."
+  },
+  {
+   "id": "aura-aero-mechanical-engineer-intern-2027",
+   "title": "Mechanical Engineer (M/F) – Internship",
+   "org": "AURA AERO",
+   "location": "Cugnaux, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Sizing sandwich composite aircraft structures; preparing, running and reporting mechanical tests.",
+   "requirements": "Master's-level (Bac+5) aeronautics studies, specialising in materials and/or structural analysis.",
+   "paid": "Yes – stipend above the French legal minimum, plus meal vouchers and 50% transport costs",
+   "duration": "6 months, starting February 2027",
+   "details": "Posting is in French; working-language requirement not stated. Open to students preparing a Bac+5 (master's-level) degree, with the Stress and Materials & Processes team at a low-carbon aircraft maker. Relevant for the mechanical side of an energy-engineering MSc (structural sizing, linking calculations to test results), but it has no ML component.",
+   "deadline": "not stated",
+   "source": "Directory crawl → aura-aero.com",
+   "url": "https://www.aura-aero.com/carriere-offres/ing%C3%A9nieur-m%C3%A9canique-hf-stage",
+   "tags": [
+    "structural analysis",
+    "composites",
+    "mechanical testing",
+    "aerospace"
+   ],
+   "found": "2026-12-12T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Published 1 Dec 2026 and currently listed on AURA AERO's careers page."
   },
   {
    "id": "avio-structural-optimization-intern-2027",
@@ -1049,6 +1196,66 @@
    "statusNote": "Open. Cambridge page: closing date 31 Dec 2026 (checked 2026-12-07)."
   },
   {
+   "id": "carrier-transicold-intern-engineering-series-optimisation-2027",
+   "title": "Engineering Internship – Series Product Optimisation",
+   "org": "Carrier Transicold Industries (Carrier Global, parent of Viessmann Climate Solutions)",
+   "location": "Franqueville-Saint-Pierre, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Cost-reduction optimisation of series transport-refrigeration units, incl. electrical harness redesign and change rollout.",
+   "requirements": "Final-year engineering student (general, industrial, mechanical, electrical); fluent English; MS Office.",
+   "paid": "Yes – €8,040–€20,000 per year (stated range)",
+   "duration": "6 months, desired start January 2027",
+   "details": "Posting is in French; fluent English required, French working environment implied but French level not stated. Open to students at the end of an engineering cycle (master's level) in general, industrial, mechanical or electrical engineering. Mechanical/product-engineering role in refrigeration hardware with no ML or energy-systems component stated; found via the Carrier jobs portal that hosts all Viessmann Climate Solutions vacancies, where no university-level Viessmann internship or working-student posting was listed.",
+   "deadline": "not stated",
+   "source": "Directory crawl → jobs.carrier.com",
+   "url": "https://jobs.carrier.com/en/job/franqueville-saint-pierre/stage-ingenierie-optimisation-des-produits-series/29289/103513401616",
+   "tags": [
+    "mechanical engineering",
+    "refrigeration",
+    "cost optimisation",
+    "internship",
+    "France"
+   ],
+   "found": "2026-12-12T02:40:00Z",
+   "status": "open",
+   "statusNote": "Open. Job ID 30222767, posted 19 Nov 2026 with active Apply button; listed in jobs.carrier.com sitemap updated 2026-12-11."
+  },
+  {
+   "id": "clariant-working-student-data-science-chemical-engineering-m-2027",
+   "title": "Working Student – Data Science / Chemical Engineering (m/f/d)",
+   "org": "Clariant (Navigance, corporate start-up of Clariant)",
+   "location": "Munich, Germany",
+   "type": "Working student",
+   "cats": [
+    "ml",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Python data integration and data-driven modelling of industrial IoT data from chemical plants.",
+   "requirements": "Ongoing Master's (≥1 year left); strong Python; pandas/scikit-learn/tensorflow; process-engineering background; fluent English.",
+   "paid": "Yes (competitive pay stated)",
+   "duration": "Ongoing working-student role, 15+ hours/week; end date not stated",
+   "details": "Working language is English (fluent English required); hybrid work model in Munich. Requires a Bachelor's degree and ongoing Master's studies with at least one year remaining; no nationality restriction stated. Strong fit for an energy-engineering MSc student interested in ML: it combines process/thermodynamic understanding of production plants with statistical analysis and ML modelling of real plant data aimed at performance and sustainability.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.clariant.com",
+   "url": "https://careers.clariant.com/job/M%C3%BCnchen-Working-Student-Data-Science-Chemical-Engineering-%28mfd%29-Bava/1465091633/",
+   "tags": [
+    "data science",
+    "process engineering",
+    "industrial IoT",
+    "Python",
+    "hybrid"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Clariant careers page live, Job ID 42136, datePosted 2026-12-10: 'Bachelor's degree and ongoing Master's studies with at least one year left. Availability of 15+ hours per week.'"
+  },
+  {
    "id": "clarios-intern-ai-digital-transformation-2026",
    "title": "Intern (m/f/d) in AI & Digital Transformation",
    "org": "Clarios Germany GmbH & Co. KG",
@@ -1076,6 +1283,36 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. Page live with 'Apply Now' button, no deadline given (checked 2026-12-06)"
+  },
+  {
+   "id": "cls-internship-denoising-ocean-currents-with-deep-learning-m-2027",
+   "title": "Internship - Denoising Ocean Currents with Deep Learning (M/F)",
+   "org": "CLS (Collecte Localisation Satellites)",
+   "location": "Ramonville-Saint-Agne, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Evaluate and improve deep-learning methods to denoise satellite-derived mean dynamic topography and currents.",
+   "requirements": "Final-year engineering/Master 2 student; strong Python, PyTorch or TensorFlow, neural-network experience.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Posting is in French; good written and spoken English is required, no nationality restriction stated. Open to final-year engineering-school or Master 2 students in AI, data science, applied maths, computer science, physics, oceanography or related fields, in collaboration with the University of Bristol and Université de Toulon. It is a hands-on deep-learning research internship (Python, SLURM, xarray) on Earth-observation data, a good fit for an energy-engineering MSc student who wants practical neural-network experience on physical geophysical fields, although the application domain is oceanography rather than energy.",
+   "deadline": "not stated",
+   "source": "Directory crawl → cls.fr",
+   "url": "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=226077",
+   "tags": [
+    "deep learning",
+    "denoising",
+    "satellite data",
+    "oceanography",
+    "Python"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. CLS careers page lists 'Stage - Débruitage des courants océaniques par deep learning', Ramonville-Saint-Agne, dated 23.10.2026, with a 'Postuler' button."
   },
   {
    "id": "cnrs-at-institut-pho-cnrs-internship-in-situ-optoelectronic-charac-2027",
@@ -1106,6 +1343,36 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
    "statusNote": "Open. Posted 18/11/2026 and listed on IPVF recruitment page; apply by email to contacts given (checked 2026-12-07)."
+  },
+  {
+   "id": "cranfield-phd-liquid-hydrogen-mechanical-testing-2027",
+   "title": "Fully funded PhD: Developing a standardised methodology for mechanical testing of metallic materials in liquid hydrogen",
+   "org": "Cranfield University (EPSRC CDT in Net Zero Aviation, sponsored by Rolls-Royce plc)",
+   "location": "Cranfield, United Kingdom",
+   "type": "PhD",
+   "cats": [
+    "mech",
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Experimental mechanical testing and characterisation of metals in liquid hydrogen for zero-emission aircraft.",
+   "requirements": "First or second class UK honours degree or equivalent in engineering, materials or physical sciences.",
+   "paid": "Yes – fully funded; £25,183 tax-free annual stipend plus conference, training and placement funding",
+   "duration": "4 years full-time (start 27 Sep 2027)",
+   "details": "Posting is in English. Eligibility is listed as UK and rest of world: the studentship is open to Home and Overseas fee-status students, but only a limited number of studentships can go to Overseas fee-status applicants. Includes at least 3 months of funded industrial placement with Rolls-Royce. Fits an energy-engineering MSc student through its focus on hydrogen as a decarbonised fuel and on mechanical reliability and qualification, though it is experimental rather than ML-focused.",
+   "deadline": "2027-02-10",
+   "source": "Directory crawl → cranfield.ac.uk",
+   "url": "https://www.cranfield.ac.uk/research/phd/developing-standardised-methodology-for-mechanical-testing-of-metallic-materials-in-liquid-hydrogen",
+   "tags": [
+    "hydrogen",
+    "materials testing",
+    "aerospace",
+    "funded PhD"
+   ],
+   "found": "2026-12-12T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Page shows application deadline 10 Feb 2027 and an active Apply now link; it notes the post may be filled before the closing date."
   },
   {
    "id": "dtu-corfat-phase-field-corrosion-fatigue-phd-2027",
@@ -1381,6 +1648,37 @@
    "statusNote": "Open. Listed on ECW's vacancies page with 'Solliciteer direct'; notes advanced stage with candidates but still accepting applications (checked 2026-12-08)"
   },
   {
+   "id": "edf-ai-diagnostic-maintenance-nuclear-intern-2027",
+   "title": "Internship in AI Applied to Diagnostics and Maintenance of Nuclear Equipment (F/M)",
+   "org": "EDF (UNIE – Nuclear Operations Engineering Unit)",
+   "location": "Saint-Denis, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Develop AI methodology turning monitoring alarms and feedback records into equipment diagnostics, with a visualisation interface.",
+   "requirements": "Bac+3 minimum in CS/AI/data science; Python, Java, SQL; ML; English B1.",
+   "paid": "Yes – €951 to €1,710 gross per month",
+   "duration": "not stated",
+   "details": "Posting is in French; a minimum English level of B1 is requested. Open to students at Bac+3 level or above in computer science, AI, data science or software development, with interest in industrial systems, equipment monitoring and predictive maintenance. The goal is to improve anomaly detection on nuclear power plant equipment and move towards diagnosis and remaining-life prognosis, which fits an energy-engineering MSc student with ML interest working on predictive maintenance and condition monitoring.",
+   "deadline": "not stated",
+   "source": "LinkedIn search → edf.fr (EDF Recrute)",
+   "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-188942",
+   "tags": [
+    "predictive maintenance",
+    "condition monitoring",
+    "anomaly detection",
+    "nuclear",
+    "AI"
+   ],
+   "found": "2026-12-12T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live on EDF Recrute (ref. 2026-188942), posted 08/12/2026, 'Je postule' apply button present, checked 2026-12-12."
+  },
+  {
    "id": "edf-ps-intern-asset-management-wind-north-2027",
    "title": "Internship - Asset Management Officer, Wind North (F/M)",
    "org": "EDF power solutions",
@@ -1407,8 +1705,8 @@
     "performance analysis"
    ],
    "found": "2026-12-08T13:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Posted 19 Nov 2026, 'Je postule' button live, start Jan/Feb 2027 (checked 2026-12-08)."
+   "status": "closed",
+   "statusNote": "Closed: EDF page returns 404 'Cette offre n'est plus disponible' (checked 2026-12-12)."
   },
   {
    "id": "edf-stage-fm-renew-forecast",
@@ -1817,7 +2115,7 @@
    "paid": "Funded (ETH doctoral salary)",
    "duration": "PhD (~4 yrs)",
    "details": "One to two open doctoral positions in the Mechanical and Process Engineering department; topics include transfer learning, design for robotic manufacturing and engineering benchmarks. Zoom interviews in the weeks of 25 Jan and 1 Feb 2027, with decisions before 1 March, so apply by mid-January. Good bridge between a mechanical background and ML.",
-   "deadline": "not stated",
+   "deadline": "2027-01-15",
    "source": "ETH Zurich job portal",
    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_AUmT7tc75KfdQZK3sA",
    "tags": [
@@ -1827,7 +2125,7 @@
    ],
    "found": "2026-12-04T16:30:00Z",
    "status": "open",
-   "statusNote": "Open. No fixed deadline; interviews late Jan 2027, so apply by mid-January (checked on the employer's own job page, 4 Dec 2026)"
+   "statusNote": "Open. ETH page live; best consideration if submitted by 2027-01-15 (checked 2026-12-12)."
   },
   {
    "id": "eth-loco-dc-phd",
@@ -1977,6 +2275,66 @@
    "found": "2026-12-07T01:45:00Z",
    "status": "closed",
    "statusNote": "Closed: EWE page now says 'Diese Stelle ist leider nicht mehr verfügbar' (no longer available) (checked 2026-12-08)."
+  },
+  {
+   "id": "flying-whales-internship-validation-of-control-laws-on-avion-2027",
+   "title": "Internship - Validation of Control Laws on Avionics Test Bench (M/F)",
+   "org": "Flying Whales",
+   "location": "Suresnes, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Integrate airship avionics control laws (Simulink model) on a test bench and run tests.",
+   "requirements": "Final-year engineering student (electrical/general); Matlab/Simulink, Python; CAN/ARINC/RS232 a plus.",
+   "paid": "not stated",
+   "duration": "6 months (start April 2027)",
+   "details": "Posting is in French and asks for professional-level English; no nationality restriction stated. It targets students in their final year of an engineering school (electrical or general engineering), which is master's level in France. The work on control-model integration, test-bench databases and test campaigns for a cargo airship suits a mechanical/energy-engineering MSc student interested in control systems and simulation; ML is not part of the role.",
+   "deadline": "not stated",
+   "source": "Directory crawl → flying-whales.com",
+   "url": "https://www.flying-whales.com/job/stagiaire-validation-lois-de-controle-sur-banc-avionique-h-f/",
+   "tags": [
+    "control systems",
+    "Simulink",
+    "test bench",
+    "aerospace"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Flying Whales job page live and linked from the 'Our job offers' list: 'Contrat : Stage 6 mois, Lieu : Suresnes (92), Disponibilité : Avril 2027'."
+  },
+  {
+   "id": "framatome-internship-modelling-the-nominal-behaviour-of-sens-2027",
+   "title": "Internship - Modelling the nominal behaviour of sensors for predictive maintenance (F/M)",
+   "org": "Framatome (EDF group)",
+   "location": "Lyon, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Build nominal-behaviour models of nuclear I&C sensors for health and remaining-life estimation.",
+   "requirements": "Final-year engineering/MSc student; data science, EE, instrumentation or control; Python/R; signal processing.",
+   "paid": "Yes: EUR 12,600-17,400 gross per year",
+   "duration": "not stated",
+   "details": "The posting is in French; no language requirement is stated, and no nationality restriction is stated. It is open to final-year engineering-school students or equivalent university students (BAC+4/+5) specialising in data science, electrical engineering, instrumentation or control. The work uses design, qualification and operating data plus lab tests to model sensor behaviour for predictive maintenance in nuclear instrumentation, and may lead to a CIFRE PhD from October 2027. That makes it a good fit for an energy-engineering MSc student interested in ML for condition monitoring.",
+   "deadline": "not stated",
+   "source": "Job board search → edf.fr",
+   "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28435",
+   "tags": [
+    "predictive maintenance",
+    "sensor modelling",
+    "nuclear I&C",
+    "Python",
+    "CIFRE pathway"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Live EDF recrute page shows 'Mise en ligne le 08/12/2026' with an active 'Je postule' button."
   },
   {
    "id": "fusion-cdt-phd-fusion-power-2027",
@@ -2486,6 +2844,35 @@
    "statusNote": "Open. HoSt page live with apply button; page lists several thermal-gasification internships and graduation assignments, applicants pick one. No deadline stated (checked 2026-12-09)"
   },
   {
+   "id": "hutchinson-composite-mechanical-ndt-intern-2027",
+   "title": "Internship – Study of mechanical behaviour and non-destructive testing of composite parts (M/F)",
+   "org": "Hutchinson SA (Research & Innovation Centre)",
+   "location": "Châlette-sur-Loing, France",
+   "type": "Internship",
+   "cats": [
+    "mech",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Planning, running and analysing mechanical tests and NDT on aerospace composite parts.",
+   "requirements": "Engineering or master's student in materials science or mechanics; composite testing and NDT skills.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Posting is in French; working-language requirement not stated. Open to students in engineering school or a master's programme, working full-time in the Mechanical Characterisation and Testing lab. Gives an energy-engineering MSc student hands-on mechanical testing and NDT experience, which links to condition-monitoring ideas, but it has no explicit ML or energy-systems content.",
+   "deadline": "not stated",
+   "source": "Directory crawl → fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com",
+   "url": "https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/fr/sites/CX_1007/job/9235",
+   "tags": [
+    "composites",
+    "non-destructive testing",
+    "mechanical testing",
+    "aerospace"
+   ],
+   "found": "2026-12-12T02:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Requisition 9235 was posted on 11 Dec 2026 and is live on Hutchinson's Oracle careers site."
+  },
+  {
    "id": "hutchinson-internship-battery-cooling-design-2027",
    "title": "Internship - Mechanical Design and Integration of Battery Cooling Systems (M/F)",
    "org": "Hutchinson SA",
@@ -2541,8 +2928,8 @@
     "France"
    ],
    "found": "2026-12-07T13:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Published 26/11/2026, 'Postuler maintenant' button live (checked 2026-12-07)"
+   "status": "closed",
+   "statusNote": "Closed: posting says 'Cet emploi n'est plus disponible' (checked 2026-12-12)."
   },
   {
    "id": "iberdrola-alumni-practicas-2027",
@@ -2905,8 +3292,8 @@
     "clean room"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting live on IPVF recruitment page (dated 23/10/2026), start March 2027, no deadline stated (checked 2026-12-06)"
+   "status": "closed",
+   "statusNote": "Closed: IPVF posting now returns 404 (removed) (checked 2026-12-11)"
   },
   {
    "id": "ipvf-polytechnique-internship-perovskite-degradation-ml-2027",
@@ -3015,7 +3402,7 @@
    "paid": "Paid (EUR 63,600–73,200 gross per year)",
    "duration": "Up to 4 years, start as soon as possible",
    "details": "English-speaking group; good German or willingness to learn it is expected because of teaching duties. Research combines operational data, simulation models and expert knowledge for automated model discovery, reliability assessment and decision support in EU projects ONE4ALL and DMaaST. Strong digital-twin/reliability fit, but the profile asks for a computer-science-oriented master's, so an engineering applicant must show strong programming and maths.",
-   "deadline": "not stated",
+   "deadline": "2027-01-03",
    "source": "Web search → KIT jobs portal",
    "url": "https://jobs.pse.kit.edu/en/jobs/171023/phd-position-in-data-driven-simulation-and-digital-twins",
    "tags": [
@@ -3026,7 +3413,7 @@
    ],
    "found": "2026-12-08T00:00:00Z",
    "status": "open",
-   "statusNote": "Open. KIT job page live, start 'as soon as possible', no closing date stated (checked 2026-12-08)"
+   "statusNote": "Open. KIT page live; text says 'Application up to: 2027-01-03' (metadata says 2026-12-13) (checked 2026-12-12)."
   },
   {
    "id": "kit-gradexcpro-funded-doctoral-energy-2027",
@@ -3280,7 +3667,7 @@
    "paid": "Yes (salary not stated)",
    "duration": "Permanent role within Graduate Development Programme (programme length not stated)",
    "details": "English-language graduate programme in the UK in Laing O'Rourke's AI, Data & Analytics team, with use cases such as crane usage visibility and manufacturing throughput. Listed degree subjects are CS, maths, AI/data science, software engineering and robotics/electrical engineering, so a mechanical/energy background would need strong ML evidence. Fits the ML interest in an engineering/construction context; applications may close early.",
-   "deadline": "2027-03-04",
+   "deadline": "2027-03-11",
    "source": "Directory crawl → careers.laingorourke.com",
    "url": "https://careers.laingorourke.com/jobs/2027-ai-engineering-graduate-dartford-united-kingdom",
    "tags": [
@@ -3291,7 +3678,7 @@
    ],
    "found": "2026-12-07T01:45:00Z",
    "status": "open",
-   "statusNote": "Open. Posted 2026-11-30, 'Apply now' live; validThrough 2027-03-04 in posting metadata, may close early (checked 2026-12-07)."
+   "statusNote": "Open. Apply live; posting metadata now ends 2027-03-11; may close early (checked 2026-12-12)."
   },
   {
    "id": "lboro-offshore-wind-maintenance-life-extension-phd-2027",
@@ -3801,8 +4188,8 @@
     "graduate 2027"
    ],
    "found": "2026-12-08T00:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Live on Mott MacDonald careers with 'Apply now'; TargetJobs shows apply-by 31/12/2026, may close earlier (checked 2026-12-08)"
+   "status": "closed",
+   "statusNote": "Closed: page says 'Sorry, this position has been filled' (checked 2026-12-12)."
   },
   {
    "id": "mvv-working-student-climate-protection-and-heat-solutions-m-2027",
@@ -3923,6 +4310,37 @@
    "found": "2026-12-08T14:30:00Z",
    "status": "open",
    "statusNote": "Open. Workday R0001581 marked Open with Apply button (checked 2026-12-09)"
+  },
+  {
+   "id": "national-energy-system-operator-graduate-power-system-engine-2027",
+   "title": "Graduate: Power System Engineer",
+   "org": "National Energy System Operator (NESO)",
+   "location": "Warwick / Wokingham, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "energy",
+    "renew",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "18-month programme of three rotations: power system analysis, network modelling and grid balancing.",
+   "requirements": "Minimum 2:2 in electrical, electronic or mechanical engineering, physics or maths; programming interest.",
+   "paid": "Yes: GBP 35,000 + GBP 2,000 welcome payment + performance bonus",
+   "duration": "18 months",
+   "details": "The posting is in English. It asks for a minimum 2:2 degree in electrical, electronic or mechanical engineering, physics or maths, plus programming skills or an interest in data-driven analysis; a UK driving licence is desirable. Visa sponsorship and right-to-work rules are not stated. The NESO page gives a September 2027 start, while the downloadable job description still says September 2026. The work covers power system studies, renewables integration, and modelling of BESS, offshore wind, HVDC and hydrogen, which suits an energy-engineering MSc graduate; ML is not a focus.",
+   "deadline": "not stated",
+   "source": "Job board search → neso.energy",
+   "url": "https://www.neso.energy/careers/early-careers-neso",
+   "tags": [
+    "power systems",
+    "graduate scheme",
+    "grid",
+    "renewables integration",
+    "UK"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. NESO early careers page lists Graduate Power System Engineer (Sept 2027 start) with live 'Apply Now' link; JD says closing date 'ongoing'."
   },
   {
    "id": "nationalgas-design-coordinator-engineering-graduate-2027",
@@ -4126,6 +4544,35 @@
    "found": "2026-12-06T13:30:00Z",
    "status": "open",
    "statusNote": "Open. SmartRecruiters page live: closing date 4 Jan 2027, start about 16 Aug 2027 (checked 2026-12-09)"
+  },
+  {
+   "id": "navantia-uk-graduate-production-engineer-2027",
+   "title": "Graduate Production Engineer",
+   "org": "Navantia UK (Harland & Wolff)",
+   "location": "Methil, United Kingdom",
+   "type": "Graduate programme",
+   "cats": [
+    "mech",
+    "grad"
+   ],
+   "mlFit": false,
+   "role": "Entry-level shipyard production engineering: 3D models, drawings, build strategies, production methods.",
+   "requirements": "Degree in naval architecture, mechanical, industrial or manufacturing engineering; CAD familiarity.",
+   "paid": "Yes - competitive salary, company pension, 249 hours holiday",
+   "duration": "Full-time permanent graduate role; start approx. 2027-08-16",
+   "details": "Posting is in English. All candidates must complete BPSS security clearance during onboarding; no other nationality restriction is stated. Assessment centres run 18-29 January 2027. This is a mechanical and production-engineering graduate entry in a yard that also serves offshore energy, with mentoring and training, but it has no ML focus.",
+   "deadline": "2027-01-04",
+   "source": "Directory crawl → jobs.smartrecruiters.com",
+   "url": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000164794909-graduate-production-engineer",
+   "tags": [
+    "graduate",
+    "mechanical engineering",
+    "shipbuilding",
+    "offshore energy"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. SmartRecruiters API: active=True, released 2026-12-02, 'Closing date - 4/1/27' (UK date format)."
   },
   {
    "id": "navantia-uk-graduate-structural-engineer-2027",
@@ -4416,8 +4863,8 @@
     "energy modelling"
    ],
    "found": "2026-12-05T10:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Jobbnorge ad live with 'Apply for this job'; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 passed (checked 2026-12-12)."
   },
   {
    "id": "ntnu-hynoise-dns-combustion-noise-phd-2027",
@@ -4949,8 +5396,8 @@
     "UK"
    ],
    "found": "2026-12-05T17:45:00Z",
-   "status": "open",
-   "statusNote": "Open. Posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 passed (checked 2026-12-12)."
   },
   {
    "id": "repsol-talent-energy-2027",
@@ -4968,7 +5415,7 @@
    "paid": "Paid · €500–1,100/month",
    "duration": "6 months (extendable)",
    "details": "Hybrid and full-time, starting in the first half of 2027. You need a university internship agreement, so current enrolment is required. The posting is in Spanish, so Spanish is likely expected. The pay range and the 2026-12-31 deadline for the general programme come from becas.com.",
-   "deadline": "2027-06-30",
+   "deadline": "2027-03-31",
    "source": "Repsol / Climatebase",
    "url": "https://www.repsol.com/en/careers/internships-and-graduate-programs/talent-energy-program/index.cshtml",
    "tags": [
@@ -4979,7 +5426,7 @@
    ],
    "found": "2026-12-04T12:35:00Z",
    "status": "open",
-   "statusNote": "Open. Repsol Workday posting 'Prácticas Talent Energy 2027 - Primer Semestre' (84151, Madrid) live; end date 30 Jun 2027 (checked 2026-12-09)"
+   "statusNote": "Open. Workday posting retitled 'Febrero/Marzo 2027', end date 2027-03-31 (checked 2026-12-12)."
   },
   {
    "id": "res-graduate-intake-2027",
@@ -5041,6 +5488,35 @@
    "found": "2026-12-10T02:00:00Z",
    "status": "open",
    "statusNote": "Open. Greenhouse posting live with application form (checked 2026-12-10)"
+  },
+  {
+   "id": "rocket-factory-augsburg-ag-intern-m-f-d-electrical-engineeri-2027",
+   "title": "Intern (m/f/d) Electrical Engineering Launch",
+   "org": "Rocket Factory Augsburg AG",
+   "location": "Augsburg, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Design and calculate electrical power systems and ground support systems for the launch pad.",
+   "requirements": "Enrolled in master's/bachelor's in Electrical Engineering or equivalent; switchgear, VFD, PLC, WSCAD.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "All day-to-day work is in English and applications must be in English; no nationality restriction stated. Open to students enrolled in a master's or bachelor's degree in Electrical Engineering or equivalent. The role covers power-system calculations, power and control circuit drawings and electrical cabinet testing for launch infrastructure, which suits an energy-engineering MSc student with an electrical/power-systems focus; there is no ML component.",
+   "deadline": "not stated",
+   "source": "Directory crawl → job-boards.eu.greenhouse.io",
+   "url": "https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4830827101",
+   "tags": [
+    "power systems",
+    "electrical design",
+    "space",
+    "ground support equipment"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Greenhouse job board API returns the live posting, last updated 2026-12-07, location Augsburg, Bavaria, Germany."
   },
   {
    "id": "rte-pfe-internship-control-command-engineer-2027",
@@ -5219,8 +5695,8 @@
     "UK"
    ],
    "found": "2026-12-03T21:00:00Z",
-   "status": "check",
-   "statusNote": "scottishpower.com still returns 403 to direct checks; search results of ScottishPower's graduate search show engineering graduate roles closing 03/01/2027 (checked 2026-12-10). Confirm on the site before applying."
+   "status": "open",
+   "statusNote": "Open. Site returns 403 to direct fetch; ScottishPower careers page and Gradcracker (via search) give closing date 2027-01-03 (checked 2026-12-12)."
   },
   {
    "id": "sefe-global-graduate-programme-2027",
@@ -5643,6 +6119,96 @@
    "statusNote": "Open. Oracle page live, apply before 31 Jan 2027 (checked 2026-12-07)."
   },
   {
+   "id": "technip-energies-internship-artificial-intelligence-in-the-e-2027",
+   "title": "Internship - Artificial Intelligence in the Enterprise (F/M)",
+   "org": "Technip Energies",
+   "location": "Villeurbanne, France",
+   "type": "Internship",
+   "cats": [
+    "ml",
+    "energy",
+    "intern"
+   ],
+   "mlFit": true,
+   "role": "Develop and integrate a generative-AI business copilot supporting technical engineering studies.",
+   "requirements": "Curiosity, proactivity, synthesis skills; interest in the GC engineering discipline.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Posting is in French (Lyon Eastwood site), so French is likely needed; education level and eligibility are not stated. The intern would connect generative AI (including M365 Copilot) to company procedures, standards and tools, benchmark use cases, and deliver a working demonstrator. Fits an energy-engineering MSc student interested in ML through applying AI inside an energy engineering company (LNG, hydrogen, CO2 management). Oracle listing shows the posting ending 2027-01-30, but no application deadline is stated.",
+   "deadline": "2027-01-30",
+   "source": "Directory crawl → hcxg.fa.em2.oraclecloud.com",
+   "url": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16673",
+   "tags": [
+    "generative AI",
+    "copilot",
+    "engineering studies",
+    "internship"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 2026-12-09, apply before 2027-01-30 (checked 2026-12-12)."
+  },
+  {
+   "id": "tecnicas-reunidas-graduate-digital-transformation-2027",
+   "title": "Graduate Digital Transformation",
+   "org": "Técnicas Reunidas",
+   "location": "Madrid, Spain",
+   "type": "Graduate programme",
+   "cats": [
+    "ml",
+    "energy",
+    "grad"
+   ],
+   "mlFit": true,
+   "role": "Build data pipelines, train and evaluate models, and digitalise engineering projects.",
+   "requirements": "Recent engineering/energy/data-science graduate or master's; English C1; strong Power BI; LLM use.",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Posting is in Spanish and requires C1 English. It is open to recent graduates or recent master's graduates in industrial, chemical, electrical, energy or computer engineering, maths/physics/AI, data science or statistics; no prior experience required and no nationality restriction stated. It is a graduate-entry position, not a formal rotation programme. The ATS gives the locality as 'Es Calo des Moro' with region code MD, and other TR postings use MD for Madrid. It fits an energy-engineering MSc graduate interested in ML: the work covers model training and evaluation, data pipelines and digital twins for engineering projects at an energy EPC contractor.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.tecnicasreunidas.es",
+   "url": "https://careers.tecnicasreunidas.es/job/Es-Calo-des-Moro-Graduate-Digital-Transformation-MD/1460906733/",
+   "tags": [
+    "graduate",
+    "machine learning",
+    "digital twin",
+    "data pipelines",
+    "Spain"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. SuccessFactors posting live, datePosted 2026-11-26, listed among 110 current openings (found via the Internship Program page's careers portal)."
+  },
+  {
+   "id": "tesat-spacecom-gmbh-co-kg-internship-in-power-supply-develop-2027",
+   "title": "Internship in Power Supply Development for Space Applications (d/m/f)",
+   "org": "Tesat-Spacecom GmbH & Co. KG (Airbus)",
+   "location": "Stuttgart area, Germany",
+   "type": "Internship",
+   "cats": [
+    "energy",
+    "intern"
+   ],
+   "mlFit": false,
+   "role": "Power-supply and DC/DC converter development: simulation tools, Python test extensions, power-electronics hardware.",
+   "requirements": "Enrolled in electrical engineering/power electronics or similar; control basics; very good German and English.",
+   "paid": "Yes (attractive internship pay stated)",
+   "duration": "not stated",
+   "details": "Posting is in German and requires very good German and English, written and spoken. Open to enrolled students in electrical engineering, power electronics, communications engineering or comparable fields; no nationality restriction stated; 35-hour week with flexible hours. Relevant to an energy-engineering MSc student through power conversion and power-electronics work, with some Python test-automation scope but no explicit ML.",
+   "deadline": "not stated",
+   "source": "Directory crawl → ag.wd3.myworkdayjobs.com",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-im-Bereich--Power-Supply-Entwicklung-fr-Raumfahrtanwendungen---d-m-w-_JR10448238-1",
+   "tags": [
+    "power electronics",
+    "DC/DC converters",
+    "space",
+    "German required"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. Workday page live with Apply button (JR10448238, company Tesat-Spacecom): 'Immatrikulierter Student in den Fachrichtungen Elektrotechnik, Leistungselektronik ... Attraktive Praktikumsvergütung.'"
+  },
+  {
    "id": "thyssenkrupp-intern-working-student-data-engineer-microsoft-2027",
    "title": "Intern / Working Student Data Engineer – Microsoft Fabric & AI (all genders welcome)",
    "org": "thyssenkrupp nucera AG & Co. KGaA",
@@ -5971,8 +6537,8 @@
     "heat transfer"
    ],
    "found": "2026-12-04T16:30:00Z",
-   "status": "open",
-   "statusNote": "Open. TU/e posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 passed (checked 2026-12-12)."
   },
   {
    "id": "tue-electrified-dmr-reactors-phd-2027",
@@ -6001,8 +6567,8 @@
     "reactors"
    ],
    "found": "2026-12-05T14:20:00Z",
-   "status": "open",
-   "statusNote": "Open. TU/e posting live; deadline is today, 11 Dec 2026 (checked 2026-12-11)."
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 passed (checked 2026-12-12)."
   },
   {
    "id": "tue-engd-probabilistic-ai-renewable-energy-2027",
@@ -6212,6 +6778,67 @@
    "found": "2026-12-08T14:30:00Z",
    "status": "open",
    "statusNote": "Open. Published 2026-11-12, applications by 23 December 2026, 'Apply for position' link live (checked 2026-12-08)"
+  },
+  {
+   "id": "uppsala-university-phd-student-in-integrated-energy-systems-2027",
+   "title": "PhD student in integrated energy systems for electrified transport",
+   "org": "Uppsala University (Department of Electrical Engineering, Division of Electricity)",
+   "location": "Uppsala, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "renew",
+    "ml",
+    "phd"
+   ],
+   "mlFit": true,
+   "role": "Model electric fleets, charging, renewables and storage; develop smart charging/V2X optimisation and energy management.",
+   "requirements": "Master's in electrical engineering, energy systems or related; optimisation; MATLAB/Python.",
+   "paid": "Yes - employed doctoral position (salary not stated)",
+   "duration": "48 months, full-time; start 2027-03-01 or as agreed",
+   "details": "Application and work in English; Swedish is a merit. No nationality or residence restriction stated; the project is run with Mälardalen University and Swedish industrial partners within the RESILIENT centre of excellence. A strong match for an energy-engineering MSc graduate: it combines renewable integration, battery storage and grid flexibility with optimisation and control, and data analytics and machine learning are listed as desired experience.",
+   "deadline": "2027-01-22",
+   "source": "Directory crawl → uu.se",
+   "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=999260",
+   "tags": [
+    "V2G/V2X",
+    "smart charging",
+    "energy management",
+    "optimisation",
+    "electrified transport"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. uu.se posting UFV-PA 2026/3915, published 2026-12-09, last application date 22 January 2027 (batch listed it under École Centrale de Lyon via EURAXESS, but the employer is Uppsala University)."
+  },
+  {
+   "id": "uppsala-university-phd-student-msca-in-chemistry-specialisin-2027",
+   "title": "PhD student (MSCA) in chemistry, specialising in battery materials degradation during ultra-fast charging",
+   "org": "Uppsala University (Department of Chemistry - Ångström Laboratory)",
+   "location": "Uppsala, Sweden",
+   "type": "PhD",
+   "cats": [
+    "energy",
+    "phd"
+   ],
+   "mlFit": false,
+   "role": "Experimental study of battery capacity loss under ultra-fast charging; cell assembly, electrochemistry, XPS.",
+   "requirements": "Master's in chemistry, physics or materials science (or equivalent); very good English.",
+   "paid": "Yes - MSCA living and mobility allowance per doctoral salary ladder, then regular doctoral salary",
+   "duration": "36 months MSCA funding, then regular doctoral contract; start 2027-04-01 or as agreed",
+   "details": "Working language English. Part of the EU-funded MSCA Doctoral Network TRAIN-FAST with extended research stays at partner organisations. MSCA mobility rule: applicants must not have resided or carried out their main activity in Sweden for more than 12 months in the three years before recruitment, and must not hold a doctorate; no nationality restriction stated, security vetting possible. Relevant to an energy-engineering MSc student through fast-charging battery storage, though the degree field listed is chemistry/physics/materials science and the work is experimental rather than ML.",
+   "deadline": "2027-01-11",
+   "source": "Directory crawl → uu.se",
+   "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=989655",
+   "tags": [
+    "batteries",
+    "fast charging",
+    "MSCA",
+    "electrochemistry"
+   ],
+   "found": "2026-12-11T13:30:00Z",
+   "status": "open",
+   "statusNote": "Open. uu.se posting UFV-PA 2026/3487, published 2026-12-10, last application date 11 January 2027."
   },
   {
    "id": "utwente-phd-hv-power-conversion-spacecraft-2027",
@@ -6566,8 +7193,8 @@
     "storage"
    ],
    "found": "2026-12-04T00:21:40Z",
-   "status": "check",
-   "statusNote": "No official ZEST recruitment page reachable; only aggregators give a 15 Dec 2026 deadline (checked 2026-12-10). Confirm on the ZEST recruitment system before applying."
+   "status": "open",
+   "statusNote": "Open. ZEST recruitment portal lists open positions; closing date 2026-12-15 (checked 2026-12-12)."
   },
   {
    "id": "zhaw-phd-local-electricity-communities-2027",
@@ -6596,8 +7223,8 @@
     "German required"
    ],
    "found": "2026-12-06T13:30:00Z",
-   "status": "open",
-   "statusNote": "Open. ZHAW posting live with apply button; no deadline stated (checked 2026-12-07)."
+   "status": "check",
+   "statusNote": "ZHAW page unreachable on 2026-12-12 (502); aggregators still list it, no closure evidence."
   },
   {
    "id": "zhaw-phd-structural-dynamics-metamaterials-2027",
@@ -6625,8 +7252,8 @@
     "Abaqus"
    ],
    "found": "2026-12-08T02:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Page live with Apply button; no deadline stated (checked 2026-12-08)"
+   "status": "check",
+   "statusNote": "ZHAW site unreachable on 2026-12-12 (502); still listed in search results, no closure evidence."
   },
   {
    "id": "zhaw-phd-student-in-high-throughput-solar-cell-characterizat-2027",

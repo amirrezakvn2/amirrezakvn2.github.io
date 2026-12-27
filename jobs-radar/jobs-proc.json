@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:50:55+00:00",
+ "updated": "2026-12-27T18:23:11+00:00",
  "jobs": [
   {
    "id": "50hertz-hse-manager-infrastructure-construction-nordostlink-berlin",
@@ -265,8 +265,8 @@
     "Germany"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "closed",
+   "statusNote": "Closed: Workday page now says \"The page you are looking for doesn't exist\" (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (business fluent), good English; French a plus"
@@ -348,8 +348,8 @@
     "Switzerland"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Arxada Workday, apply enabled, posted 2026-12-02",
+   "status": "open",
+   "statusNote": "Open. Workday posting page loads with an Apply button (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (very good); English (good)"
@@ -695,8 +695,8 @@
     "German required"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -728,6 +728,33 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
+  },
+  {
+   "id": "bge-occupational-safety-specialist-safety-engineer-peine",
+   "title": "Occupational Safety Specialist / Safety Engineer (m/f/d)",
+   "org": "Bundesgesellschaft für Endlagerung (BGE)",
+   "location": "Peine, Germany",
+   "type": "HSE / safety",
+   "role": "Statutory occupational safety specialist advising on plants, work processes, inspections, ISO 45001",
+   "requirements": "Master/Diplom in safety engineering or Sifa qualification; several years as safety specialist; licence B",
+   "paid": "not stated (in-house collective agreement, 13th salary, holiday pay)",
+   "duration": "permanent",
+   "details": "BGE is the federal company responsible for safe disposal of radioactive waste in Germany; the role sits in the AS (occupational safety) department at Peine headquarters and covers work at BGE sites. Duties: advise on occupational safety and accident prevention, plan/operate plant and equipment safely, safety inspections before commissioning, hazard investigations, and integration of OHS into the ISO 45001 management system. Posting is in German; start date 2027-07-01. Relocation/visa: not stated.",
+   "deadline": "2027-01-08",
+   "source": "Directory crawl → karriere.bge.de",
+   "url": "https://karriere.bge.de/job/Fachkraft-f%C3%BCr-ArbeitssicherheitSicherheitsingenieur-%28mwd%29/1380590855/",
+   "tags": [
+    "nuclear waste repository",
+    "occupational safety",
+    "ISO 45001",
+    "Germany"
+   ],
+   "found": "2026-12-11T19:06:55Z",
+   "status": "open",
+   "statusNote": "Open. Employer posting live with 'Jetzt bewerben' button; posted 2026-12-11, validThrough 2027-01-08 (checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "German (posting in German)"
   },
   {
    "id": "biobtx-qhse-lead-groningen",
@@ -778,8 +805,8 @@
     "PPQ"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-11 Deadline is today. (posting page live, re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: application deadline 2026-12-11 has passed (checked 2026-12-12)",
    "seniority": "Senior",
    "topFit": true,
    "language": "English"
@@ -892,6 +919,34 @@
    "language": "English"
   },
   {
+   "id": "bord-na-mona-ehs-specialist-lead-edenderry",
+   "title": "EHS Specialist Lead (Asset Development, Procurement & Operations)",
+   "org": "Bord na Móna",
+   "location": "Edenderry, Ireland",
+   "type": "HSE / safety",
+   "role": "Lead EHS for procurement, contractors, renewable asset projects and operations",
+   "requirements": "OHS/environmental degree; 5+ years EHS/construction safety; IOSH membership; ISO 45001/14001",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Bord na Móna (Irish semi-state, renewable energy: wind, solar) seeks an EHS lead embedding EHS requirements into tenders, contracts and contractor management, and supporting asset development, construction, commissioning and operational renewable assets. Duties include JV EHS representation, incident investigations, audits and coaching direct reports. No relocation or visa information stated.",
+   "deadline": "2027-01-11",
+   "source": "Directory crawl → bnm.keyhire.ie",
+   "url": "https://bnm.keyhire.ie/Candidate/Listing/WhwrUF/xMwSxM",
+   "tags": [
+    "EHS",
+    "renewables",
+    "contractor management",
+    "IOSH",
+    "ISO 45001"
+   ],
+   "found": "2026-12-11T19:06:55Z",
+   "status": "open",
+   "statusNote": "Open. Employer posting live with Apply button; apply on or before 11 Jan 2027 (checked 2026-12-11)",
+   "seniority": "Lead",
+   "topFit": false,
+   "language": "English (posting in English; not explicitly stated)"
+  },
+  {
    "id": "borealis-hse-expert-geleen",
    "title": "HSE Expert",
    "org": "Borealis (Borouge)",
@@ -916,6 +971,33 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch"
+  },
+  {
+   "id": "borouge-hse-expert-geleen",
+   "title": "HSE Expert",
+   "org": "Borouge International (Chemelot site)",
+   "location": "Geleen, Netherlands",
+   "type": "HSE / safety",
+   "role": "Site HSE expert advising management and operations on safety, health and environment",
+   "requirements": "Bachelor (HBO); 3 years experience; HSE studies, incident investigation, permits, RI&E",
+   "paid": "not stated",
+   "duration": "not stated",
+   "details": "Borouge International site at the Chemelot chemical park in Geleen. Duties include HSE studies, incident analyses and investigations, JSAs, permit applications and management of change, compliance monitoring, exposure/noise measurements and RI&E risk assessments, and maintaining the local HSE management system. Works with SHE colleagues at the Beringen (Belgium) site and represents the company with VNCI and authorities; relocation/visa not stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → carriereopchemelot.nl",
+   "url": "https://carriereopchemelot.nl/vacature/borouge-international-geleen-fulltime-hse-expert-2/",
+   "tags": [
+    "chemicals",
+    "Chemelot",
+    "incident investigation",
+    "RI&E"
+   ],
+   "found": "2026-12-12T08:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Posted 4 Dec 2026; apply button live (checked 2026-12-12)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "Dutch (posting in Dutch)"
   },
   {
    "id": "bse-methanol-senior-process-engineer-leipzig",
@@ -1182,8 +1264,8 @@
     "EPC"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Workday, apply enabled, posted 2026-10-06",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -1210,8 +1292,8 @@
     "UK"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "closed",
+   "statusNote": "Closed: Workday page now says \"The page you are looking for doesn't exist\" (checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
@@ -1318,8 +1400,8 @@
     "R&D"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 18 days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
@@ -1345,8 +1427,8 @@
     "Italian required"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Workday posting page loads with an Apply button (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Italian and English"
@@ -1515,6 +1597,33 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "French"
+  },
+  {
+   "id": "eet-fuels-senior-process-safety-engineer-ellesmere-port",
+   "title": "Senior Process Safety Engineer",
+   "org": "EET Fuels (Essar Oil (UK) Ltd)",
+   "location": "Ellesmere Port, United Kingdom",
+   "type": "Process safety",
+   "role": "Process safety specialist for Upper Tier COMAH refinery: HAZOP/LOPA/QRA, COMAH compliance, ALARP",
+   "requirements": "Chemical engineer; previous similar role; COMAH knowledge; process safety calculations; years not stated",
+   "paid": "Competitive salary (amount not stated); 10% pension rising to 15%, private medical",
+   "duration": "permanent",
+   "details": "Stanlow refinery and Tranmere terminal, both Upper Tier COMAH sites. The role gives technical safety advice to operations, acts as SME on hazardous area classification and major accident hazard risk assessments, facilitates HAZOP/LOPA/QRA, deals with regulators and joins the emergency duty rota. Chartered Engineer status desirable; relocation/visa not stated.",
+   "deadline": "2026-12-21",
+   "source": "Job boards (WebSearch) → careers.essaroil.co.uk",
+   "url": "https://careers.essaroil.co.uk/job/Ellesmere-Port-Senior-Process-Safety-Engineer-CH65-4HB/1461670233/",
+   "tags": [
+    "COMAH",
+    "refinery",
+    "HAZOP",
+    "LOPA"
+   ],
+   "found": "2026-12-12T08:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply button live; posted 30 Nov 2026; closes 21 Dec 2026 (checked 2026-12-12)",
+   "seniority": "Senior",
+   "topFit": true,
+   "language": "English"
   },
   {
    "id": "eew-occupational-safety-specialist-neunkirchen",
@@ -1808,8 +1917,8 @@
     "Seveso"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "French, fluent English"
@@ -1835,8 +1944,8 @@
     "process validation"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Hungarian; English (intermediate, active)"
@@ -1867,6 +1976,33 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "German"
+  },
+  {
+   "id": "exyte-senior-chemical-engineer-basel",
+   "title": "Senior Chemical Engineer (m/f/d)",
+   "org": "Exyte Switzerland AG (Exentec)",
+   "location": "Basel, Switzerland",
+   "type": "Process engineering",
+   "role": "Process design and implementation of pharma/biotech plants, concept to commissioning",
+   "requirements": "BSc/MSc chemical/process engineering; several years' experience; GMP; fluent German",
+   "paid": "not stated",
+   "duration": "permanent",
+   "details": "Engineering contractor role on pharmaceutical and biotechnology process plant projects. Owns the process design, leads engineering from concept through commissioning and qualification, manages discipline interfaces and supports proposals and cost estimates. Travel within Switzerland; relocation/visa not stated.",
+   "deadline": "not stated",
+   "source": "Job boards (WebSearch) → careers.exyte.net",
+   "url": "https://careers.exyte.net/exentec/global/en/job/24732/Senior-Chemical-Engineer-m-f-d",
+   "tags": [
+    "pharma",
+    "biotech",
+    "GMP",
+    "EPC"
+   ],
+   "found": "2026-12-12T08:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply button live and listed in Basel search results (checked 2026-12-12)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "German (fluent) and good English"
   },
   {
    "id": "flogas-health-safety-support-manager-united-kingdom",
@@ -2000,8 +2136,8 @@
     "French required"
    ],
    "found": "2026-12-10T10:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on GE Workday, apply enabled, posted 2026-12-09",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 2 days ago (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "French and English"
@@ -2082,8 +2218,8 @@
     "Germany"
    ],
    "found": "2026-12-08T09:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on GE Vernova Workday, apply enabled, posted 2026-09-30",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English (posting in English); German not stated as required"
@@ -2458,8 +2594,8 @@
     "LCA"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Höganäs Workday, apply enabled, posted 2026-11-02, ends 2027-01-06",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago, end date 2027-01-06 (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (very good), English (good)"
@@ -2540,8 +2676,8 @@
     "Dutch required"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live (re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (404, \"This job doesn't exist or was removed\") (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English"
@@ -2782,8 +2918,8 @@
     "tech transfer"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted 2 days ago",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 4 days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "French (fluent); professional English"
@@ -2809,8 +2945,8 @@
     "EMEA"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "English (fluent)"
@@ -2836,8 +2972,8 @@
     "Germany"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; negotiation-level English"
@@ -2918,8 +3054,8 @@
     "travel 50%"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "Dutch and English (spoken and written)"
@@ -2945,11 +3081,39 @@
     "ISO 45001"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Workday, apply enabled, posted 2026-12-03, ends 2027-01-01",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 8 days ago, end date 2027-01-01 (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
+  },
+  {
+   "id": "johnson-johnson-ehs-process-safety-manager-schaffhausen",
+   "title": "EHS Process Safety Manager",
+   "org": "Johnson & Johnson (Cilag AG)",
+   "location": "Schaffhausen, Switzerland",
+   "type": "Process safety",
+   "role": "Run process safety management programmes and PSM risk analyses at API pharma site",
+   "requirements": "Chemical engineer; 5-10 years PSM experience; HAZOP/PHA/DHA; occupational safety training",
+   "paid": "not stated",
+   "duration": "permanent (open-ended, 100%)",
+   "details": "Cilag AG, J&J's pharmaceutical production company in Schaffhausen (1,600+ staff), seeks a Process Safety Manager for its API/small-molecule unit. Duties: planning and maintaining PSM programmes under Swiss EKAS rules and J&J standards, leading HAZOP/PHA/DHA risk analyses, and acting as PSM subject-matter expert in J&J's API PSM cluster. English required, German an advantage. No relocation or visa information stated.",
+   "deadline": "not stated",
+   "source": "Directory crawl → careers.jnj.com",
+   "url": "https://www.careers.jnj.com/en/jobs/r-090125/ehs-process-safety-manager/",
+   "tags": [
+    "pharma",
+    "API",
+    "PSM",
+    "HAZOP",
+    "Switzerland"
+   ],
+   "found": "2026-12-11T19:06:55Z",
+   "status": "open",
+   "statusNote": "Open. Posting live with Apply button; date posted Nov 20 2026 (checked 2026-12-11)",
+   "seniority": "Manager",
+   "topFit": true,
+   "language": "English (good spoken and written); German advantageous"
   },
   {
    "id": "johnson-johnson-principal-engineer-technical-safety-geel",
@@ -3001,8 +3165,8 @@
     "Belgium"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on J&J Workday, apply enabled, closes 2026-12-13",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 11 days ago, end date 2026-12-13 (checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": true,
    "language": "not stated (posting in English)"
@@ -3057,8 +3221,8 @@
     "team lead"
    ],
    "found": "2026-12-09T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on KBR Workday as 'Technical Safety & Environmental Lead', apply enabled, posted 2026-12-08",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 3 days ago (checked 2026-12-11)",
    "seniority": "Lead",
    "topFit": true,
    "language": "English"
@@ -3574,8 +3738,8 @@
     "management"
    ],
    "found": "2026-12-07T21:00:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on MKS Workday, apply enabled, posted 2026-11-06",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English (fluent)"
@@ -3628,8 +3792,8 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Rolls-Royce Power Systems Workday, apply enabled, posted 2026-11-12",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 29 days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; very good English"
@@ -3655,8 +3819,8 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Workday posting page loads with an Apply button (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German; very good English"
@@ -3684,6 +3848,33 @@
    "found": "2026-12-08T19:45:00Z",
    "status": "open",
    "statusNote": "Open. Employer posting still live, no closed/expired notice; apply by 2026-12-23 (posting page live, re-checked 2026-12-11)",
+   "seniority": "Experienced",
+   "topFit": false,
+   "language": "English"
+  },
+  {
+   "id": "national-gas-project-supervisor-she-bacton",
+   "title": "Project Supervisor - SHE",
+   "org": "National Gas Transmission plc",
+   "location": "Bacton, United Kingdom",
+   "type": "HSE / safety",
+   "role": "On-site SHE supervision of construction projects at Bacton Gas Terminal as Engineer's Representative",
+   "requirements": "Site project delivery experience; CDM, NEC4 supervisor, HSE legislation; ONC/HNC; UK licence",
+   "paid": "£48,500 - £57,500 + up to 6% bonus + £2,500 allowance",
+   "duration": "not stated",
+   "details": "Construction projects at the operational Bacton Gas Terminal, part of Britain's national gas transmission network. Oversees contractor compliance with safety standards and CDM, manages permits and Safe Control of Operations assurance, safety inspections, programme and workmanship checks. Fully on site 5 days a week; National Security Vetting (SC) required; Skilled Worker visa sponsorship only case by case.",
+   "deadline": "2026-12-14",
+   "source": "Directory crawl → jobs.nationalgas.com",
+   "url": "https://jobs.nationalgas.com/job/Bacton-Project-Supervisor-SHE-NR12-0JD/1380163655/",
+   "tags": [
+    "gas terminal",
+    "construction safety",
+    "CDM",
+    "UK"
+   ],
+   "found": "2026-12-11T19:06:55Z",
+   "status": "open",
+   "statusNote": "Open. Employer posting live with 'Apply now'; posted 2026-12-08, validThrough metadata 2026-12-14 (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4848,8 +5039,8 @@
     "SiFa"
    ],
    "found": "2026-12-10T10:30:00Z",
-   "status": "open",
-   "statusNote": "Open. datePosted 2026-12-01, live page with Apply button (posting page live, re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: PPG careers page now says the job 'has been filled or removed' (checked 2026-12-12)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German (very good) and English (good)"
@@ -4879,6 +5070,33 @@
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English"
+  },
+  {
+   "id": "proeco-senior-process-engineer-priolo-gargallo",
+   "title": "Senior Process Engineer",
+   "org": "Proeco S.r.l.",
+   "location": "Priolo Gargallo, Italy",
+   "type": "Process engineering",
+   "role": "Refinery process review, HAZOP/SIL studies, optimisation, FEED to commissioning support",
+   "requirements": "Chemical/process degree; 5 years refining/O&G; HAZOP, SIL, design review; English B1",
+   "paid": "not stated",
+   "duration": "fixed-term 12 months (may be extended or made permanent)",
+   "details": "Engineering-company role at a refinery project site in Priolo Gargallo, Sicily. Checks PFDs, P&IDs, heat and material balances across FEED, basic and detailed engineering, handles vendor documents, joins HAZOP/SIL and risk assessments and supports construction and commissioning. Relocation/visa not stated.",
+   "deadline": "not stated",
+   "source": "Job boards (WebSearch) → proecosrl.teamtailor.com",
+   "url": "https://proecosrl.teamtailor.com/jobs/8792478-senior-process-engineer",
+   "tags": [
+    "refinery",
+    "HAZOP",
+    "SIL",
+    "FEED"
+   ],
+   "found": "2026-12-12T08:20:00Z",
+   "status": "open",
+   "statusNote": "Open. Apply button live; posted 2026-11-25 (checked 2026-12-12)",
+   "seniority": "Senior",
+   "topFit": false,
+   "language": "Italian; technical English B1"
   },
   {
    "id": "proxima-fusion-r-d-facility-safety-specialist-zurich",
@@ -4929,8 +5147,8 @@
     "English-friendly"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-09-15",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English (fluent); Hungarian an advantage"
@@ -4956,8 +5174,8 @@
     "UK"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-04-17",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -4983,8 +5201,8 @@
     "UK"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Prysmian Workday, apply enabled, posted 2026-12-02",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 9 days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5010,8 +5228,8 @@
     "contract"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
+   "status": "open",
+   "statusNote": "Open. The Chemical Engineer job board page is live (HTTP 200) (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5064,8 +5282,8 @@
     "contract"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: job board page 404 \"no longer available\" (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English"
@@ -5090,8 +5308,8 @@
     "process optimisation"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "check",
-   "statusNote": "The Chemical Engineer job board blocks automated checks (403); open the link to confirm. (re-checked 2026-12-11)",
+   "status": "open",
+   "statusNote": "Open. The Chemical Engineer job board page is live (HTTP 200) (checked 2026-12-11)",
    "seniority": "Senior",
    "topFit": false,
    "language": "English"
@@ -5330,8 +5548,8 @@
     "environmental"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 30+ days ago (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (implied; posting in German)"
@@ -5549,8 +5767,8 @@
     "German required"
    ],
    "found": "2026-12-09T09:30:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted 7 days ago",
+   "status": "open",
+   "statusNote": "Open. Workday posting page loads with an Apply button (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (good, written and spoken)"
@@ -5764,8 +5982,8 @@
     "Spain"
    ],
    "found": "2026-12-06T19:09:03Z",
-   "status": "open",
-   "statusNote": "Open. Workday API live, posted 2026-11-27, Full time, canApply=True (re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: Workday page now says \"The page you are looking for doesn't exist\" (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English + local language (Spanish)"
@@ -5979,8 +6197,8 @@
     "HSE management"
    ],
    "found": "2026-12-07T08:30:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live, no closed/expired notice (posting page live, re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (redirects to 404 page) (checked 2026-12-11)",
    "seniority": "Manager",
    "topFit": false,
    "language": "German and English"
@@ -6444,8 +6662,8 @@
     "Germany"
    ],
    "found": "2026-12-09T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Live on Airbus Workday, apply enabled, reposted 2026-12-09",
+   "status": "open",
+   "statusNote": "Open. Workday posting page loads with an Apply button (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German (posting in German); good English"
@@ -6470,8 +6688,8 @@
     "manufacturing"
    ],
    "found": "2026-12-10T19:35:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Workday posting live, posted ~2026-12-02, apply by 2027-01-02",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 9 days ago, end date 2027-01-03 (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "English and Polish"
@@ -6498,8 +6716,8 @@
     "Germany"
    ],
    "found": "2026-12-08T19:45:00Z",
-   "status": "check",
-   "statusNote": "Could not re-verify on 2026-12-11: Workday blocked automated checks (HTTP 429/403). Last seen open: Employer posting still live, no closed/expired notice; apply by 2027-01-08",
+   "status": "open",
+   "statusNote": "Open. Live on Workday, canApply true, posted 4 days ago, end date 2027-01-08 (checked 2026-12-11)",
    "seniority": "Experienced",
    "topFit": false,
    "language": "German and English (good)"
@@ -6850,8 +7068,8 @@
     "anaerobic digestion"
    ],
    "found": "2026-12-06T09:00:00Z",
-   "status": "open",
-   "statusNote": "Open. Employer posting still live; apply by 2026-12-11 Deadline is today. (re-checked 2026-12-11)",
+   "status": "closed",
+   "statusNote": "Closed: posting removed (404 'page no longer exists') and closing date 11 Dec 2026 passed (checked 2026-12-12)",
    "seniority": "Manager",
    "topFit": true,
    "language": "English"
